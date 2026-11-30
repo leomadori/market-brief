@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T12:00:05.546261+00:00",
+ "generated_at": "2026-11-30T17:07:08.765722+00:00",
  "first_run": false,
  "topics": [
   {
@@ -14,7 +14,7 @@
     "Tether",
     "GENIUS Act"
    ],
-   "item_count": 30
+   "item_count": 25
   },
   {
    "name": "RWA",
@@ -31,7 +31,7 @@
     "tokenised",
     "tokenisation"
    ],
-   "item_count": 13
+   "item_count": 8
   },
   {
    "name": "Ethereum",
@@ -42,7 +42,7 @@
     "Ether",
     "Vitalik"
    ],
-   "item_count": 11
+   "item_count": 19
   },
   {
    "name": "Bitcoin",
@@ -52,7 +52,7 @@
     "BTC",
     "Satoshi"
    ],
-   "item_count": 32
+   "item_count": 77
   },
   {
    "name": "DEFI",
@@ -71,7 +71,41 @@
     "yield farming",
     "lending protocol"
    ],
-   "item_count": 16
+   "item_count": 14
+  },
+  {
+   "name": "Strategy",
+   "kind": "trend",
+   "aliases": [
+    "Strategy",
+    "Strategy Buys"
+   ],
+   "first_seen": "2026-11-30",
+   "count": 13,
+   "ratio": 3.97,
+   "item_count": 34
+  },
+  {
+   "name": "World Liberty",
+   "kind": "trend",
+   "aliases": [
+    "World Liberty"
+   ],
+   "first_seen": "2026-11-28",
+   "count": 8,
+   "ratio": 4.06,
+   "item_count": 19
+  },
+  {
+   "name": "WLFI",
+   "kind": "trend",
+   "aliases": [
+    "WLFI"
+   ],
+   "first_seen": "2026-11-28",
+   "count": 7,
+   "ratio": 3.82,
+   "item_count": 12
   },
   {
    "name": "ETFs",
@@ -82,42 +116,1274 @@
    "first_seen": "2026-11-29",
    "count": 8,
    "ratio": 3.76,
-   "item_count": 21
+   "item_count": 20
   },
   {
-   "name": "Trump",
+   "name": "Trump-Backed",
    "kind": "trend",
    "aliases": [
-    "Trump-Backed",
-    "Trump"
+    "Trump-Backed"
    ],
    "first_seen": "2026-11-29",
    "count": 6,
    "ratio": 3.4,
-   "item_count": 54
-  },
-  {
-   "name": "Glamsterdam",
-   "kind": "trend",
-   "aliases": [
-    "Glamsterdam"
-   ],
-   "first_seen": "2026-11-27",
-   "count": 7,
-   "ratio": 3.42,
-   "item_count": 4
+   "item_count": 17
   }
  ],
  "items": [
   {
-   "title": "Introducing RWA Earn: Explore Real-World Asset Yield Opportunities in Binance Wallet",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQblExQmxYV3JBd1ozUGR0anJ6U2lTU0lQWVpGNjNUT1pXY2x3ZUVYRzh1bS1zUG1FS2w2VFJ5UFN6S2lVaklTWnJqYVFsOVF6NTFsSDJwTjFQM045VmxpUkhwZ2U2LTJyaFRfNEdFMkZ3LXQtdUl5eUx6NG1KaGFZY242eEljUVU?oc=5",
-   "source": "Binance",
+   "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
+   "url": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
+   "source": "CoinDesk",
    "type": "news",
-   "published": "2026-11-30T11:52:26+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
+   "published": "2026-11-30T17:02:15+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin quantum defense proposal aims to preserve wallet features",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOHVrRmxIM3VhdFJWTFNUa2VyVDlzLVdCX3NfMzdHdzZwWkxRR1pJYkZvUXRfQllqRzRkNFMybXk1TjlBSXlkMEppYlV6YjBETkpodmVjOXRlTE9qYy1wbEk0YlZEczNVRHdaN0EydTVUX29yNFFINm9kTWY4cVZGNWE2THBqeVZlcVBIdFFidENrZUEtNkxKSERtZ09iazV1MUNIQVU5ZzlySF9fdUswNEw0UTBFTkxUdjlQU05fMFN5OFJNMjREag?oc=5",
+   "source": "CoinDesk",
+   "type": "news",
+   "published": "2026-11-30T17:02:15+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "India Names Aspora, Dodo Payments in Stablecoin Probe",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV3VEbm42dzRmanQwTEV5d0ZMTzRORFFPaHJjVnU0Tkh0cW9HMnhJVGNUSFlPV1I5SmpMNTVrRkNpcjRwcnhfc3RTeU85bmVmWTJGODBqUE1ZREZjQUlVOTJlWGFTWENpeDB0MzlVVjI5OGhFUHoyODRfVXcweWZBV2lsZWpKWXhKYXRTNDk3NzAtbkdtbzkzb0lB?oc=5",
+   "source": "The Defiant",
+   "type": "news",
+   "published": "2026-11-30T17:02:05+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Stablecoin"
+   ]
+  },
+  {
+   "title": "AI Is Forcing Ethereum To Rethink Its Security Roadmap",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbFByZ3l1OGZrZ2xVQUFfQ2xUYmRFVmc1RXpYbDFKbEhlOUlZYXpScEk1YUg2RUo2a29rZG80WkpBSDM5MWFiY3RPam1jY0QtMjVTNnlkNnJHS2lHY3kybEZKUnJackQ0aTlsWmhQS0RfUHZqb0V3M3htSmVUaDFzbGczcFJOdHNiN1NDT1R5N2QyWnFvbmN3aVl3c1RaTkVRT3ZjLU9CTXVHRzl6QVY0?oc=5",
+   "source": "Forbes",
+   "type": "news",
+   "published": "2026-11-30T17:00:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "Cryptographer Says Anthropic Result Does Not Affect Bitcoin",
+   "url": "https://bitcoinmagazine.com/news/cryptographer-says-anthropic-result",
+   "source": "Bitcoin Magazine",
+   "type": "news",
+   "published": "2026-11-30T16:55:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Trump-backed World Liberty owed $100 million to a pool where it held 54% of deposits",
+   "url": "https://www.coindesk.com/markets/2026/11/30/trump-backed-world-liberty-owed-usd100-million-to-a-pool-where-it-held-54-of-deposits",
+   "source": "CoinDesk",
+   "type": "news",
+   "published": "2026-11-30T16:50:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "World Liberty",
+    "Trump-Backed"
+   ]
+  },
+  {
+   "title": "What Bitcoin Did the Last Time It Fell Below $60,000",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVE1KaDB5bEtsZUxvbjNtSmpJakpLSGw3OTN3X241S205YVEzYTRLM1NjMk9Wdkw2VzJia2djRzJoTjVPQUhjeU1HdTZPeVNOZUVlbTJNelJoYTk4ZXJOZFhXcV9tNjVJazlhQm9jcFI1YXo4VDVFUVFVTmcyZ3dBdDlSaXF1WXdkSWZBNWk2a1VyOGZrWkdEN2VFUDc2UFZxMDg0VWN3cFJPMmtUNmc?oc=5",
+   "source": "24/7 Wall St.",
+   "type": "news",
+   "published": "2026-11-30T16:49:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin Enters Week on Extended Pullback by ETFs -- Market Talk",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWDBHMk5FRldMbHdIaGVrdGNWd291RHU1V3lxT0J3d1hTQTJuTEhYNmtTMGxhcm16bDNlMmdhX0EtTk5JeTF0R3k4ZjB4WFpBX1IwSmFWQm9wdUNYbDI4V2Rlc2ZlTVRKeEFhamdDUHc4eGlhVGZ6a0NQMkpwczNIejczcEVFcWJfbGRTMjg1QUxja1JNWUxGbDVYcUJfSEhTUURlY0tLRQ?oc=5",
+   "source": "Moomoo",
+   "type": "news",
+   "published": "2026-11-30T16:41:39+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "ETFs"
+   ]
+  },
+  {
+   "title": "BitMine Adds 7,640 ETH as Tom Lee Says AI Encryption Fears Will Speed Tokenization",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ2MwUEkwTFdBcmhHeEptMDRHS2pxZjQ1NmtxR1Y1UXJ6aGdDWTJvWmRMQk1Yc1VZR3VPcFAtcHk1SUNsRnpkXzd4NXByUnFYUERVRE5yV1JsdF9rLVk0MDZMVHNiVUFpSU1JNWJjemVINnFfbnRyTFUwOG5TcDZZZ2g3eFk1RXNtN21fTEo1cGVUem9CMlRyVTU5OE9JUm1zSUk1T1EtSEZjRTg?oc=5",
+   "source": "CryptoPotato",
+   "type": "news",
+   "published": "2026-11-30T16:41:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "RWA",
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "B3 and six firms develop Open BRL real-pegged stablecoin",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGVzbkM5NmwtQVdUWEpwQk5LeHJIelNnVmJPbTN0WlFwbU9meFkwdDlVR1RfTDBaM2JLWllBejNFREdhdzBudFh1UUM0S2RQcEN4TnUxS2lxN2RyY0lweU9QbENob3V4dTVIMDFtRVY4S0dodnI4RW9GTlJCcXRGQ2s1VWp6STIxZm5Qa2ZUelBfYmhkX1BVd2FObTg3c2ZaZ2hzMXFaUGVwdUVQMzF2M1R6NA?oc=5",
+   "source": "The Paypers",
+   "type": "news",
+   "published": "2026-11-30T16:40:17+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Stablecoin"
+   ]
+  },
+  {
+   "title": "Bitcoin Falls As MSCI Removes Strategy Inc. From Global Indexes",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRm1TR1Ryc3gyR0hPNjd1bEdhM1RrMzktcm11Z0pqZmhmY2oxeG5meEZkSUZqOWhZY0FnOUdCRHZVYXhsU3dRYmNQMl82VWI1X0FrTnJrT1RHWkVQMG94ZGRTSTQ1VDUzMUdlN3FvczRaTEh2cE1vX3hWRUs3QkN2bDl0dnpFQkhmLXpQMjJ1SG51cTQ?oc=5",
+   "source": "MarketForces Africa",
+   "type": "news",
+   "published": "2026-11-30T16:38:39+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Anthropic\u2019s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
+   "url": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
+   "source": "Decrypt",
+   "type": "news",
+   "published": "2026-11-30T16:36:27+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin Is Struggling but Coinbase Has Found Other Ways to Grow",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vVXVNaUtlWWlMcTJkQzE3SVZqZ29KUXdkb2M4UzRMQjlBdjRZM2xLTUFSdXVINDJLOFBNOU5YMzRCTzhLVUY1SXJocHlYby1RUkV6d0phYnJEQXM3WkZuUkdSOGpRQWRyeXdHUTRJZjBPODNDMHJPQTdxTGU?oc=5",
+   "source": "Barron's",
+   "type": "news",
+   "published": "2026-11-30T16:34:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Trump-Backed Crypto Platform Leaves Lenders Stranded in $105M Pool",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQUtrTXRieUpRdXlYQ2lEd0xIajdDN2ZxN1FGeFpfT1owNDJGYnR1SzN2ZFpBa2J1ME9xaU44Q2N3UEFmREVZTTZhM1doNFdwOHQ4T0FNOWhPeUdYQ192bUhRREg2X0NlODNrc3AyUmVtcFoybTd3LTFFNXZkejFPc215cmxDUVZ2YmhBa1VaWUUtRFA3UFdDdkE1NmtzaFk?oc=5",
+   "source": "The Tech Buzz",
+   "type": "news",
+   "published": "2026-11-30T16:33:52+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Trump-Backed"
+   ]
+  },
+  {
+   "title": "World Liberty Financial crashes while project defends its loan",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb3A4QkZNV0xTQzlZTmhibzJoM2owX3ViM05rNGpSSWpEckdXekdxTGNXdHlTdmJScmRCYjJWbGJCdHhBelN4aFAxVlkzVHNfTE9vRXpvd3pmeDh4dGJQejViY2Q3REktRl9PSjZmZ0lpNUZtb1R5UTNQQVBRRmlybTB4MUg5dHJMVV91OHY4Nm9SWkU2OERucDU1NXcydm5jaHF4R2J6MEt2V2dhaUE?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-11-30T16:31:40+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "World Liberty"
+   ]
+  },
+  {
+   "title": "Michael Saylor's Strategy buys $71.5M in bitcoin this week",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUHFGTk9JV1hZczZuX3Zvc3E0bHVXTF9qeWdMb2NTWUxsMEF0cGU1WUVhTmU2VGxHbU5Wang3Umhud3NrUm1Zd2pXa2owNF9wRjV4eUp0S3NBa08tVVNhZ0V2YnN0cDRBaVlWSVM1QmV0Yy1mLVdvY3U2QTlPSnFmaFZicHdnY3BHemJnbXpqMlJOVkdsNS16U1BubUhUM1ZOREUydg?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-11-30T16:31:35+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Binance schedules Hong Kong stocks and ETFs for USDC trading",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRGwwWHU3MjkydnJFNXYwQUlnTHI1VWozODRFczdQOFpGUzFEX3YyUExpNkNRWWhJaVNGNU41dWVVMnRFVW9ZSWRrLU8wWkpYQlJsaV9XVnR6T1oxc1VQY053djBqNVMxaE44VnB3SWp6STNURE1tR1cya3Q1MmVmYzg2VXdRZTdMMlVKQ2xlTQ?oc=5",
+   "source": "NeoTeo",
+   "type": "news",
+   "published": "2026-11-30T16:30:43+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Stablecoin",
+    "ETFs"
+   ]
+  },
+  {
+   "title": "Bitcoin Can Bounce but $8B USDT Supply Drop Spells Trouble: CryptoQuant",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWGprNlpwWDE2R3EwTjJPVDlEUlJBam9kMVVtSWNET1prenRRY0tCVHNWV1NTV1N3N21McmFBald3YXczTk5zRmF6Skc1VHRkZzB0WTZGdkZUanczM0lKd096d1Q4eDNaNElPX21mUmFRVWpfS2hZam1aR181d3RKT0ViQ1JEbEctSEd4SEZXYXRMOThTTnVJRnQzdzVvNFJESUF5djU5WUFXSzNwYnpPMnh3Q0V5elV1ZUZORldGQ1U0RkY1YTRiVDlvYw?oc=5",
+   "source": "Benzinga",
+   "type": "news",
+   "published": "2026-11-30T16:30:07+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Stablecoin",
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin is on track for its worst month since June 2022",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVXpFU3NBbzI4R3FhZl9wdU96dk0ySFdUNFNZUk1SZ2FSekExMWItQkhoNHpCWG5GTzJjYmdoSVpsQno4WmViX2FnOEpPdkhTd1VDYkRrR0M1dFNYeHc0RmF2Z0VkYm1od29NbU9KeUwyVXZBaXRCZWQ3dnNnU2JkMHRPdGdOak01dmwyby11bGxseEpuWG9xN2NBakZ1QW16YjdMXw?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-11-30T16:25:23+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin, Ether, RSA Not Broken by Looming Anthropic Result, Cryptographer Says",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaTRyX0ZIQmhXTUZzZ0pRX1BMa0t1S0pJTXVkazNmTWVOVTJBQmRfVmJjeU9PdXRoRzM3UWxWM2twTkFVbTZzMVZLanBUaHdMQ2FtRnRJSTRIODlYUWc1MVJDOGlNV21fY1JZYjZhTmVrUjBzZzRKUEE5ZnZqMzBfb0J0UExubXhxNUxETnJHWWI0OVZ1UTlTZFdRVzRsSDR3QzhVZTVGcw?oc=5",
+   "source": "unchainedcrypto.com",
+   "type": "news",
+   "published": "2026-11-30T16:16:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Ethereum",
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Donald Trump-backed USD1\u2019s recovery masks a $105 million liquidity crisis on Dolomite",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWjc5MS1qRVUtTkN6UG9wQnp6M3dvMmprZjc4VmtpUnR4aGNySUFGYTIwcUVTRVhGOEQtX19XMWUxWjVSZzhtcmdYVWZSYy1WNEhKUzVrM1BJeloxd2Vfbmhpbkx5M0dmQ2pqWGd2SUMwZlhkMU43cTB2d3VjT2RMWDY4MFhIWTZRR0JISDVHNEZfRWM2dnUzcVpVNDM3QXo1V0l4OTczQjRHRGxC?oc=5",
+   "source": "CryptoSlate",
+   "type": "news",
+   "published": "2026-11-30T16:10:26+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Trump-Backed"
+   ]
+  },
+  {
+   "title": "Trump-Backed World Liberty Faces WLFI Crash and USD1 Liquidity Crisis",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51LXo4cjkzTDM5S3hocDlic3hyMUtKbmF0UHA0NjB4M3hHcUVxOGdZdU9zeXgtUTZZclM1Z1Znd1VnYzM2d1N4WU1oNmpyLVNTV3p1R25ybFlhOHcyZFBQR21LYTk3ZGljQzBDTXpzTGJqTHBEb2Zz?oc=5",
+   "source": "Demokratis.co.id",
+   "type": "news",
+   "published": "2026-11-30T16:09:45+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "World Liberty",
+    "WLFI",
+    "Trump-Backed"
+   ]
+  },
+  {
+   "title": "MSCI Drops Strategy and Metaplanet: Crypto Treasury Lessons",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcE5vOWpWQ09RaEhmWlh0YkUxWEU4XzVDSHhhUmdqMG1kYy1aT2MwMXQwYkZKSm1xU3hiLWRYdi1wQ0xiNUdocWlVVXdoU3Z3cUphWWdkcDNFT0Y4V19wOW85cWhWV1R5eXBWcjF2R2NSNEI2anl5bGdQSDQ5SmdIQm1vX2VWMXFxOUE?oc=5",
+   "source": "OneSafe",
+   "type": "news",
+   "published": "2026-11-30T16:02:15+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Tom Lee Lauds 'Unmatched' Streak as Bitmine Buys Another 7,640 ETH",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOE5MYlVHUkRkOFZuNzZpQUh0bUloTVZ3dUhRNUN3cDNHdnFWX2R0MDVROHg4aE9VZEVWd1ZvdWNJY0UtLVZJLTRRUEZXSUd0S1dkWENVd3gwRjhaYzc4QzZIckdiSVRvelFaVl9Takh4eHVYN0pKMDExc1RPMTlXYzN2SjZqVkJsSWRyUFJrWTlCZ3pYLWhsdUxKSDJOeFB4Wkd3dnJGZzgxLTRhenFGRnpCMUFhal9JVVhRRkhkclNxbGc?oc=5",
+   "source": "Benzinga",
+   "type": "news",
+   "published": "2026-11-30T16:02:06+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "Strategy Scoops up More Bitcoin, Taking Its Total to 852,500 BTC",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWFBXQ2Ztb3pTWTJKZXNjUTBsVllBcWZibXJwVXo1d001ZWZtSElDTWRXSHZqZ2FzaVNpM2lsVTZTUHBfTnRZY2pQZ25MN0c2S29pYzM5dU9hTXFvU09qajRTb0o2OU0xZ09OekJIQzZqRzhJT2JtcllRRXVBLUZMSmxIRXVtSEtBU09wMEs3TzJoRDNHQXc?oc=5",
+   "source": "unchainedcrypto.com",
+   "type": "news",
+   "published": "2026-11-30T16:00:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Ethereum Surpasses 215M Holders as Prices Have Gotten Cheaper",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX2FERE54NVZaRm83SFZUZ2RPd3Fnd0gyOWFWVVQxYTNKUnE5Rk9zcVBrVmttVjFPSlByWVJLOEhrVy04eGhiZUhzZUdkc2RPZGVjcm4xOXFBdjB5d0dvcXFkbEtmMWZHSV8wWF9pVG5sMGFlNTRJQ0JxSi13dldQa3FEVjF1bE1JQVowUTRWbGtPWGRQZ2ZJQzBGN1g3YnlVX0gxVTJJZ3RNUGM?oc=5",
+   "source": "Santiment",
+   "type": "news",
+   "published": "2026-11-30T15:58:28+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "DeFi Development extends Solana buying streak with 4,308 SOL treasury addition",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbTNYeXZHOHRZLTRTb1pxZlBXTWQ5a1d1VUpZUFBXTnlYZ3NQaDgxZ0FmbnVqMlI4MDZCdkpnOG9XZnZpQnNhSTJlOVNtMWp2Qlo3WW40dnF6MjRCbHBjX0U0RGJPb0IzVFZUeE1BWFR5VWJoTVlVdDRWNnM5Um43aFd6X2Voak51UHZKR19PRWg0c2k3aG9Kcy13?oc=5",
+   "source": "Traders Union",
+   "type": "news",
+   "published": "2026-11-30T15:57:51+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "DEFI"
+   ]
+  },
+  {
+   "title": "Strategy, Metaplanet Face MSCI Index Removal as Bitcoin Fallout Draws Scrutiny",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCWEYxXzZGaDdWa00zcGhSeDdYZU5ka0F4VVM5b3U2blM0N05Ka0JVcWQwMUVoT0UwcXRYSWVWTUhqNF9tSVJVMmtreDNYc0Rhd3BlYg?oc=5",
+   "source": "bloomingbit",
+   "type": "news",
+   "published": "2026-11-30T15:55:37+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Mobi Concludes SFF 2026 Silver Sponsorship as Vaultura Group CEO Outlines Stablecoin Treasury",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPX1lWcE12RVB2MFFoQ0drRFdBMVg3alhBdVZrOTNIWjFtcHNrUVFzMTByVXJER0U3dEV2a0pGaEhaSG9lVmxqUVowZkpWVnA5eDNQdTQ4a0NqcVI1NjRNZ3NjRDJkZlNjTEN0Zi1QT0NpMTJJR2hIVk1yazJvMnBLZXp3UmY3eXBzRGU4cndzT2J3d3ZjU1VIR2NMOVdScUxzNVg4RFQ5Mm5qeThhQTZRaUlma3BvNXlWRjlYU3pFcmJJbUY1eWlMZnlyWDZDNTUtZjNfNC1fdmJEU1F2ZnlYTzFIWFladFk?oc=5",
+   "source": "markets.businessinsider.com",
+   "type": "news",
+   "published": "2026-11-30T15:52:11+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Stablecoin"
+   ]
+  },
+  {
+   "title": "DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks",
+   "url": "https://www.theblock.co/news/markets/2026-11-30-defi-development-sol-treasury-12-weeks-chad-448106",
+   "source": "The Block",
+   "type": "news",
+   "published": "2026-11-30T15:50:02+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "DEFI"
+   ]
+  },
+  {
+   "title": "BitMine nears 5% of ETH supply as paper losses top $10B",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55cGFGY0E2VmNMZTJ6cF9zRWdYMFN2OWlVd3JwbW5DMFIzU1Rsem1WVm1nT3NBUEU5MnAxNHh4UjBkVVRyREpHY0g2NE15S0VYX3o2OVhhX09oUFFyTUFLTUF5aGF4cVp3RmdnOS1GSm5wUVNCRHdOT29KbW8zaXc?oc=5",
+   "source": "Crypto News",
+   "type": "news",
+   "published": "2026-11-30T15:48:52+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "Wrapped NextEra Energy Tokenized Stock (xStock): Funding, Investors, Team and Key Events",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBib1ZMU0FSTjBILVZWdktxNFFQdVlWRG00NHh2UVhocDkwSXRYN2VkUFFqYTFmUDhtd0hjclViNENGd0g2RUtfR29MNnRrRkhmcW5LbVo4cnZtdmo3WEoxRlB5WWNlV3paSlRMeEIzNGZ2YkxFVjdfRWdxeG5EZw?oc=5",
+   "source": "CryptoRank",
+   "type": "news",
+   "published": "2026-11-30T15:35:52+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
    "topics": [
     "RWA"
+   ]
+  },
+  {
+   "title": "India's Enforcement Directorate Searches Bengaluru Offices in $433M Stablecoin Remittance Probe",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBibTNJdEEzcWxpWHZjWEl3SVpZSU5NM05IMllLR2hWMmFHVFJMM3ZoYlNxME9TdldVcVpXWTFFY0JoNEpoQjFwSzNTZFozT0NDU0J6bmtXanVncW5meHNsSUlTUk85X2NJTUVKblRBWHBPSkF0Znc?oc=5",
+   "source": "BigGo Finance",
+   "type": "news",
+   "published": "2026-11-30T15:35:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Stablecoin"
+   ]
+  },
+  {
+   "title": "Bitmine\u2019s Holdings Fall for an Eighth Straight Week, to $10.9 Billion, as Ether Slides",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUHg5REN1aWUwbFh6TEwtbHE4eFVMREs4N1ozSjlXUUVDa3oxdThzRF8td2QzM2tXMDhlb1dlcVpoRlltWXVOT2xRMFZHSWQ4UnhrSmhRaUI4V2JvdmpZWmM2TUlKWEo3REw2Qi1VbFRXQkdXQS1OZmF3eEl4aUFYbjV1U1pfcjVaVDNYVS02Q0R3TnVBU1RZalZmOEtzVnM1M3h1VVhpeUdXMlRlaUpraQ?oc=5",
+   "source": "unchainedcrypto.com",
+   "type": "news",
+   "published": "2026-11-30T15:31:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "Sentvia Expands Stablecoin to Fiat OTC Service to All Sectors",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVWtsWVUwcVFpVk9FXzZXUFJBUXRfOGxTVFdrWW9MSGlMT0lTaG1yU29KNGtQOEthRm9EOUZRVmVxR0sxTmZ1bkl0X243bjZxSTl4TmxaUFNISU5pcG1RVWM0QV9HQVhTdmdJTzRsMXBvRjY4bDlnUXhmcXFHWXBZSjZlRTJPRndxRWQwakNxY051azlfTUcxNDNnN25USUJVT0FpSmVOU0gzdlR4b2NMdlVmVXQ?oc=5",
+   "source": "FXStreet",
+   "type": "news",
+   "published": "2026-11-30T15:30:01+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Stablecoin"
+   ]
+  },
+  {
+   "title": "Why can't lenders withdraw from the $105 million USD1 pool tied to World Liberty? Almost all of it is lent out",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ3RzQzRFdFJsRThNNkhtZEZuZXpnMFo4SWdiS0poU1JkcHU1UWowTGtPd19nczJtektGaUo4WnJUTEszUHltOUNlQ0NSU08tcGVhaHdpbVZiOGlTZ0NfU1NPdDJudW5VZTJSdVJaQ25VVG0xbzNPZjBDLUl1LWRiOGtEYi1BcEFBdzN5TkJtY29kczRwQ2gzdnNUQW1oUEswUTV1enp3MFBodG9VQkZpSGVYdw?oc=5",
+   "source": "Nacionale",
+   "type": "news",
+   "published": "2026-11-30T15:29:47+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "World Liberty"
+   ]
+  },
+  {
+   "title": "What happens to MSTR when MSCI drops Strategy today? Index funds must sell by the close",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNajlRaE5kdlJaT2pqSkE0OEJJM01mZllROGUtSVFaMV9GMVh6UE1QYnZfTm9XQXY5ZDZRcUttRlE1bGNBSDJQRWh1anlhNEZrRmJRWjBBTWIwSTFPdkdUVTJhdGFVYkhQN0JJWkRjeWdRMWN6Nm9pTFduMjJZbVMzRkk4U0h6bWRBZHFWS29LbmJtekpOd2tGVkZaSllSYUhYWTl3MWdNLW9SSzFEeTFhbFd6V1VJNFp0RVE?oc=5",
+   "source": "Nacionale",
+   "type": "news",
+   "published": "2026-11-30T15:26:43+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Malaysia\u2019s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
+   "url": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
+   "source": "CoinDesk",
+   "type": "news",
+   "published": "2026-11-30T15:25:16+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Digital Sovereignty Alliance Addresses Stablecoin Adoption Readiness at FPC 2026 Fall Member Meeting",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN2NaQWplMXFOMzdpdVJHN2NBQmUxbVFmdXRuZWM3Q2M1YzhKblE2VmFERkhQRUV3RF8tbmVhYl9yZ09OSnN4Y2tpTWowc1M1SndvQW96ZGFYQmhHZjlGXy1yc2lheXZoNlBvOEhSdzNITHRreXFHbzRiNlp3UWZ2RmhMUFQtYkNQRVFDZmNPbzJpVDE2Z3JGcDJNRHZwTDB6VDU1TG5nVHRYcFR1X2pvaDhDOE1rbXBlVlBnT0FSTU45bFUtc2kybllmSHh2M0RrUllnU0huUVVmei1YRWRpWk9ORm03ZDA?oc=5",
+   "source": "The Block",
+   "type": "news",
+   "published": "2026-11-30T15:25:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Stablecoin"
+   ]
+  },
+  {
+   "title": "Strategy buys 1,195 bitcoin for $71.5M as MSCI index exit hits",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdDVLWWhubjhnaUMzaFZKaUNQRWkzcUJka0pIMTdHRW00dlF3T1pTaXNBZkJ6czNSWk9tLWFVLWdYbVZMMW9Nc0tBXy15NjVaTGxjZkxUblo1cE8tazNZcmNuTURTWDlnbExJU2hYR0NZdkxkeGJhRDFfSVEtd3MwRDdLeDc0MzA?oc=5",
+   "source": "MLQ.ai",
+   "type": "news",
+   "published": "2026-11-30T15:17:09+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
+   "title": "OKX expands payment and savings services for stablecoin users in Latin America",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDZ2tGWnZYNno2UGJZM1dVenBsQURNQ01XSGQ4V2lGT2VKU1BFS2JKdXpmaGpRY3dYYm9jMTVsZzduV1FFNkswakE1T2FTZ05lNTJvZGMzcktoenFVVF9CQUFkaGNvZTBNMU5VbE5mWQ?oc=5",
+   "source": "Crypto Briefing",
+   "type": "news",
+   "published": "2026-11-30T15:13:47+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Stablecoin"
+   ]
+  },
+  {
+   "title": "Bitcoin ETF Outflows Hit $5.8B, Beating Monthly Record",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTZReGdkU0VVM1cxWkhXZ2Fla0xEdGJtNTZBMW9iOGxIQUtaZkdsTmpzMUJhQ1lyc3JLeUpGUXY0blZTQ2I4Tng0UHM3YTQtcGptQmlwQzlPRmZMZ1pDdGxBYlpveWE2emRYUmZNdzIxQmZyWm4tcl8yLUlPY3RmLVpVUnBKRXNvQmhReDAyYWpGTEV2SG8yaU9XYXJ4NmhtUmdkXw?oc=5",
+   "source": "Bitcoin Foundation",
+   "type": "news",
+   "published": "2026-11-30T15:10:26+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Stablecoins quietly power everyday payments and remittances across Latin America",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbG5ES3M2UmN3ZlV5OGN0S2E3V1c3eTlSSjNOVkxRXy1tUXlaajhNWWNwS0NFLWtFRGdjVmVEQ29sRlplcUFtNEptbGdxSGxoRmIxcm8xcFliOTJnWENNM2lNNkctYVh6VzJwSzdvcjdiU240VFNWaXFkLWtfUDVDdXRmOEdSZTlhaWRndkhJOWxrZ002VzFTS1BacXM5VElxM1RCTVpvVjByMHczOTh6SXJ4cXNWM2xSZEdoYlZDLVNCSmcyaUE?oc=5",
+   "source": "CoinDesk",
+   "type": "news",
+   "published": "2026-11-30T15:08:11+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Stablecoin"
+   ]
+  },
+  {
+   "title": "India GDP Grows 7.9% as Money Flees AI and Bitcoin: Can the Boom Last?",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtR1hXVjJIWVp1YnBPeTA2NnM1T0hTREtpTzRnVW4tOUtpX1hXTjVlaTE4Y2FJSS1vOWUwVm1ZOExFMk1keFlCM2p6NWlIalNXQUpPQUZvWGhua3NPelZTVFFmblRza0pqa0lyVVN0VkJrWkRaa0EwYnRwMFNXdw?oc=5",
+   "source": "CryptoRank",
+   "type": "news",
+   "published": "2026-11-30T15:01:59+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin Whales Ignore Market Carnage, Scoop Up 121,117 BTC in Stunning Q4 Reversal",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPblVYYm5qQkFtOW5KUEJiQjNnVE9IXzktWmowRGZpc2xCbmhNTWJOQ1FqNDh1VFptSEQ3YzFmM0tZM1lpal9DU0dyMzZyakkxSE5KSE1TUGthS3NZR1Nod3R1M0V5eGpBZmNlRDRlTUphVGJGRjlpMGtYVi1yTGxsQkFNeFNjekpzUU91Zy1wcktBOTNRdm5yX2EyNWJnQlVOQ0wzZXdhUDlYZGpzdUk4dmtlUl82VzNHOEE?oc=5",
+   "source": "CryptoRank",
+   "type": "news",
+   "published": "2026-11-30T15:01:58+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin Fund Faces 16.5% Loss, Hilbert Wants Deribit to Pay",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLTNEZkhJVmlQYWJrTE01UWRCUGs5Y3FBb01YanpSdlJiSnV6aGFZVHAwUVRrdWVlTEdaWE44aEZKaHBpejRuel9pdG9JX1NSTWZOM2tieUJTYjc0c2wwT25Jclc1RGVSbkdJZHhULUFtcEpBalliY3YtZDRBbFlPYzFCMG4?oc=5",
+   "source": "CryptoRank",
+   "type": "news",
+   "published": "2026-11-30T15:01:58+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Strategy Keeps Buying the Dip, Adds 1,195 BTC During Market Crash",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZzFGM3ZZN3FLUENnMTlROUZoZ1lyWi1feHJfMnFBZzJkMk5fYWszRWpuQ0dtMDVPWjgtQlNWRmlYZ2Z2cERuTjlnMm4weDRyYXNGSUNDZFJyUExMMmVWRUxvVHdvSlM5NVl1VHF5UHpTNDJiYW5PRmk0ZHlTdGRCSy1CZEVHMnNLa0l0N2l6V0ZKZmdTRnBKbGQzc3c0V3dfTjRJ?oc=5",
+   "source": "CryptoRank",
+   "type": "news",
+   "published": "2026-11-30T15:01:55+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Buy the Top, Sell the Bottom: How This ETH Trader Lost $25 Million?",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdDFqTURWSE1zbGgwYnZiOTNTVk1sYU5HSzR5QUVPOUx5bm0wN2hpNHVoa0lqa2pIaTUzMGZXZ1M5M1hlZmxUUEY3dXVTQVlSMEdCbmdqckpVd3M4T0QwRmhIcjFLYjZHMDhUbXlvb2pvQ0lMVFVDd25abXRocnRENkRBYUlmLWcxdzJjT2xLalE4LW1NalNSdk5sZmdfVjFoYTNJ?oc=5",
+   "source": "CryptoRank",
+   "type": "news",
+   "published": "2026-11-30T15:01:38+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "Large cryptocurrencies mixed as Bitcoin declines",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRGRJMGpiLUh5SDRCcWZWd0ZUUjl5ZjkzcWlaSmZKYnd5Sml3dGlBSlJSV2N5N24waHVfMTE2NmFYc0w0aXJYWkVLeDhUMjZPUkl1RFRMQktKdmtCMkhVSG5OWmJ6RUVnSk5GeEpiNWRNSERGV1A4a3JYMk9Ndld0R0dEbXFXRW0wb18yOTVZTnVMXzc1UlBBWEh2ZHFBSDFlNVRkajA2LWloLVhf?oc=5",
+   "source": "MarketWatch",
+   "type": "news",
+   "published": "2026-11-30T15:00:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin Closes Out Worst Month Since 2022",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWnVJYTZGSVcxQ1duTmdLTW1MUzZPSjN0QjdyTk5tRHQwZVE1X0owNDc4QVJRUDc3cHdnS3JHUjViV2xZb0UtTXZ4SldnaXAwYVUzcWZzVmdMcFg5c015T2pTdm9PbnpmU29jenp5QXFRa1pMaDl3UjBEY2ctR2NhaFVPN3BJZVMtTFBrQ2JvMVdOZ1BVajZwS19ibl9nQQ?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-11-30T14:53:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin Price Trades Near $59,000 as November Closes With Worst Monthly Loss Since 2022",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-trades-november-closes",
+   "source": "Bitcoin Magazine",
+   "type": "news",
+   "published": "2026-11-30T14:49:14+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Strategy Buys $71.5 Million Of Bitcoin As Price Slips",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2FQUHNoMDV2NWd2dkJwbjR5em9TeTlLT3l2bm5NU3pLRG00NjdsRFFVZlV3eW9UMGh4TW9JUEZYekFKWmdyeUU2MHJFUHlkSnYwUXhuZ0R2SWdUX2FQazZKS0l4MGJZU05fOW8teWJXcllGSU1rNThuVmtsU3k0dGhHTkZOam9oTVI3T0h5QkExOGE5T2c?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-11-30T14:48:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift",
+   "url": "https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095",
+   "source": "The Block",
+   "type": "news",
+   "published": "2026-11-30T14:47:51+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "Binance's Emergency Fund Is Reportedly Out Of Bitcoin",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ0dld3pQMDZKME1DcU9QV24yRHQweVFlbkpoRFhuaFRBa1g3d0RfVnBlMXBYLThaSmxrWEh0SkpfN2VWdVpwTWkwUTUxSi03ZFVLMkVMSVBOT3FfMmJSN0lVYVNjdnhuWFRjNnpENEdkZGF4U2RTelROa2ZuQzdoUmhJTGRJM0VacnZOV00zamJ5SF9nekVHSzlQbW93VUNMMzJ4Q2k4X3oxcDg?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-11-30T14:47:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Out of MSCI indexes: A stress test for Strategy and Metaplanet",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcEU4QlVBUW8tSVFHVWV5R1dzeXRHQ1c3eEhkSURqZmRmWTRzdzM0dW9SaV9fQW5xa0E1ZHpneDZIbmRoLWdpSWc5Z3c1b2hHdDRjOFlvUlVwRDhLTXZySkZKSHJGa1BpLVhKSkw5Y2xicHg2UVM0RncxLWlRLUE2TjJyMA?oc=5",
+   "source": "Traders Union",
+   "type": "news",
+   "published": "2026-11-30T14:44:24+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Strategy Buys 1,195 Bitcoin but MSTR Slips Below $80: What's Going On?",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS1hLUFRhQkljRXl2U05lZjJtRDhDX0oydmI1ai1sRHFCVm91UmhwbHQ3UGVINThiOVM5clBPaWFfbWltbklfakltVnZuYXlMQnhkNl9mcHFEcHZuY0twaEQwMXpWdDUxSUhYOVpOdjY3QXh6ZlBDVzh2TmZrMlRDOFZiZXl0WjVUcFhXM2dyOFh1dUM2bmc1RFdtRHNORko3cHdUWW5nWUVtYUJ1NXZ1b0VZWjNOUV9VVTRKSmVobUMxMFRTMlE?oc=5",
+   "source": "Benzinga",
+   "type": "news",
+   "published": "2026-11-30T14:42:04+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Trump-backed World Liberty Financial token plunged 50% in weekend trading",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeC1ma05aOGRMenRiSnRJSnNoNjY0M2NtZTVqNFJaTkVfcVRJRlZORDc0ZUpLSTU5c3pGYnlvclM4VS1sZUhkMHZtcGdyVGNfNzJHTkZ5U3BmeWlzVEZZc2RUYmM3djA0RWVRWmdrYmluSjVWeV85bGxmVkhsbHJzZUZ6YVdhdlRuX0ZBSjB0eFZuSkFfSUVnRi1ydmttaVpTY1VsazFCM3cxM1A1TXB0RVZZVHR1WXk1b3c4?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-11-30T14:38:23+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "World Liberty",
+    "Trump-Backed"
+   ]
+  },
+  {
+   "title": "Circle's Payments Push Has Yet to Lift USDC",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWkhWaV9lYmk1Rmx3Y3cxandCS2NmNHFTR0RjX2NaWndhUXZXaS04X09pRFlOVW1BMGc1WEE4OHFieHBEX0h1WVNnWUJqYkNHUzM2TW5EQzF0aldjdHY3X3JzTVhPY3BRNGcyYjV0TVRfeDdock1DSWY5c3BDZkwwRzJ5UEtLQ1p1ZWxjay1KRURJczJINlczWlZlSkFnUHVvRHlFZEZ3?oc=5",
+   "source": "TradingView",
+   "type": "news",
+   "published": "2026-11-30T14:30:32+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Stablecoin"
+   ]
+  },
+  {
+   "title": "Sberbank adds a crypto wallet to its mobile app, starting with Bitcoin, Ethereum and USDT",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RNVBkQmdJZTNOUjhVenpORnR4T1ZsV1RNbjhkOGFRZ3dTWU1FV09RYkFWbTBmdV9ISVlOY1lOdDU5UENsVThsaHpvUjFXcjFmakcxbG95RTE1ekFxWVNRUTNGQVlFM2hvM2FoSFRn?oc=5",
+   "source": "Crypto Briefing",
+   "type": "news",
+   "published": "2026-11-30T14:25:33+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Stablecoin",
+    "Ethereum",
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "MSTR Stock Drops Ahead Of MSCI Exit, While Michael Saylor\u2019s Strategy Adds Bitcoin Amid $14B Paper Loss",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNXzRRYjZfa21SV1FHUVZoUHlaWXQzUHhRTnhXb1VvbzRONzQzVlROaFBpWi1nUThQaVR1MEgydmdITmRYMGhLVkJjdkNlVG56bHBFQW9NbURxNXNMOFNXbE1zUkNTZHptSmdyZHoxdF9QSGVqMnNSc1Rfc3VMNHZrbzl2Zk1mbDk0aGZQSDJndHVHbkhhdHJzVi14TjZnSWdmQ3FuQkpSUTN4RGNoUmg3a1paZk1SeWZQYl9fUUdYemd2dmJmSHROTWY5VE16VW9iNmRhOG9Qamg3dVNxMWF5aVJWTW9KdXlyeWVPeExJcXFBVnc?oc=5",
+   "source": "TradingView",
+   "type": "news",
+   "published": "2026-11-30T14:24:42+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Strive (ASST) Adds 48 Bitcoin for $3 Million as Holdings Reach 43,452 BTC",
+   "url": "https://bitcoinmagazine.com/news/strive-asst-adds-48-bitcoin-for-3-million",
+   "source": "Bitcoin Magazine",
+   "type": "news",
+   "published": "2026-11-30T14:23:45+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "DeFi Development Corp. adds about 4,308 SOL, extending treasury streak to 12 weeks",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hUElFUDh5LVFTQTVPZmJFMThlQllkWEg2dnFRRExCLTVtN2twX1VUMm5TSFdhQVM0YTNENFRsMWVjWnBxWFgyOWwzUk13ZVh1STBRVi1DTS1jYy03TUQtdVViRlRYLUlhdHZja0d2cU8?oc=5",
+   "source": "Crypto Briefing",
+   "type": "news",
+   "published": "2026-11-30T14:23:35+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "DEFI"
+   ]
+  },
+  {
+   "title": "Strategy buys $71.5M of bitcoin, repurchases $227M of Stretch preferred (MSTR:NASDAQ)",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdUg2Nmk4SjI5dkxWcUo2Tndhcl9HbnRGZEE0S08zTWQxWmVXX29WVFpTb1N0QzItZGRkdi1FVHI0QnJHdjJHUm1mMjNHVVQ4Wnl2MnlfM19CdnlJMFpYNVZXaGF1YTdJYy0tc0dGUC1KaHU0RTlTRzNLQVBPakVTaHFmN3dwZU11Q0MyODJFMWpQNGVXQVdoY2tGTVE1c3VBWWxyQm90dEhIQQ?oc=5",
+   "source": "Seeking Alpha",
+   "type": "news",
+   "published": "2026-11-30T14:19:05+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum",
+   "url": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
+   "source": "The Block",
+   "type": "news",
+   "published": "2026-11-30T14:18:05+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Ethereum",
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Strategy Adds 1,195 Bitcoin as MSCI Index Exit Looms, Holdings Top 852,500 BTC",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIZ2ozSmNDNzkzdXZVSFl2dm9QcjNVcmVhWkh6a3YzQzFhTUZPbjVBUHdkaW9OcmItck9mM3NKanVZY296RVRjbFluUHY1MEFTR1NiNG9qRzFaSFNRd1hyaTEybzJScGh6WkhETmc4cmViRjYwTEE?oc=5",
+   "source": "BigGo Finance",
+   "type": "news",
+   "published": "2026-11-30T14:05:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Strategy (MSTR) Adds 1,195 Bitcoin and Buys Back $227 Million of STRC on the Day It Leaves MSCI",
+   "url": "https://bitcoinmagazine.com/news/strategy-mstr-adds-1195-bitcoin",
+   "source": "Bitcoin Magazine",
+   "type": "news",
+   "published": "2026-11-30T14:04:03+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Top Tokenized ETFs by Market Cap",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zWFpsQ0xndFBVeFkxakVrWDVZUFpwNmRSdk9jLWQ3WTlUYXhBOWtnTjE1RXhaN0xPMEQyZGFfd1pRVTlYOF9hZg?oc=5",
+   "source": "Coingecko",
+   "type": "news",
+   "published": "2026-11-30T13:59:20+00:00",
+   "first_seen": "2026-11-30T12:00:05.546261+00:00",
+   "topics": [
+    "RWA",
+    "ETFs"
+   ]
+  },
+  {
+   "title": "The Trump family-backed World Liberty Financial cryptocurrency fell by around half overnight, dropping fr",
+   "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxPWGk0OGJPLVFQTDFubmlaQkRJSm5CRk1mRWV0WlQzU2U4MTE5OUpVbExCcGw2M29oc2Z1Ui1EcE5SRVc0NWFIRHFKc0Y5TmZGVDNvN3A4UXE4NGE3TVhYdUctZVJ1TzdESUFmbGRuT285S1BSVDZZWUI1Z3pXNTZxVFZLQjJiSUMzTzBPdWUySTZndFE0UzFUdGdKVGlBRFYtclYtRVYtUTNOSDQ2WVV4TUZXbmdwSEtUVERCaGZyMUxrOEdHSE5kZDhoZWMtZmlfQThhOXNaUkVsbzgxZmNUcFNmeEpFR3R1dTQxQWNuVGxGU3d6djFqN0x4cS02bWlaOEtsTFBGVGlzR1FxbFlxdW1FNjlTMU5WMW9Nd2g0dVdpYzhEZzJYd2RxWGRXVVFNVkJraUhTa1RZUDdPOU5teVNnTk14R0RxdUtLRlhVUk5iQjczS1R4ZmdiUlFlNEVSVFRsaDFHY25ZbDZyRUZOVFVULWliMDhiSUl0c21adlBPUElRWGxv0gGMA0FVX3lxTE9wRUV1M1I2LUFqdFZZMlJsdkt0WnVubWRWUWgxQ19IUmxJREN0eVZzLUJvWVVLNEdRajFUVi00Y2xVSV9lQ0ZjakZ6cVB0MDV0SDRTd0lIamt4SU9fNWVoMmExR0JuaThsZzZnRG00dVhZU2dSdzZkXzFzalI2S3lobVB0RVRlYk9ibVBLWTJOZjhISDZRdTF0M3JWSGtXRm9Vb0VKT0Jram84ZGdDLTFWck9xcVhvY1RPWTMxZzdHQjNUNV9xeFVkdkIxUHp5azdEMnc5Y2RPRDNWMzlrQV9XWHF2X3hBVm9wVHpfdFBTMlBRdUp0Z0wySWlZY3RFaVNESGpSOTFNQkpuZ3JqWXIyZlE2UmJtbkhPNm5DMUNVWkZ2TmZmQ0VmVmdyTkNPa0diVTQ0M1RVcFhOTkNyNndETmEySG1KNXloSWM5ZlFreDBkM0ctT1BFdnlGc1N5ay1xUHlPQ043UTZPOTF0YlRQUnp6eTRfSEgzSzFxdzVGTVhKQ29OZTBoWjBKcw?oc=5",
+   "source": "The Times of India",
+   "type": "news",
+   "published": "2026-11-30T13:49:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "World Liberty"
+   ]
+  },
+  {
+   "title": "Kobeissi Doubts Unpublished Finding Affects Bitcoin or Ethereum Today",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZEItUi14cmZwUmNpaFF2TnZvaXRvVnhuOXBfdzRwTEVzNnppaklyUDhXaUNKVVVTazc0M1MxR00ycUk2Q3BnTXlCS19QYUlqem5tNERqSVBxZnQzWWV6bG1NYUV2UFhValNVOENlMFZ0cXRZRzU1b2MtQVJNaUN5c3B4UndZUlJhc0hKVEthU1VMS29wajNJVTl5SW1BTHVLc0k2bzdCZVo?oc=5",
+   "source": "The Defiant",
+   "type": "news",
+   "published": "2026-11-30T13:43:03+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Ethereum",
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "BitMine adds 7,640 ETH, pushing its stash to 6.09 million",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lREVhTmFMSms2LVBOenZfQlpfdGt2OGFvUGhBbDFBSzRIbFpMYVIxaGNzZm1PbUVOYnZDbkpISnlfbHBXdnMzUHJ6eUppQ2FnTEJEbk8xTFZLQ0ZPc0ZRdEtSMUhjNTZ4aGhJWFAzeDFNSVIzWHVN?oc=5",
+   "source": "Crypto Briefing",
+   "type": "news",
+   "published": "2026-11-30T13:42:45+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "Bitcoin Loses $350 Billion in Crypto\u2019s Worst Month Since 2022",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVlDd0dvSHlqMEt6al9nZlR3cWZtSkJnRmxfUGhmSWFRdU5Nbm81a0NqZld3SF9OMXVEVnRhLS1EVm41dms2dnFQY1FKeGVwYXNfWmMtS05DbktQTzZwMWl2TXE1ZU94dzZDV2lraFphYUlvTnZkSTdmUkhwdnd1M1JRVE52UXBKNDYwdUhsbXV5M1dBTlRtWXlmWVlkUHpFd2h2V1ZR?oc=5",
+   "source": "PYMNTS.com",
+   "type": "news",
+   "published": "2026-11-30T13:41:38+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
+   "url": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
+   "source": "Decrypt",
+   "type": "news",
+   "published": "2026-11-30T13:37:59+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Form 8K DeFi Development Corp For: 30 November By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaFpNNmh5VUFHVGF6TXc2QnVOMkdnNGlGaDRRZURkRzE1ZVc3aTM0Y2UtVy1mQnMtcGo1d2dMaVhaOVRBTEhVM0RBRXVWQUhMMExvYTN5LWdQdF9SUmJBbGhGTzJBenFxRzFjMlB4ZVRvUUtEMWhfMlNIVHpJOFljc3l2WTM0Qm9iSTlrNXpjdkNVYXgyLUNnNHBhcm00bF9xbmdjalhFYjdiUQ?oc=5",
+   "source": "Investing.com Canada",
+   "type": "news",
+   "published": "2026-11-30T13:37:47+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "DEFI"
+   ]
+  },
+  {
+   "title": "Binance expands tokenized securities trading with over 1,000 Hong Kong-listed stocks and ETFs",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdVFQb2NTQ0piQnI5emNGSnVDV28xTEJNOGpZWGp6RkswdnN2SzEyV3cyUUYtenJXYXg4c2RweVZvamwtcnNVUmx2aWg0QVAydHk2NWNSekc4MXloTTJRQjRLU1lCalpUOXFWa3JsSnB4eERIekVsOGFadV9MT2tzeW5UMUNKeVQ5YmRKN2RjMHcxNGstcDRZNUNxTjE?oc=5",
+   "source": "Traders Union",
+   "type": "news",
+   "published": "2026-11-30T13:36:30+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "RWA",
+    "ETFs"
+   ]
+  },
+  {
+   "title": "5 lessons from the World Liberty USD1 pool freeze that trapped Dolomite lenders",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ISldSMFBaQlV5S3ZBU29UN3pvNUJFR19vTGFadmc4OERFVmc3ZEstQlJneC1BX2ZhU0ZXWmw2X19JYTl1N1BOdmQtUWFBdUlvQjdZVngwT001QW1UMktGcDdJbw?oc=5",
+   "source": "qz.com",
+   "type": "news",
+   "published": "2026-11-30T13:27:27+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "World Liberty"
+   ]
+  },
+  {
+   "title": "Bitcoin Sheds $350 Billion in Worst Month Since 2022 Crypto Rout",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaV82OXJqTlVrc2EtOEJGMWZnN200cVdJR0JSeXhrbjRBLWs3eV9jZDI2UkNMa2RFZzV3U2w4WnJ2LTNCc1UwTWZIM3JFRk5lOVoxc21vXzkweUtmOFJsSUpUb3VKSHpkY1ptWURhREdvUFkxX18zdFZRdHlEa3JuUDRqRzBMQ0xWN0UydWJRR2xkWXVVMXZQMHAzRVNUdXhjU2Rsajg5STFiMjFCNnJ0OTBFYjc?oc=5",
+   "source": "Bloomberg",
+   "type": "news",
+   "published": "2026-11-30T13:25:15+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "MSTR Stock to Be Removed From MSCI\u2019s Global Equity Indexes",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdVJkNlhqamdXTlgtM3JsU2QyOXVLTnQyaXNHZlpNY1Y3VVdGZWhBeldZUm1vQ0VYNnlfUnFVeXZpS21heHc4cXdvcDdVNUF1WGJxUVYyMUk0dExrb1htNVVsa0NfUUhFN3VwQU1lWnRncU9wZ2ZoNmpjVWFyOUJBZm05bkJlM0lSQlJIMm5kNVB6Y2sxT2ZwaEtNNDBod9IBowFBVV95cUxOa1h0OXBxMUU5Y01rSWpOU2stZGttazU5eW1rY3JsWk9PMkRaSVFGMVlQcHVwRlRWZ09TWmFRUjRsamNzdHdLaEFTR1c2VXZJeFBLM0JCTnpMY0lDbS1KRERzM0p5NDM2aUowcWZkSDNBMmplWFdCT19MbEZXOUZkd29zQU1kcG9kM2xlUUh2QklFUElPakJxSmpwQVhBdnRKVVFB?oc=5",
+   "source": "Coinpedia",
+   "type": "news",
+   "published": "2026-11-30T13:24:29+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
+   "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "type": "news",
+   "published": "2026-11-30T13:21:58+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Trump-backed crypto venture sees token plunge by two-thirds in weekend rout",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTFd5NjNDazBoc3ZsekVzWFJiVjhIbjJCNW1vV1lucURsRFB1bHFUQnQtVElFaUZQNGFjWnMzLUVVRFEtSFZCTnpYSnEycnFnOGFlcXBNdTE1SGJ1Y1d5UFdueGxhTGdhR0xjX1hpNW9YMFAxNk9JVFU1TnRQSFF4UFA1dHRnaGVsc2NnTWg1MWZ2elY0UXl2ZWd2RHh1eHpmWFMtTnFMazZMU0xtdXpSZGY0TVk4cW1HdFFONmEtUkptSV9IenZjekk4NE1pMnNtY3Q3R2RR?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-11-30T13:18:10+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Trump-Backed"
+   ]
+  },
+  {
+   "title": "MicroStrategy Buys the Most Bitcoin Since September: What Changed?",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hTGxCLWtncUZmWHJmS0VJeUdVZ0g4eEh1U2RYdnFqSWp1VVFKUDJkd3NlbldjR3JCdEJoTmRmQXl4VE1lT0NCTkNxWmtabTNZU3V4QnJBdTNJNlZkM1o2dG1XTlg0c05QZEw1Ty0wOUtaZnYw?oc=5",
+   "source": "BeInCrypto",
+   "type": "news",
+   "published": "2026-11-30T13:18:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Current price of Ethereum for November 30, 2026",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxWC1aNkFJbVYwNF9pQ2NzQ2N2ZG9CdFRoRTRvWElIXzJIelJINDJGcnVCYzlld3JLbTJ6ZGFERFFGODJtNDN1X25zZjNIQnpPdTVfQkNIWlM5TEVVZFc1bU1OU0pvU0lB?oc=5",
+   "source": "Fortune",
+   "type": "news",
+   "published": "2026-11-30T13:15:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "Current price of Bitcoin for November 30, 2026",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PeG1UTXJkNllXRW9NeU5wbmIyZUdtazliSS1uTTVPSFRwS2xoc3NqODNISE5pMm5QMVI0X2F4blNfODJkZUV3RnJBM1NoSTl5SDVwb1RfUW1JYkJQWVBHbm0wVWd5T2c?oc=5",
+   "source": "Fortune",
+   "type": "news",
+   "published": "2026-11-30T13:15:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Strategy Acquires 1,195 Bitcoin and Repurchases $227 Million in STRC",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOelF0eXhoNkNRX2hKdUltMFV1aXJvamVONUg5VFlJWGJ6dkFSd2NSZS1uX3ZVZElVdlJaM3hGYmRaX19uRm1nMkFUaW16RE9uTjgzd256UHFabTRJelZ4SnRsU2w4LTVUTkFOVXJ4bW51b09hYkVodGNRME5hSGtGTE1ITjR3R0RoUklDREotOUU5RWNNMWxwcEV0VGpYZ21UWTJQTmVnY0NWd9IBrwFBVV95cUxPVEZ6Y1puaUZkUUtjZUhjakI3dmVkQlBoUFdVdVNXTE9UNk1fMWlYc2lpTFNYTjltZGs2VWZ4TU45YXdLY0pVYmdXZE43eHRMa082ZmJ2SmRwV2xORGcyX0lGUGFfaEdHRjlCNE56VW00WmcwdFhKYTZfdUU2akR3djhsWkN0VHU1RnVMbnNXRlowNXh6OUhEZDhrVXFSMnRONHIyY1dJRFJWc2lXa093?oc=5",
+   "source": "Coinpedia",
+   "type": "news",
+   "published": "2026-11-30T13:14:04+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
+   "url": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
+   "source": "CoinDesk",
+   "type": "news",
+   "published": "2026-11-30T13:11:34+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Michael Saylor\u2019s Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions",
+   "url": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662",
+   "source": "The Block",
+   "type": "news",
+   "published": "2026-11-30T13:09:38+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Michael Saylor\u2019s Latest Bitcoin Move: Strategy Acquires Another 1,195 BTC",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGdXpqb3lhTEhYbldCRlk2Slg3NE53ZWFDdVdHRTlmTkhiel9kdzFWbjN4ZXc3MERPSW1yWjhySjhSNWF6VFh1VExjN3pjXzFjbHNTck9NZVgwR2R3Q2dRY1pGU1hBVk9RdjAwQnB0ejc0UQ?oc=5",
+   "source": "Kriptofoni",
+   "type": "news",
+   "published": "2026-11-30T13:09:26+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Strategy sells common stock and buys bitcoin in weekly update",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUmtHZU4yNVFnMVd6UmkwTzdneEJVaFNUN0dSekVaUHBKLTV2TENnU25qa3cyZkZ0WkVaZHBlTDlZYnJoNFd4MFhKQmZscEV4cVVOWnZteGtGLWRtU2JCWnMtVUY4cXBkaW4tc3lSWDlRcnNzdVpqWDU2SjgtTl9CRHFIVEk1Y0F1bTdsQU1fWVBpNzVMV3ItdGdTQWpFNWFnRjFXQnczVzFoNHBsa3EySk5LRHByTW90RHNXZG5ndUZWRjJC?oc=5",
+   "source": "Investing.com",
+   "type": "news",
+   "published": "2026-11-30T13:07:45+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
+   "url": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "type": "news",
+   "published": "2026-11-30T13:07:10+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "ETFs"
+   ]
+  },
+  {
+   "title": "Strategy purchases 1,195 Bitcoin, extending its long-running buying streak",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYM0V4NGQ1RG1UeHJWYmR3d3VyOFFmaEQ0NUFkOUxOaFAwYXRiem1qbWI5Mmd0QmtPbUFmZW9EeG45b2wzWkhtTWRKeTRVY3dJQzJoOVF1VnBqWkJfMnE2SkptZmR6a1l3Y0Ew?oc=5",
+   "source": "Crypto Briefing",
+   "type": "news",
+   "published": "2026-11-30T13:04:29+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Strategy Buys 1,195 Bitcoin, Repurchases $227.1 Million of STRC",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlVxcWhjaDRQQXBPN2VrUk1oaktXU0JfYXpJb2tOSV9Fc0YyTUhfb2h4dXVYVlhmekxWSzBIV0FDOEF6ZlF5YWpPWE90TExadDZncXg2ZnVBUXBhQ2dIVS1DLW1DZDAyWTNqdk5GNGZ6cTBjekpBamQxaEZtNFZnZGcteUZxX0RVajRFMjJldE4xQVBGN21taHN6azZjajkyUUZYbHlBRFJoS3liemdhenpxbUdWWVFxNFU0Y3JsOXQ?oc=5",
+   "source": "TradingView",
+   "type": "news",
+   "published": "2026-11-30T13:03:04+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
+   "title": "November Earthquake in Cryptocurrency ETFs: Bitcoin and Ethereum See an Exodus, but XRP Takes a Different Turn!",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qblA1ZzBibUtmRElKWmZJVGlweXp5c3hyb0ZObDJrN2x0V19ndU1paHkwQTg1LWNmVkV4QlJwX0tJWU5SY0xTVHYteTVXTF9uaTNsQXpxS0Y?oc=5",
+   "source": "Cryptonews.net",
+   "type": "news",
+   "published": "2026-11-30T13:02:59+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Ethereum",
+    "Bitcoin",
+    "ETFs"
+   ]
+  },
+  {
+   "title": "DeFi Development Corp. Extends SOL Treasury Growth to Twelve Consecutive Weeks as CHAD Demonstrates Price Stability",
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOX0JHM0xBejJMbHFJQnlnWXY1SjB5T3J6NVkxQ1dCY3pCbmc0MUhCQl9jRmg0V3RRWjlNWDFUdTFNbzNEUTlhVmFFNjVtWEZTejlyVWsteUtHQjRxdnpGUlBudTFzSlE2WS1NTkczY1VLeWJsUlp3LXI5Nm9KaFhaX1Z6Szk4OHkwb2N5eHF0aEIzd2lJbF9iWUlaSkRyOG0taDhIdXBPV21YZHhkekhyOFpHZkh3ZlpELVlReFBrNWV4Z2xDT3IyNVE5ZW4yLUVZUnVfRHBDR2E1WWFGQU5Ma3EzZG1fVFNHTUN5X1loaHUzcU9Xelk0djZYY0tFNVA3ZmNHNDkwdkVRSURBVGd6NkVDaFFQa0FEMDdYXzVvX0xOUDVyeUl5WEVRR0s5M3M?oc=5",
+   "source": "WBOC TV",
+   "type": "news",
+   "published": "2026-11-30T13:00:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "DEFI"
+   ]
+  },
+  {
+   "title": "Binance Opens Hong Kong Stocks And ETFs To USDC Traders Starting Dec 1",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd0UyV1JPMlpCMWdUWHhyck9vcWJmWUV0SXNXMzBoZU9ETGtvMlBrRFVXQm40Mm5QVVdjSFJnTFJ3aVU1a2pLYklLMTNtZ0hTRDk1UGhtVG9iY256WVZueG1QT1JzQURpSkxtNlBmRHlRVndMd0RybXpKNDVndVFodGtuZEU2TFlGWnlTc0RGaDhFMHZJR3ZzVjh5MFRnQ25sVTBXZ29Gd0RxMWVCZU9BQTVhX1U1c19aeXV3?oc=5",
+   "source": "Crowdfund Insider",
+   "type": "news",
+   "published": "2026-11-30T12:58:14+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Stablecoin",
+    "ETFs"
+   ]
+  },
+  {
+   "title": "Strategy, Metaplanet exit MSCI indexes while holding 895,000 BTC combined",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41ZEQwRWxTcTJyS0o1bjZtUTNpeVNDSm5wZDZTc3ZiaGg1eEtHV1FUMW1qQjllWE5jZy1pZkxTT3NxQTNYVk1jeWJZZm1uN3FpV3dyd01BMU8?oc=5",
+   "source": "Cryptonews.net",
+   "type": "news",
+   "published": "2026-11-30T12:57:39+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
+   "title": "DeFi Basics",
+   "url": "https://www.theblock.co/learn/defi/defi-basics-444901",
+   "source": "The Block",
+   "type": "news",
+   "published": "2026-11-30T12:48:17+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "DEFI"
+   ]
+  },
+  {
+   "title": "What Is DeFi? Decentralized Finance for Beginners",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kYTJ4aXU3MTF6X3dGMEpYMHpCUlp3Vk14cFRwOUVkUWtCVWMyV3cwbV8zSnRrQUlBdzdkY1NGUFVSeW1DSkdZUXdYQXJhMzFHMEZ1U3k4MnhEUXFwRTlnMmduVQ?oc=5",
+   "source": "The Block",
+   "type": "news",
+   "published": "2026-11-30T12:48:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "DEFI"
+   ]
+  },
+  {
+   "title": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
+   "url": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022",
+   "source": "Decrypt",
+   "type": "news",
+   "published": "2026-11-30T12:42:26+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Top BTC Holders: Who Owns the Most Bitcoin (2026)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MdWllQUNPSVJVR2hxNjZxOG9KeHdscVoyTVBveTF3b2dtNGpqQ0l5Uk5kZkF6YzdBbTh1UjFlQTd4RjFYSlZVbTViNjBBUXFSVW5xd1h2OFZ4NE1vSXFHS0dKWnNyVHVmb1FSX2VpZlExV1V6WHRlZG00Q3U?oc=5",
+   "source": "Arkham",
+   "type": "news",
+   "published": "2026-11-30T12:40:04+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Trump-backed World Liberty crypto token falls around 50% overnight Friday",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMkFFVGRJQkZKdUFQdy1RdzlOc1M2UTJmdzU0ZFFhelZLazVCS0ppelFXRGF1RFVKN0wyOFpVeWNGdjlLNFZrcXN1OWFKdU1Hc3dYTFJuSUFEQk5uYjF3T29rNk81UDFfTE9YNEpOSU14OU82RUQ0aDc5LVA5Z0F5QURCUmJBZFIyQ0FSRkxFbl83b0NKb1BldDktdUZiSXE1TFRzbzMxNU83dXhWOUcyb2k3TEFJT2dXR2Q3NWhjcXpWYW43dUE?oc=5",
+   "source": "BNN Bloomberg",
+   "type": "news",
+   "published": "2026-11-30T12:38:28+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "World Liberty",
+    "Trump-Backed"
+   ]
+  },
+  {
+   "title": "Strategy\u2019s MSCI index exit may weigh on bitcoin\u2019s price",
+   "url": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
+   "source": "CoinDesk",
+   "type": "news",
+   "published": "2026-11-30T12:37:47+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Strategy\u2019s (MSTR) exit from MSCI equity indexes may weigh on bitcoin\u2019s price: Crypto Daily",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMWlmMGN2T2JvU0hYamNkMWVsZjJOX2RLRnFCaVFvVzdTRW05ZXd4cHNpSlRnN0FTY3pzc3VIRkFRVmExYU9IdDBQZ2lnN3FtNjRza0NsTzc5UUJmM04xQjdOYmkydElpZnZmS29hX2Vual8yQXdHdFhlVjJYTUlZOERwOFo3b2tvLU04RGVqNUpzcWl1M1lERHM4TjZBMEtOQW9rbQ?oc=5",
+   "source": "CoinDesk",
+   "type": "news",
+   "published": "2026-11-30T12:37:47+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
+   "title": "World Liberty token crashed as lenders could not withdraw from a $105 million stablecoin pool",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16aEdockNpZ2VJOHVPMWtZZzM0eDNBOHp5d3l1ZlpLVlJ2UmZCSXN5dU9HTkFRTnVob1VwUjBFOW5yc3VoVkNkZ0cwNTRuMnBobmxQT2NubVNrbEdGcklyVEV1eThFT3lpOVM3OVZZTzJVdGM?oc=5",
+   "source": "Quartz",
+   "type": "news",
+   "published": "2026-11-30T12:36:54+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Stablecoin",
+    "World Liberty"
+   ]
+  },
+  {
+   "title": "Bitcoin Just Flashed a Rare Signal That Could Trigger a 40% Rally",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFY2djNWelRnbnNyd19YMG5zTTZsRzhJUEZpMV9ibjE1U3hRN2lhTXhjWk5zV3dvNzNTYW93Yi13YUxPa3dFWkdvSGlQbkcySHVIYVpiM28tU0QybWpuazlRTkpkTFBCd21meWdKX3lMY1JmX2QzS1p4aDFWN3JxYmZHQnBhVnYwYlp0anZ0VU03dURSNU1jdGhCQlN2MHRzSnhDVw?oc=5",
+   "source": "CryptoRank",
+   "type": "news",
+   "published": "2026-11-30T12:21:48+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Live updates: Bitcoin slips below $59,000, eyeing almost a 25% loss for November",
+   "url": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
+   "source": "CoinDesk",
+   "type": "news",
+   "published": "2026-11-30T12:10:44+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Euronext Crypto Index Uniswap (ECUNI.AS) Seasonal Returns Chart - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BVFl6aUpRdHI1WE1oci1hZHBjQmpfaUxNWUpJMElfSXVnVXZLRGlJX2ZBeU05V2k5TUxMeURuS1FrZkNleC1tQnBYVEE5dkhLYnRPdjVYOEM3ZU12RTU1aUFKR2ZLUms?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "type": "news",
+   "published": "2026-11-30T12:05:04+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "DEFI"
+   ]
+  },
+  {
+   "title": "Binance\u2019s Major Expansion: Over 1,000 Stocks and ETFs Set to Launch Tomorrow",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzM0xXU1RtTE0zUkZWQkZIQ2Fqa0M2VkxoQXhJQ09tT0gxX3dONmNSMmJiVlpLM3NXMXkweEVyaHA4elh2NXRmdXh5eWp6S3hpMFdzRVJOY1lSbGEydzF2TjVPOG5IMEF6ems1ZA?oc=5",
+   "source": "Kriptofoni",
+   "type": "news",
+   "published": "2026-11-30T12:04:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "ETFs"
+   ]
+  },
+  {
+   "title": "WLFI crash puts World Liberty\u2019s Dolomite borrowing under scrutiny",
+   "url": "https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "type": "news",
+   "published": "2026-11-30T12:02:54+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "World Liberty",
+    "WLFI"
+   ]
+  },
+  {
+   "title": "Introducing RWA Earn: Explore Real-World Asset Yield Opportunities in Binance Wallet",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdVQzYmpONVBWeTY5eHdnTUJjSXdmTXYwazBZOHdZVE1hYlFPS3YwalIwa0NVZnBqODFMSzJuZXg1NDJCcndtNW1RUm96QTJqTG56Z2Z0ZGNBNk5kZmh1eU5EVnRpdVp1c25IMVdrLXI3aUN2TzZwWlZqT19QRzZkeW1wMVVoVUxYaTlrNHU4S20?oc=5",
+   "source": "Binance",
+   "type": "news",
+   "published": "2026-11-30T11:53:45+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "RWA"
+   ]
+  },
+  {
+   "title": "Jupiter reclaims 71% of Solana DEX aggregator volume, first time since July",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQaU9OSEtXMGRXa1JvUUJCN2lob0RmMEtCZzZNQ3o1YzA5bnhFd2ViUmwwNHhUVG5oSFNrY3FPenFHOXlac244SmtjeUtSaFRIRGdRd0pKUlNyNVZCVWJnRjBxcGFkdFJGS19USkMzQl9kNFZQaC1pUVRiVQ?oc=5",
+   "source": "Crypto Briefing",
+   "type": "news",
+   "published": "2026-11-30T11:51:57+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "DEFI"
+   ]
+  },
+  {
+   "title": "Bitcoin Drops 23% in November as MSCI\u2019s Strategy Removal Fuels Selling Pressure",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oRHlfZ1VIU3hrcUhhWnNHRm1nUW5Ob3Uyc2pyT2xPMzVTa3R6ejJrT2FlMDh1RG51N2lGY1ByN3g1aUhqLVdSVmNZMF9Ra2lMTFl3WQ?oc=5",
+   "source": "bloomingbit",
+   "type": "news",
+   "published": "2026-11-30T11:38:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
    ]
   },
   {
@@ -140,11 +1406,11 @@
    "published": "2026-11-30T11:31:42+00:00",
    "first_seen": "2026-11-30T12:00:05.546261+00:00",
    "topics": [
-    "Trump"
+    "WLFI"
    ]
   },
   {
-   "title": "Bitcoin set for November drop as stocks rebound, options traders turn to puts",
+   "title": "Bitcoin on course to close worst month since June 2022",
    "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
    "source": "CoinDesk",
    "type": "news",
@@ -177,17 +1443,6 @@
    ]
   },
   {
-   "title": "Justin Sun Takes Aim at Trump Family\u2019s Crypto Project as WLFI Crashes 50% and USD1 Loses Its Peg",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONmJaYmxOcG4xcDBtUnZKenc0Zk1kcTZPMGc2cWU3YU8ySjZlcTFjU2lsaVJLcTVqQWVKallpbVNjQWhSdGZIejRESFZtWWR2elBGSkpJSGNjVkEzZXV3UzZvN1pNSnhGTk5rNzZzMmtubm1MTFdqVWR1OEtyRHZ1d2FKcDNJZm52OTFVTHRHSTdjSzEzSnh6VWw3WU1HdmhTX1B2MUg1UHFZNEl0NVg1TXpwdXAtM3VPVHFfZ2JVZnRaV2hzLVpreVZpbw?oc=5",
-   "source": "CoinCodex",
-   "type": "news",
-   "published": "2026-11-30T11:16:00+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
    "title": "India's Enforcement Directorate searches Aspora premises over alleged stablecoin remittance scheme",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRTlqZXN6M3BpdkJldUV5RGl2YTJBaGR0VFFUdHVhdVcwcTFOZzJhQ1pBTFd0YnlRd2hlNl9NakpoYlJDN09iSnpBRkhWcjdXSDZiMVlxcmlYZ3ZCRk55TnNRWjd5RGtHdEExMXlCS0RaZ3BWTTlZcFpBM3J5SzVUcGxPZVEwRk9wNDQ5WQ?oc=5",
    "source": "Crypto Briefing",
@@ -210,6 +1465,18 @@
    ]
   },
   {
+   "title": "Weekly Recap: 457 Bitcoin purchase and MSCI proposal-linked share decline",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPci1aUWZ0MFg2LXFGMzdTTGJjSjh4V2w1QmQ2aW1tMjMtX2pRcjk3ZjF5dWl6UjRZenMwWW9ZcVlSVG93bUxPcEtISzIzczA0SUQxNTdQVERTcGVTRUJEbDE5VFZWR08wUDVlQ3NZcE1NRFBBd2lzaENBM0syaUVnM1haN2czSHRycDVScmhmQ0xMMlM3V3BETmxqUFhnTHV6Zy1ZUWhDNmNmV3VRWkNQWlRYa2JKU1RNUFltSnY2T194SXJsTk95V0l0cFlqNlE?oc=5",
+   "source": "TradingView",
+   "type": "news",
+   "published": "2026-11-30T11:00:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ]
+  },
+  {
    "title": "Binance Pay, DK Bank and Tether plan stablecoin rollout in Bhutan",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNGhTRHBkWmJXd284U2ZjOHdNc2ktOTdCWFRKSXVyYmVPeGNFVi1vc1hJTHZkM21pcUh3VlFxRHk3TmJJUF83b05BeFg4eDlHcW5mV2h3T1h4UmJpLWJXN3o1UDAxQTFTSEtBcGd3NExEbFJ1RHhia3lVUHBLWGkwYWpoS0hSeUxuVHFpeHJPWExoSkJEREc5d0pCbVN3RWZXU05MRWRqUFVFM1dNazlXd2tLOHVQamthR0E?oc=5",
    "source": "Electronic Payments International",
@@ -222,25 +1489,15 @@
   },
   {
    "title": "World Liberty Financial Sells ETH and mETH to Repay Debt, Says It Sold No WLFI Tokens",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeFJUTkFyNHUwaHRocjJRT004V3BhU081S2xlM1VjNV9EV0F4MWZnbkoxakQyV3RaWVdpOFBQTG91amFfOEtoaUhxczN2Vndpbm5SdVVnbFM5TWZpU3dsaUFRSEtUcDVtR2VpYWxNUG05SGtxcG9XZHBXbWtHUXVfYzhCZHpoWElQbnc?oc=5",
-   "source": "CCN.com",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVExXTnM4UEY2YmU2VVd3NzdZN21iZU1wdWllUWVvVVNyNXp1Q0dwY1Z1alJWbGUxcmRlODJrVDFwSnV3QVF1XzZRNi1vcUNiekpuelBFdUdELTNEeHFkUi1tWU43M01Dd0ZTRXhuc0VfSE1FdU1EQXdoUnFEdTVOeC1jUXFwVmFWUS1JQTBKeVoySlQ4QVB2b2tjVFRPQTA?oc=5",
+   "source": "Yahoo Finance",
    "type": "news",
-   "published": "2026-11-30T10:34:28+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
+   "published": "2026-11-30T10:32:15+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
    "topics": [
     "Ethereum",
-    "Trump"
-   ]
-  },
-  {
-   "title": "Alan Rogers: Trump family-linked World Liberty Financial plunges 70 percent as crypto MC hits $2.103 trillion",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWWhZTmtPdXk1R1dhVm9ubDVHNXNqUWhJT0lYbklkekR5NGFqdDFlUmhyTTNSS2RsX0NCQzVHNWRnck9EXzcxVWZxRkxwYXhIbUJoRk1ibzNXeEc5Q0k2QkZ6VlRmLWpiUnVBVWZTRFBXYlVGa3pfZVNvSmN2eHhyNENUOURiMGppdWg2dnNhUQ?oc=5",
-   "source": "Traders Union",
-   "type": "news",
-   "published": "2026-11-30T10:33:43+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
-   "topics": [
-    "Trump"
+    "World Liberty",
+    "WLFI"
    ]
   },
   {
@@ -251,7 +1508,19 @@
    "published": "2026-11-30T10:29:56+00:00",
    "first_seen": "2026-11-30T12:00:05.546261+00:00",
    "topics": [
-    "Trump"
+    "WLFI",
+    "Trump-Backed"
+   ]
+  },
+  {
+   "title": "Binance Expands into Hong Kong Stocks: Over 1,000 Stocks and ETFs Listed, HK bStocks Launched Simultaneously",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGY0NYYkp3SDFnYjVZRk5FWU1hYWlwVS14QnREWFc3N21iYmo1ZHg0bkY4UTVKRG5MeGxmck4yS0RpelNtX1RVdVhYSzlYaGNlTGlIM01YUWNCMXpuZFdnMzhJOUsyMzdFRzVvZUhwbElLUWdPV2c?oc=5",
+   "source": "BigGo Finance",
+   "type": "news",
+   "published": "2026-11-30T10:25:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "ETFs"
    ]
   },
   {
@@ -270,10 +1539,10 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUVN6UFdGeEJEVjEzOXlzVnE1VXQ0am9GbkhPd0QxNEk4bXJ2cFNuSlF4OWFXSTBUVFhjczgydmstZTNWUGdBdFFBcWwyZDYyYl9FSUJYSnVmSENBUkQtc3lqVGgwcnVEaWk4TUhhX092TWRXVUFqWVJSbE1rWTR2T1ZNZUVYZm13dndyb0dPeG1seng5cWJyZEhyb3dJMHJpYlc4NjZicC1fWnBXTTRrbFh4RQ?oc=5",
    "source": "Bioengineer.org",
    "type": "news",
-   "published": "2026-11-30T10:18:45+00:00",
+   "published": "2026-11-30T10:19:09+00:00",
    "first_seen": "2026-11-30T12:00:05.546261+00:00",
    "topics": [
-    "Trump"
+    "World Liberty"
    ]
   },
   {
@@ -284,7 +1553,7 @@
    "published": "2026-11-30T10:15:57+00:00",
    "first_seen": "2026-11-30T12:00:05.546261+00:00",
    "topics": [
-    "Trump"
+    "WLFI"
    ]
   },
   {
@@ -295,18 +1564,8 @@
    "published": "2026-11-30T10:15:00+00:00",
    "first_seen": "2026-11-30T12:00:05.546261+00:00",
    "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "Binance holds second annual Blockchain 100 Awards, honoring leaders in financial education",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWVBfQjZiSjN5dndPN2FHaWlNSFQtT2lHeHNHbHNKOHg0UVM2ZkdtT3B1OVVKV3h4X0JtSEdxOHZYNFlnYU4ybWRfM2JFeWdhaDdZTDVEblRFZjJVRXF6NkZlYUppMVV2ZVc2d0liQUZOSjlzOUx0N1RBUUdIeGM3N29JUVhzOG5QOXBrRXZJSUJQLUFTeVpZ?oc=5",
-   "source": "Traders Union",
-   "type": "news",
-   "published": "2026-11-30T10:12:33+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
-   "topics": [
-    "Trump"
+    "World Liberty",
+    "WLFI"
    ]
   },
   {
@@ -318,19 +1577,6 @@
    "first_seen": "2026-11-30T12:00:05.546261+00:00",
    "topics": [
     "ETFs"
-   ]
-  },
-  {
-   "title": "Solana DeFi Stablecoin and Tokenized-Asset TVL Reaches $2.27B",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNSEp4am1EMjQxWUNJUTVueVcwMGpfTVJpY0ZLRWk2YVlsR0FkM3VEMGdnTVBIcGJDbngyU04wWFdJTGhyYTM2RzAwV1BSTEJyTHVxY25SWm5VZw?oc=5",
-   "source": "www.tokenpost.com",
-   "type": "news",
-   "published": "2026-11-30T10:04:29+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
-   "topics": [
-    "Stablecoin",
-    "RWA",
-    "DEFI"
    ]
   },
   {
@@ -358,14 +1604,26 @@
    ]
   },
   {
-   "title": "Trump\u2019s World Liberty Crypto Token Crashes 50 Percent to Record Low.",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRWhWc0RVUU1qYkJHbDNVcGNTRy1tNlc3QWctaGZ1Q2NXaDNiQXNxWklaaUNEY05qMnhIZlBHWTkwZjRGb1ZxREliTnhzOTRHUjc1RWlSTE9xTmpZVVhWeUpabTBJeGZLbU5ubzc5STEtN3ZOelhnbEFuN255U2h2NExmTGs2VF8xVlFZUW1tRGRENkhBaF9uLWswRHh3dk0?oc=5",
-   "source": "MishTalk",
+   "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
+   "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
+   "source": "CoinDesk",
    "type": "news",
-   "published": "2026-11-30T10:00:00+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
+   "published": "2026-11-30T09:59:46+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
    "topics": [
-    "Trump"
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Strategy Faces MSCI Index Removal Today: What Happens to Its 851,305 Bitcoin?",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUmNnUWhIQjI3eEQwNVBXb1lUbmtuWXBpWFVHRXd2cG01eW5zTV9fNVB0bWNxZlBxZHhRY1ZNRC00X0xxV1JOcU4wUkNqaGJpUUxDRFlVOFljS2cya1prcU1uVm8xZzlaNXlUa3dBaU1KRmZGdE9kWE1jV0dKay1HNGR3UmxxVm5qNHNHOGIxdm5rU3RGS1hvYm5oMjA?oc=5",
+   "source": "CoinGape",
+   "type": "news",
+   "published": "2026-11-30T09:52:58+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Bitcoin",
+    "Strategy"
    ]
   },
   {
@@ -388,29 +1646,19 @@
    "published": "2026-11-30T09:47:33+00:00",
    "first_seen": "2026-11-30T12:00:05.546261+00:00",
    "topics": [
-    "Bitcoin"
+    "Bitcoin",
+    "Strategy"
    ]
   },
   {
-   "title": "Binance Launches Hong Kong Stock Trading Service With Support for More Than 1,000 Shares and ETFs",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BOVZyR0NidG8wOXJFTjdhLXJsRlBiUDFmcmV6eHRQLWt4ZHpCUnBFWWZzRko0ZGVkNl9qeW5KOFBiUXVSR2VaODVRTG9RZ2JsdHAtOQ?oc=5",
-   "source": "bloomingbit",
+   "title": "Scintilla Network Launches $1 Billion Tokenized Real Estate Revenue Project in Dubai",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQzY4akVPOVhZVThENmp1bTEtVDlSWlB6U3pTc2p0R1d4V21TcHZIbG1BaW5WbVdWMG1JZzRLOFk5dlBBRHVOZnVjLUhXMk95RzVUNEhkZXNxbnhUSnVBZDNnSDhkUURwLUJWa0c1RDRRNTNVODdKY3ZDV0s0QndNcHlDZHRBNDR0Y1o2cUZWbTJPZm9BX1JTWWZ2cllxalZQQVpKT0pFMlZULTR0SDYtVzVUWQ?oc=5",
+   "source": "FF News",
    "type": "news",
-   "published": "2026-11-30T09:44:29+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
+   "published": "2026-11-30T09:34:28+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
    "topics": [
-    "ETFs"
-   ]
-  },
-  {
-   "title": "Solana Says Weekly Stablecoin Transfers Doubled From a Year Ago to 114 Million",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04SEFmZTd2c3p3UHNwZkNXQ0I1ZG5MamFmMm1uVVluYWY5Vi1aRjhUS3pCLWpXUEJQTHd0RmZnTzAxakZNSVJwNjlNRmRnamtuaUtYTQ?oc=5",
-   "source": "bloomingbit",
-   "type": "news",
-   "published": "2026-11-30T09:35:28+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
-   "topics": [
-    "Stablecoin"
+    "RWA"
    ]
   },
   {
@@ -425,27 +1673,15 @@
    ]
   },
   {
-   "title": "Trump-Linked World Liberty Financial Says USD1 Remains Fully Backed After Stablecoin Falls to $0.94",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZmpjbGp0MFN5MFVKZUtYUVB3ZTZWV1pON0dzbzlBQ3AxcW9RTkdnb0M5RFB5UWZjQUduOTRxcVBYU2t4Z1V1UmxzbUxFcVByeDlTcU04c21KQW5ScG42eXJNM0EweDRfYzFxcm53VlZVU3JOX2M2SnhESDNVNDFBdnU1M2JPbTRSZmRtamkwcGhnNVRJbmpKNGp5ejZqZUJCeno2OURkeENkSWlGbHdqUmNRNUJvdzhlRGtUTlBBY3J6QQ?oc=5",
-   "source": "FinanceFeeds",
+   "title": "BTC, ETH, SOL price news: Bitcoin drops to $59,000",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZmFPUmtwYVVxQUMwTDdEN2JDYXpGR0d6cjljeEkyZ3BRaEV6Ym1BN2Q4QmFZc19SbXNkR1ZmM2N6bUNEV0FKLWpYQmVmejlqdEhncGw5ZENJeVVob1NENDZPYVhRWFo2eHFCemsxNldyMlZTd21ROVN0SGZSUVhTNzNCYURDbkFHbWI3aG5ydWlEOEhObENLcncyVVN4WHM3VGVrQmE5a2NCZXR1OElCQzJB?oc=5",
+   "source": "CoinDesk",
    "type": "news",
-   "published": "2026-11-30T09:19:15+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
+   "published": "2026-11-30T09:30:13+00:00",
+   "first_seen": "2026-11-30T08:49:35.561729+00:00",
    "topics": [
-    "Stablecoin",
-    "Trump"
-   ]
-  },
-  {
-   "title": "Binance introduces trading of 1,000+ Hong Kong stocks, ETFs, and tokenized bStocks starting December 1",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSTJ5TVhQZG5GMElSeDVadzF6VEtvekJtWU44MFQ0cm4yUGpQYnlwdDlxcnloeTR4dExfN0M0S09OLUNDbFBGSTlIQVUwcVR3OFhwcFAzUEJCc2NxbWZyOTJCcF8xcl9UQWxDU2J4Ml96bmtKNG5sWGM3b193elJFZFNQTEJpVXZfekk1TElhOERBTElY?oc=5",
-   "source": "Traders Union",
-   "type": "news",
-   "published": "2026-11-30T09:12:36+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
-   "topics": [
-    "RWA",
-    "ETFs"
+    "Ethereum",
+    "Bitcoin"
    ]
   },
   {
@@ -461,17 +1697,6 @@
    ]
   },
   {
-   "title": "From Wall Street to Hong Kong: Trade Hong Kong Stocks, ETFs and HK bStocks on Binance",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSWhpd0Z0bjRUbkFuWFlCa0tXWGZRS1JHWmVuR0Z1cEJPamtBbjExamxkbHNibmRyVmFWemNNRHpjLWpZZFFVSTFxN2VUaUd6dnpwU1QwVFhyYjg0RkMxYy1YRkVKSjNVZndIUFVqMXQ1T0g1d1Z4Y3FiZGs4VTFmaEh3dDF5OTUyQWpqQm1jZW0?oc=5",
-   "source": "Binance",
-   "type": "news",
-   "published": "2026-11-30T09:08:44+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
-   "topics": [
-    "ETFs"
-   ]
-  },
-  {
    "title": "Trump-backed crypto token struggles to recover after weekend crash",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRmRXVVhNM3R6SUh5akM1NjI0S3BqMENoOHQtN0wtYW5uWXlDR3RJOHFYRHdtUlBJNTBNdWVmZHZ3OVpoOWJRNWxSVFVyV3VkTDFpc1h4TVB1ck9CdnkwYUNXY2lLS1B3QW5TYUFXZEJua0pwSGh6RGl5UGNuNU9KTVZvYkpFeHRRSE5rTXpqOA?oc=5",
    "source": "PRESS Insider",
@@ -479,30 +1704,29 @@
    "published": "2026-11-30T09:05:40+00:00",
    "first_seen": "2026-11-30T12:00:05.546261+00:00",
    "topics": [
-    "Trump"
+    "Trump-Backed"
    ]
   },
   {
-   "title": "Ethereum Client Teams Retain EIP-8037 for Glamsterdam Upgrade",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94UjJoUjVBbWZnMmJqVTBaN3NTbml4ZXA5MU9pcngxc25KekpkcWEyN0JuSGZRcGFxX2pjZ0tlb1pZTmpzRlY0TTNQZjdwbXI2ZWZNa2RjeVFQQmc?oc=5",
-   "source": "www.tokenpost.com",
+   "title": "Michael Saylor Shares Cryptic Post as Strategy Faces MSCI Index Removal, With Risk of Billions in Potenti",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQT1lTUWg0YU9IRktDemdRelFtNUd2ZzdHdzVLSUdTWTZZUFNmU3RPS2JIUGJLVElKUkxmS2hnLVJsUExCbVlKdE5WN2FTZHo0eUt4VGJuc21zdTgyNUZ3aVFhUWdMbmdiNWZWX1k4WWtNcVhNaExEQU9Ba2N6M0pPbVZmVEFtSXROYlZUSy1hdlJUZzFmZm1HZHhnTElER0FFR1VvVmFpbjhVOHRLUS1nOU9EdFlOWXBCSXpwcDFHVUFJMUpLQWxfSWQzZXEwbGp1ajJRVzF4SEpMYjdTaVBRVUNpWldjVjM2cWltMmROc0NoZ3gwcFZWXzZudkpCU2Y5b05SMDRGbER6LWdPTkJWOQ?oc=5",
+   "source": "Benzinga",
    "type": "news",
-   "published": "2026-11-30T09:03:51+00:00",
+   "published": "2026-11-30T08:54:10+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
+   "topics": [
+    "Strategy"
+   ]
+  },
+  {
+   "title": "Bhutan Stablecoin Payments: Tether and Binance Pay Plan USDT Rollout",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORTJmWmY4Z2xYVDZYRVN3TEtDVFQzZW9UVloyM01PdGR4Tk1aM3p6MDlpdEJ6aGU2QkVtMXlTNlRhdC1TM2hzWUpIOWNsS1FuM2w4V0xhWmRVbE9vdXgyLU53QVhSQjM5QmpoR19GMzRIeDUwWjcxS19MYjBuT2RlZDNaQXNrdk9VdHBaNkNudW16S3E1Q2lJekVZVVIzSlNHTjEyTWJxSVA?oc=5",
+   "source": "FinanceX Magazine",
+   "type": "news",
+   "published": "2026-11-30T08:49:54+00:00",
    "first_seen": "2026-11-30T12:00:05.546261+00:00",
    "topics": [
-    "Ethereum",
-    "Glamsterdam"
-   ]
-  },
-  {
-   "title": "World Liberty's $105M USD1 pool leaves lenders almost nothing to withdraw",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYWo5cUFjNUhjQnVMazlreEJLS2dKTUNBOThEUU9fNTVqbUhCdVR6emwyWWlRMkpXdFQ4bHJTNFYxYVhJRHY3QS1IdV9DUm4xSlRGSFM5TWRRRWt6TDdUYVo3RV9SS3VzbndqQnpfZ0V0bEZJZGRLbmtEMmJZSzRTdW5fYm82T0ZRQUNoOGFyTHJCUDNBR1Bn?oc=5",
-   "source": "MLQ.ai",
-   "type": "news",
-   "published": "2026-11-30T08:41:48+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
+    "Stablecoin"
    ]
   },
   {
@@ -517,14 +1741,14 @@
    ]
   },
   {
-   "title": "Krystal Says Targeted Attack Drained $310,000 From DeFi Platform",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15UThUbS1ab09KQTU5UG5SQ3FPSmVFT2R0WGhIaFlJMEtmdzFNNnBYUWNXOXh1N21ld0pkZi0wVUJWdW1seC10UDhmMUF1dUYtRlNYOF91RnUtUXc?oc=5",
-   "source": "TOKENPOST",
+   "title": "B3 to Create Brazilian Real Stablecoin",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fQUpYTW5yNm12MHVrRFBuN0dheWJtY3hEODF2Zlg5TmdBanlTa3dzVm9memxWakpyeG1RbnY5cHJuOXB1TVVid3BJT1hGVXJpYVBhTW81NlFtVDl2eU9ZcmpjREotUnZhejBmR2lETXRpcWFaMm5z?oc=5",
+   "source": "Markets Media",
    "type": "news",
-   "published": "2026-11-30T08:31:08+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
+   "published": "2026-11-30T08:28:50+00:00",
+   "first_seen": "2026-11-30T08:49:35.561729+00:00",
    "topics": [
-    "DEFI"
+    "Stablecoin"
    ]
   },
   {
@@ -539,14 +1763,14 @@
    ]
   },
   {
-   "title": "Bhutan Stablecoin Payments: Tether and Binance Pay Plan USDT Rollout",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORTJmWmY4Z2xYVDZYRVN3TEtDVFQzZW9UVloyM01PdGR4Tk1aM3p6MDlpdEJ6aGU2QkVtMXlTNlRhdC1TM2hzWUpIOWNsS1FuM2w4V0xhWmRVbE9vdXgyLU53QVhSQjM5QmpoR19GMzRIeDUwWjcxS19MYjBuT2RlZDNaQXNrdk9VdHBaNkNudW16S3E1Q2lJekVZVVIzSlNHTjEyTWJxSVA?oc=5",
-   "source": "FinanceX Magazine",
+   "title": "Direxion Daily MSCI South Korea Bull 3X ETF (Derivatives) USD (KORU-USD) latest stock news and headlines",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aOHpBdWVCODJZMGpaUkVxeDl2ekN6T1R2ZndzQ3lOQzFZY1hxSGwtcGVpeDRNNTJ5S0NPWlN2dV9reWVZZ21ZWUhoUng0eml2aWlTTnJsTjNCU1ZObXc?oc=5",
+   "source": "Yahoo Finance UK",
    "type": "news",
-   "published": "2026-11-30T08:24:40+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
+   "published": "2026-11-30T08:23:03+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
    "topics": [
-    "Stablecoin"
+    "Strategy"
    ]
   },
   {
@@ -557,63 +1781,21 @@
    "published": "2026-11-30T08:20:00+00:00",
    "first_seen": "2026-11-30T08:49:35.561729+00:00",
    "topics": [
-    "Trump"
+    "World Liberty",
+    "WLFI",
+    "Trump-Backed"
    ]
   },
   {
-   "title": "Eight-week losing streak: Bitcoin price forecast as BTC struggles for direction",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMGNQeW1qcFdRRHVFWklIS3lhQWp3NTlqcUU3MG1fOUgzUWpjUjcwYXB1aFhvYXZDQjFueHZ6NzJscnlCOG45RjhHaDdZcmQyTUdTOGVILVZkNVVDOG9aZlRXQmp0WmZfT3Bvb3FUR2xQbjI3VU85VDdhREUyeHhxb3BUV1d6Q0d3QzNQQTE2UV9qNmp5NG9Cd1FhR3VxdW5LcGRJWUlTVDZkczEtWFRVZ2tBRTVPY3VNT1pjZ2lRZ2NfcjhuUmgzcVE0SHg5VzFmX1JQVjg5VXBZVVFTREhEN3R2VnNNNU0?oc=5",
-   "source": "www.tmgm.com",
+   "title": "Trump-Backed Crypto Project Takes Another Hit as Garrett Jin Suffers $26.8 Million WLFI Loss",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14cDJ1QkF2dFJUNVptLWJFbVVwZEFWZjBMT1NlNEc3SjdrWEtnQm1KczJjYXIzbDNGSzRLVEJzY0xnRTEyOGp0WjNaZHd4ak9rck1jaXFnaVZTYzYzcm9FNElHSnlfM2RRNUlPSW1DeHE?oc=5",
+   "source": "Kriptofoni",
    "type": "news",
-   "published": "2026-11-30T08:18:55+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
+   "published": "2026-11-30T08:12:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
    "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "HSBC's RedCoin Stablecoin Surpasses 100K Users, Bank Eyes Further Digital Asset Expansion",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPclJLY0tuTUtVY3htZk1jSl9hZnpsNTRESHVHcWRiSFJaNTdrQmtOazZmb3gwRE4yT2lKSDZEblBzdEUtRnFya0RrR3d3RmU3WTNDOXUtS1pLN0FMTzc4cUdfaFRybG9fdzM2SWx1Q2VrTExzZkpUU2dVV2swUUNmc0FVQl9EN2xhdFp3ZDJ0V0FVaW5WaF96MUtNbE9wLUJqTWFqc19zQlBNNEk3NVMyY203MDJjQ014YXJIWDlRU2wydm4xNlFHVg?oc=5",
-   "source": "CoinGape",
-   "type": "news",
-   "published": "2026-11-30T08:17:38+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Stablecoin"
-   ]
-  },
-  {
-   "title": "Wrapped Generac Tokenized Stock (xStock): Funding, Investors, Team and Key Events",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52RC1ERVFaU0l2Y1pKT0RQQ2JoSzBEdV9fNi1GN1g4NTdoRkNiUnFFZVZKaG9aUXdHU2NIVGZTWTQtVVczeVpGYWZldVZzLWhPUy1BaWw5UmRGeE53N2dNZWVSYk5UVDREa3hxMVpCWlNTLUJI?oc=5",
-   "source": "CryptoRank",
-   "type": "news",
-   "published": "2026-11-30T08:14:47+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "RWA"
-   ]
-  },
-  {
-   "title": "B3 to Create Brazilian Real Stablecoin",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fQUpYTW5yNm12MHVrRFBuN0dheWJtY3hEODF2Zlg5TmdBanlTa3dzVm9memxWakpyeG1RbnY5cHJuOXB1TVVid3BJT1hGVXJpYVBhTW81NlFtVDl2eU9ZcmpjREotUnZhejBmR2lETXRpcWFaMm5z?oc=5",
-   "source": "Markets Media",
-   "type": "news",
-   "published": "2026-11-30T08:14:06+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Stablecoin"
-   ]
-  },
-  {
-   "title": "Ethereum Glamsterdam Upgrade: Sepolia Date and ETH Price Impact",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZXlxQkZhNm84UDhrOGpndVdwa0hSVXFIdlhCY1h1WXB1Q1dDZGx5aUdXUmVnN2Q4RFVqZWYyVTFmWnN4aHFOM1FNRGZPR0xOdVJFNHE4NzFpekl3Yjlwd3NVWVl0ZnZ6WXd1TVhWVzJfNmlWUmFDZXdKb0ZRaDN6NURvVTFaYTZrNEV6YVhoSDB5WlEyVFRMbXJNNGRoNy1lZVpweDF0cDU1OW9RSTdZbmNfaHdrdmZ0LWV1TkpJN08?oc=5",
-   "source": "WEEX",
-   "type": "news",
-   "published": "2026-11-30T08:09:09+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
-   "topics": [
-    "Ethereum",
-    "Glamsterdam"
+    "WLFI",
+    "Trump-Backed"
    ]
   },
   {
@@ -647,40 +1829,19 @@
    "published": "2026-11-30T07:40:30+00:00",
    "first_seen": "2026-11-30T08:49:35.561729+00:00",
    "topics": [
-    "Trump"
+    "WLFI"
    ]
   },
   {
-   "title": "World Liberty-Linked $105 Million Pool Leaves Lenders Nearly Locked Out",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sYmNuRDN1SXVQQ1ZaRVMwZU1jYkRkckFxdHV2eHJnZ2NkOHFiVVo2dkZIc1g2bVdzR3IwTTVTZE9rRTJmVENKYVFLN180NWlRc1BLY1JsLWlnZw?oc=5",
-   "source": "www.tokenpost.com",
-   "type": "news",
-   "published": "2026-11-30T07:21:15+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "Brazil\u2019s Stock Exchange and Six Firms Develop Open BRL Stablecoin",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZFlYYnJQRUstVmJEeDcyOUpYSldJVXFDMmFEX1ZFb0pUOGJudG0wMER2MHBjNEh4VmJrczJQTlJVSUQycHlFclBJdUZzWjdmZGQwNUJIZVFlN2ljdXhlWTJwV2FyTU4tMTJmUWk0OGNlN0lTMXZRQ180UkFHdWw1cXZDdzdRaXNLZldnTXJWcWlseEFiMFlvNGJ0SFYwT2c?oc=5",
-   "source": "Brave New Coin",
-   "type": "news",
-   "published": "2026-11-30T07:18:23+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Stablecoin"
-   ]
-  },
-  {
-   "title": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+   "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMlc5OVJnN01QZVZYM3FST2R3NXF4U0Zva2pSaG9PWTZncFFIbmU4WFZINjBhRG16TVJ1V05lUzN1b2U0ZHJLX2lobURzVGV5cWtReGtDbVRNQno3eFJsRmtNM1JDYnJ3dlU0TGkxOXplVjZPNVFHVDRGVnhxQjhTYUVhUlYzTlZxSlJOZzhOZ3jSAZYBQVVfeXFMTjNVWHNHMFQ4d2x6ZVdoQkpiUmZ2S29nQ3ZueEo4M2ZLUjFSTTFRdmJUbVRYMml2Z3F6Y1R1X2txWGNCd1RXUVFITlAxX2dubjVoQ1M0R0pXOHV2NHdYdlg5eFl0bWJpOE9ybHVESmhIOGMyR2txUkYtOWd0Vkp4R3FxU3l2NkhPZWRjbXBFMUg1ZW91cE5R?oc=5",
    "source": "CNBC",
    "type": "news",
    "published": "2026-11-30T07:18:06+00:00",
    "first_seen": "2026-11-30T08:49:35.561729+00:00",
    "topics": [
-    "Trump"
+    "World Liberty",
+    "Trump-Backed"
    ]
   },
   {
@@ -708,59 +1869,15 @@
    ]
   },
   {
-   "title": "Bank of Japan board member calls for reserve rules and central bank money link for stablecoins",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nRHdpVnVtYUdIdlZMemF0QjI2VFBpVS1QbzRJd0hJdUV5aExsNTA3QnhXVThEZVZjMDJVWV90dklWczRSRWtXdk5ORG9xUHVqZjNRcUpBQjFjb3Y2c3hHQTZhRjZybWZHTUp2VF9qU3h3QjVtVEE?oc=5",
-   "source": "BigGo Finance",
-   "type": "news",
-   "published": "2026-11-30T07:06:00+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Stablecoin"
-   ]
-  },
-  {
-   "title": "Toss Bank Completes USDC Inter-Institutional Transfer Proof of Concept with SC Group's Zodia Markets",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tSHV0ZmpPOWNFcWJmWG5aOHBOTjhZSW9YTTl6ZVVJaG41TW5RSm9JNGxEQjhVV0VTZzhrbl93RGRmVi1ZYlFzTlNQVXNCU0NKVElGUDc5aUJTWTFIUllhdVJGeXZBdWJJX3pUM0YyZWdSTGkxN0E?oc=5",
-   "source": "BigGo Finance",
-   "type": "news",
-   "published": "2026-11-30T07:05:00+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Stablecoin"
-   ]
-  },
-  {
-   "title": "ETH Needs a 78% Gain Just to Erase 2026 Losses as Bitcoin Looks Set to Recover First",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZmNwdHQ1aGdEWmd4aUpzT3J2clpTRTI3WXhOeUlrQS02YmJLY1pib0c5VU1SWmpKS0t3bm00c3JsRjl2d3kwcHFmeDczckhUelBCaVZKaEppTUJrMm5aVzRibjMwb0VyWnozbmdDZ3hoS3ZBci14VkhfOEotOTBnaGVOR284YXVYVW1kcUdwdGZkaVNuSWRNdUNOVHhvZTduS2VsdkpnUV80a0JHT2xMNDZSVUQ4R20z?oc=5",
-   "source": "CryptoDaily",
-   "type": "news",
-   "published": "2026-11-30T07:00:00+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Ethereum",
-    "Bitcoin"
-   ]
-  },
-  {
    "title": "Trump-Backed WLFI Token Extends Losses After Weekend Sell-Off",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVE5FUGdSQ2FselRDNllOMExteEtrazZwdDNzNDdkOWs0c3JRNEVQcDNvYVdHbEZyVTJZZlRmLUxNaXU0YVB2dkJRZXhNcHNrcmpMTEYzakZmYUI5Smt2RmV3cW84QWxaTTdzRnVSa21ZMUpZalBNVWo1RUVJSzI4MlVvS05EZWZxeVMxYTdtY3BGUlBCNnBHQ2hvOFpGREpYem55RmVxTlZUdnfSAasBQVVfeXFMT1RORVBnUkNhbHpUQzZZTjBMbXhLa2s2cHQzczQ3ZDlrNHNyUTRFUHAzb2FXR2xGclUyWWZUZi1MTWl1NGFQdnZCUWV4TXBza3JqTExGM2pGZmFCOUprdkZld3FvOEFsWk03c0Z1UmttWTFKWWpQTVVqNUVFSUsyODJVb0tORGVmcXlTMWE3bWNwRlJQQjZwR0NobzhaRkRKWHpueUZlcU5WVHZ3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUnAweFM2bWpQTzRadWRFVk1tX2tYcFVtaUNDQkx1SldzUFR2SC1OUVAyeFYwNnB3WlhHRDNMNzZRblQ3T2xlTnRqdkdZVWZNSC1YZzJWM2dwZUhoU1hYdTdEN1FLdF92T21LQkQ2NERkOG5ROXFuNUpHNVlaZ1JTaGVKN0FPbkthWXRaM1BRYl9kV1lZdklSUUpHWUlyQdIBqwFBVV95cUxPVE5FUGdSQ2FselRDNllOMExteEtrazZwdDNzNDdkOWs0c3JRNEVQcDNvYVdHbEZyVTJZZlRmLUxNaXU0YVB2dkJRZXhNcHNrcmpMTEYzakZmYUI5Smt2RmV3cW84QWxaTTdzRnVSa21ZMUpZalBNVWo1RUVJSzI4MlVvS05EZWZxeVMxYTdtY3BGUlBCNnBHQ2hvOFpGREpYem55RmVxTlZUdnc?oc=5",
    "source": "Outlook Money",
    "type": "news",
    "published": "2026-11-30T06:53:23+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
    "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "Toss Bank Completes Stablecoin PoC With UK\u2019s Zodia Markets for Institutional Transfers",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WdndrZEsxR25pSk1oUXJxOXZ1dUE1MnhnUzE1d3kxVXpQY0lpMVpsUUlBTzA4TnpRbzV1dm9uLXlHemEtaUd2cTgyM0J3Sk1wN0tteg?oc=5",
-   "source": "bloomingbit",
-   "type": "news",
-   "published": "2026-11-30T06:51:12+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Stablecoin"
+    "WLFI",
+    "Trump-Backed"
    ]
   },
   {
@@ -793,74 +1910,7 @@
    "published": "2026-11-30T06:37:10+00:00",
    "first_seen": "2026-11-30T08:49:35.561729+00:00",
    "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "Trump-Linked WLFI token crashes more than 50%",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXR1RDhrdGRLd3RQMFZRbHpRUlNJOE9hQXY5SEZybjBQVVhCU010cVpjTDlNQndoLUZTaUUyNzJ5Uzk4SmVsbHI1aUxQTU13SkhvMm84N1NmMWRSUkRhaW85NTBxT3dWZHFFTEl3cnEyaWx0SzhDRlhYb2oxd0hIRQ?oc=5",
-   "source": "CoinDesk",
-   "type": "news",
-   "published": "2026-11-30T06:37:01+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "Trump-Linked Crypto Token Sinks 50%",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdnp0VVBJWWFscmJoLVU2UzRhTGFnaFN3QXIwX3dabHJydFV6LW9qOWVMWElfdEJtbVVBT2RsM3loV2MzZnJrMEFUbzRTWjVYcm9EQUNwZUJlM1p4cGwwVzlXRHVTWnkwVzllWjE4X2pzcUFzS1VxUFZGMV9fV3dXSw?oc=5",
-   "source": "Newser",
-   "type": "news",
-   "published": "2026-11-30T06:30:00+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "Over 90% of Dell-Funded Trump Accounts Remain Unclaimed",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeHJSUjk4clY3dWdwN2RjVFRZTjRNVGFHN2VzczZqTVFJTlNSSWZPMGZTMVVGU2pKakxBOHIyeVJHNkVlOUdfT2REUE9aT0d2TGNacmM0RkljTXoxbmZqSUxaSDQ0blEzZTE1VWp3dTQ4dXJSdTNjcWRzS2NkWU4ycHZxemtydE1SdFFvUG5fUHdqZDlPWEFZ?oc=5",
-   "source": "CryptoRank",
-   "type": "news",
-   "published": "2026-11-30T06:26:20+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "Binance Pay, DK Bank and Tether partner to expand stablecoin payments in Bhutan",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOREk2Z0RoUHF3UVp0VS1adDM4a0I5ZXZEclhaaW04Umx4YnFtMHRwemFhWUVrZ09tT2o4WmlwbHNtNUFxdkpaRkl5VU9kVDhEb2VfcG5xN183QWpWaHdzWXdzdnZtcEgwbXpjR3BxNUFoSC1PcE9KVnBQNVNtdnhtYkEtT1F6bWtMVldxa3JCUlBXc1hpLXB2MTliQS1nRWpDX0MtRXhodk02emhfWGFaZ0hvejBBUmpk?oc=5",
-   "source": "IBS Intelligence",
-   "type": "news",
-   "published": "2026-11-30T06:21:22+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Stablecoin"
-   ]
-  },
-  {
-   "title": "Binance\u2019s emergency fund adds 500 million USDC as 7,500 BTC moves out",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYmJTTFBXczhTLUVHZllFNDhXVTQ1b2lDSHRvQkhWNndYcFp5aDhIdFZ1Ti1wLTJpZ2lKT2tXN0xNN2hwRUo1NFZ0LUhoaW81Qk4zTkRSV29Oc2l1b1NYZ1BBOFN3YVVUX0xrbFZ0R04zaXFvSmZ1eEUwX3BQaHFpRHI0ZjQxeXQ4ZXlZbERPZjZTR3RYcDRR?oc=5",
-   "source": "CryptoSlate",
-   "type": "news",
-   "published": "2026-11-30T06:20:00+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Stablecoin",
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Can Ripple's XRPL Lending Protocol Expand DeFi?",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYzRZM1NFaEw3VTVyTXAxUTE4TTdrTDMyMFBzemVnRVRlb2NUaGpLc2hveDBmLU9vcjIwR0Q5MGFXMWc4LThhY3g3M0twd2pZbWhXZGlKMHRKTVBHZEdnTHFaekVtNm9DUWk5SDROMkNsSVZ4ZnIybWtYXzB2QzNxMUhHUnBKTXBkU0FUTURfbF9BLWQy?oc=5",
-   "source": "Kalkine Media",
-   "type": "news",
-   "published": "2026-11-30T06:10:00+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
-   "topics": [
-    "DEFI"
+    "World Liberty"
    ]
   },
   {
@@ -883,28 +1933,6 @@
    "first_seen": "2026-11-30T08:49:35.561729+00:00",
    "topics": [
     "Bitcoin"
-   ]
-  },
-  {
-   "title": "XRP ETFs drew buyers again while the token stayed below $1",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQME9hdXZhbFBZOG9YZ3U1NC1vSkhKbV9KeUNfLVNpUlhwRGZybFFFTU9xWkRHZ1dHc0pUYXRFM0o5UFRFaHVHd200WmdNN0cycHliY2E4bi1wUHRTNXJKY2F3dHFZVXY1X2MwS2J0LS0wdTM0V0Rnay1icG02UU9lRHA2eVo?oc=5",
-   "source": "Crypto News",
-   "type": "news",
-   "published": "2026-11-30T06:00:00+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "ETFs"
-   ]
-  },
-  {
-   "title": "Bonanza Factory Signs MOU With Police University's Financial Crime Analysis Center on AML, Fraud Prevention",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TcXlFbzRvYWFMako4WW1GaS1MeFFZVTR3U2pkdGtEWENHR1ZnTkxKVjRuNVMtbDhndGZDSTN1cE9yZ0g2OGpSa1FvVmtNUXhTb2doQQ?oc=5",
-   "source": "bloomingbit",
-   "type": "news",
-   "published": "2026-11-30T05:56:42+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
    ]
   },
   {
@@ -932,87 +1960,6 @@
    ]
   },
   {
-   "title": "Hyperliquid Loses $1.5B in Stablecoins as Analysts Map HYPE's Path to $80",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LWnc1Z2RUSHlUaDJ5ZHc4ZDBKUmFCN2lpWHBjVFk2NTJwWFdZcXFRc3lQRzV2NTBBUmpWRnJSeGE0UktOMUhkV3NRZEptRDBfOXI4Y3ROUU9NN3NDZ1hkT2pBbmlPd2NPWmUzMVNkZWZfMXh4TEE?oc=5",
-   "source": "BigGo Finance",
-   "type": "news",
-   "published": "2026-11-30T05:35:00+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Stablecoin"
-   ]
-  },
-  {
-   "title": "Hegota Upgrade Explained: Next Ethereum Fork After Glamsterdam",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWEllR0xKUmN1N1o5T01yM2cwdjlqTlZDc2h6aG9WMFZWeGtxY3pRekhJY1Z6U1FmSWlNUFFpZTZtX3FfYXdqOTRFbDY4MHE5ZTN2T2dUUjh1WmQ1cTFTVXJFV0xGMElveVVTM1V5YVZRcjVQYS1tSnRoZ3czdGFwaVpJWDREOXV5aXhnMXVpV2F2SGNETVE?oc=5",
-   "source": "CoinGabbar",
-   "type": "news",
-   "published": "2026-11-30T05:33:00+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
-   "topics": [
-    "Ethereum",
-    "Glamsterdam"
-   ]
-  },
-  {
-   "title": "DeFi Interoperability: Experts Weigh In On Its Potential",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb19sNVVFWmRJYUhaVEZHX3FDU0NqRjliNUdCVzgyRlQ2N1F1cXhyS2t6QUphV1ZOUFp5UGRVa1NkTlJ3cDZTV2M3aG9lWEdyUUp3amxmWkJEb21iakRBdWhRWE5KZXVBNXNXQTY3ajYxYlNkWmJYZUEwMlBnWGtqV0UyNkZFMm5EX0E?oc=5",
-   "source": "BlockTelegraph",
-   "type": "news",
-   "published": "2026-11-30T05:25:46+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
-   "topics": [
-    "DEFI"
-   ]
-  },
-  {
-   "title": "Crypto Trends in December 2026: Bitcoin ETFs, DeFi, AI & Tokenization",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UYzl5allpWVFqckJxU1Flb0YtdThreGxMNVprbjJocG1rVEM3Q1lEZVQ2bUhfY00xV3FzX2ZHUEJDMVgzQU1iWU1mN2xRYlBFLUxzQ3J4dzJXTXhzeTk4Zk4tbjJJbGlXTWQyMDljM0c5VU0wQWc?oc=5",
-   "source": "CoinGabbar",
-   "type": "news",
-   "published": "2026-11-30T05:04:00+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "RWA",
-    "Bitcoin",
-    "DEFI",
-    "ETFs"
-   ]
-  },
-  {
-   "title": "Hyperliquid\u2019s $1.5B Stablecoin Exodus Puts HYPE Buybacks In Focus: Analyst Sees Token Rallying To $80",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdnJ1UjkyLUg5alJ4NHdnLU5jU2YzTllMMmdLVUVuMXRwOTBJb2lOeUZyRkVGa1NIUGVwSE5CT0lKZkJvbUFZdl8wTFpTNmZvbGRUQm9DOXVBdVNOQlpLM3ZRdEZ2dkR6R2xXeEtjaTdJd0M2TFJ0Mnl0XzMwWG0zSkhHT3FPbkFBZU9QV3lGdnMxR2JrZFRuTE9kNkltVUdIdFRSbGd0bWl0NktuNXNlZzVlQm5MdzR0QVJrU0pETVRuM0haLTE0OEdrTlJNdnJwMkRFTUJZVGNYY0doMXoyR1dFWDNhVzBDeVdIbF9faVg?oc=5",
-   "source": "TradingView",
-   "type": "news",
-   "published": "2026-11-30T04:59:00+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Stablecoin"
-   ]
-  },
-  {
-   "title": "Wrapped Lockheed Martin Tokenized Stock (xStock): Funding, Investors, Team and Key Events",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZRmxqR3UtWWVmdWdCZEo2VFZCZWxFMmtPWUkxR0JKdF9RUDFuYW5pRG9ZTjl5X2YtVUc4OS1NUmc1MnlQSDMtZGdFS01EUWZka0dfdXREdEdLUklCd0hVQTFvQUxubjMtSHJqYWNRTTJTUkZQSTVoS3ZTaGVMUW8?oc=5",
-   "source": "CryptoRank",
-   "type": "news",
-   "published": "2026-11-30T04:19:51+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
-   "topics": [
-    "RWA"
-   ]
-  },
-  {
-   "title": "Wrapped Lennox International Tokenized Stock (xStock): Funding, Investors, Team and Key Events",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRFg4ZUc4TW81LURqbGF1Wkc5blFFWWFvTHViQi1FSEVIaGFVeVdQYkhkSllDbHhZUzlPeDB3cUZLcmJHa0VrZ3FQaWpyN1pjUktsd3J3UHo4NDFFZk5md1dTZVI1VFBCQ2FsMWZVWURaVnZ2bl9ybWdvWDFseEthNHdtemFpdw?oc=5",
-   "source": "CryptoRank",
-   "type": "news",
-   "published": "2026-11-30T04:18:05+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "RWA"
-   ]
-  },
-  {
    "title": "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks",
    "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
    "source": "CoinDesk",
@@ -1024,36 +1971,14 @@
    ]
   },
   {
-   "title": "Stablecoin market cap across all chains slips to $278.6B",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKRV95bDd6R0tqdjNla21oNmtLVTRsUGk4eWc5Ty1uNHRGZkpRbUw0QTJQZGFsWEhNOV9ERHlTaUlrUUFuT2g5cXZzbE9COWhYaS16am83NGp4UQ?oc=5",
-   "source": "Cryptonews.net",
+   "title": "Trump-backed crypto token falls 50% in 24 hours | The Straits Times - newspaper",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb2djejFMVG1LQzJuZXBveEphczFnaGpKY2cxeDA0UXJGVFNlVnYxYUJ0Z29YRzdnbnV0aWNsemlNOS1BM2ZUVlJpcTRNaElIZGVHSnVXZkVZakxpS0FRdkhrTTcxR3JRT19xajJMbHJ3a2xnOFBBVDF1TVBNeUlfejg3Y1pTWU1mS3VnZlVSSC1GUlZtWXBsQjB6MUdGUTUweG8xbnI2a2w?oc=5",
+   "source": "Magzter",
    "type": "news",
-   "published": "2026-11-30T03:37:29+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
+   "published": "2026-11-30T04:11:40+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
    "topics": [
-    "Stablecoin"
-   ]
-  },
-  {
-   "title": "Trump, Melania Tokens Wipe Out Peak Buyers: $10,000 in Each Is Now Worth About $130 in Total",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUmRDa3pJN3ptaG9GeGdLVXhFMll4SlBFcW9zMGswRV85dnJKT3RUZkNNekwxTXFFUmJVdEV2S2ZSRmtQZkdROC04ZkplZXlkS2FpM25zMVF4Q2JpN0VZemY5dks1U2FJTEV6X1ctR3NRZlBpYWRJLWZVdU1ZMUxSYnZGSjZmOVlOTFA5bnNjMXhNaTJ6THowMWtyRi1wT25ZS1QwWDYwY2R5dTBuRGcyQkVNVnNLaDFOcDhyczcwOHR4ZmlVZ2hNRDRGdGk5QnZ3d2FvVmNza1EwOEJWc091UGhaTQ?oc=5",
-   "source": "Benzinga",
-   "type": "news",
-   "published": "2026-11-30T03:04:47+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "Hoskinson Warns Crypto of 2027 Probes Over Trump's \u2018Unending Graft and Corruption'",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Cd25nVTdTUGVMQW1xeGpHZktJMlk0UkJXTVNlOUVzVXM2SkYxX2RsRXF3a1o5SGlwSnR4ajloWGdwLWFJZEYtYTlfc0J2YjdhSko5UGZzY2ZiVE5BYzZtQlNnODlmZHVZVHh6aVVUQlFOZw?oc=5",
-   "source": "BeInCrypto",
-   "type": "news",
-   "published": "2026-11-30T02:29:00+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
+    "Trump-Backed"
    ]
   },
   {
@@ -1069,83 +1994,14 @@
    ]
   },
   {
-   "title": "Toss Bank, Zodia Markets complete cross-border stablecoin transfer trial",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBib0VZSFhlTVJFMllqaGI4bmRmeVBuc0t1MVAtTWo5UW15dDd3SzVuRTdPcTAtYUlwSzVOaFEyV3Rnc3EySnVJb09jUElhM1FoWnJ4YjdFOA?oc=5",
-   "source": "The Korea Herald",
-   "type": "news",
-   "published": "2026-11-30T02:21:20+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Stablecoin"
-   ]
-  },
-  {
-   "title": "South Korea Financial Sector to Further Expand Market Stabilization Fund; Payments for Existing $7.72 Billion Start Today",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxd3EyZ25HQXprQ3loOVFHeXVFWGhlbFZUdm44Q0RwOG1vWWpiclAwalNuQnBKT21sZ0JMbjNHOHFmNkY5RTVuQU45Q2xuakFnZEJoSA?oc=5",
-   "source": "bloomingbit",
-   "type": "news",
-   "published": "2026-11-30T02:19:58+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "Trump-Linked WLFI Token Cuts Losses After 50% Plunge; Stablecoin USD1 Briefly Breaks Dollar Peg",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpNFFQTFUwdkctN1FWMExyVFBPQXNsd0VnZlJMdi1vTkIxRkxlWDdraVRiS1RWZldXUXJ1bnhfN2tuSTBOejR4bmpvU1pTUkFNSEg5U2lIdTh2aWNFLTF6N3VRaENpY2VKZnRMN0xOU1E5YjljTWc?oc=5",
-   "source": "BigGo Finance",
-   "type": "news",
-   "published": "2026-11-30T02:06:00+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Stablecoin",
-    "Trump"
-   ]
-  },
-  {
-   "title": "Trump-Linked WLFI Token Plunges 56% Overnight; Stablecoin USD1 Briefly Loses Peg",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEdFNuMVVvel85LVZtaVVSN0xhaGdtcDNlUU55ck1YMm1HT2FRdW1ka0l2dGVNbmhsR3lmWmdsZ1pyMzRLaUQzcWh3YnN1T3ZMSnFDRnJaY1Y2RnRSY1BBSU1sZGZwaWFPTUhxelIzRm1HMG5FVGc?oc=5",
-   "source": "BigGo Finance",
-   "type": "news",
-   "published": "2026-11-30T01:55:00+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Stablecoin",
-    "Trump"
-   ]
-  },
-  {
-   "title": "Uniswap v4 Adds Aggregator Hooks to Route Swaps Through External Liquidity",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zQ3U1OXBFTFR3ZlVTNEtyTHNKeXd2bGR6MkFvbzB4bWZINkp5UFlNZl9FRzg3aXhxeDlQdGVnLWc5bE9MeXNKdFNES0RpbGxoX1ZzZ2htV05kVVJNYWN5TGVsQnNhMExNaEQ5VWJoQVlmcDBDcFdua0hHdjRtXzg?oc=5",
-   "source": "CoinMarketCap",
-   "type": "news",
-   "published": "2026-11-30T01:40:43+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "DEFI"
-   ]
-  },
-  {
-   "title": "Meltdown: Trump\u2019s crypto dream has turned into a nightmare",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVjdMNGRLajN0X0J4QTRDU003Yl9jdmNSNEYtdjQ0ZkV1MmZIc1A0bFJBWkQ4YXBmX1VUS191R1VtcE9GdFB3bWJqRWFrQnp4THhDVkg0eXEzU1hNcXF3ZVU0OXFaeGVodkRKeXNrWkVPV21oTGcwY0dwWDY0cnNyRTJiLXhqTTdmVHQ4UHZkNXBEZm1NU1lMZklleDZpbElmM0xMdVpXN3VMQW5pX3FsMmpzV2czUkxwU0JVSjNXN0xiZXZqSVBRSXNXal9CR1ot?oc=5",
-   "source": "SMH.com.au",
-   "type": "news",
-   "published": "2026-11-30T01:06:48+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "Top Tokenized ETFs by Market Cap",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zWFpsQ0xndFBVeFkxakVrWDVZUFpwNmRSdk9jLWQ3WTlUYXhBOWtnTjE1RXhaN0xPMEQyZGFfd1pRVTlYOF9hZg?oc=5",
+   "title": "Real World Assets (RWA): Top Tokenized Assets by Market Cap",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ydkViTHdfSkhRYkJuWEJqcXlzdjl2MjNoZ0M3WnF0WU9WRGZrVENuY2FkSU5fZERvbGVoNVpvQ183RWE1aFdR?oc=5",
    "source": "Coingecko",
    "type": "news",
-   "published": "2026-11-30T01:04:20+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
+   "published": "2026-11-30T01:01:11+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
    "topics": [
-    "RWA",
-    "ETFs"
+    "RWA"
    ]
   },
   {
@@ -1161,62 +2017,6 @@
    ]
   },
   {
-   "title": "DeFi Development Authorizes CHAD Buyback Program, Targets $10 Par",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObFRXZVMxN3I2STBMYWN0ZGZRSHNrR29lVGpzSGYtMFdzcjcwNWpzWVpGZ1JKM1hWVzVFWjlENXk2TFhQc0tRT05lUkRXWE1lX3FIa1ppQWQ0MlV4V0hqZEN1QjBHeHljT2xaemRxWUpJcldtbGN1aGlaQ1EtWHIzM2R2TXY3NWJP?oc=5",
-   "source": "CoinMarketCap",
-   "type": "news",
-   "published": "2026-11-30T00:38:29+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "DEFI"
-   ]
-  },
-  {
-   "title": "Ethereum's Glamsterdam Upgrade Goes Live on Sepolia Public Testnet",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNlM4R3k4eHE0dExuVUNPclFUb1ZzaGNndWhGajI3Zi1YZ1pRRVdveGw2UmxpRU5iSERMbEx3d2JUWjVYdUtlakNiU05jRlgzZ3dlTElUcnJqb0RTRTVtTnQyV1VOdzNyaVcycnc1OGVrQVJkUENHc3E0ZEJuZ0ZsQ081cEVuVy1GMkpj?oc=5",
-   "source": "CoinMarketCap",
-   "type": "news",
-   "published": "2026-11-30T00:38:29+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Ethereum",
-    "Glamsterdam"
-   ]
-  },
-  {
-   "title": "Trump-linked WLFI token tumbles as Justin Sun accuses insiders of selling",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNlk5MTFObUo2Y09DRVlMMUlzWjdTaXlKWGFBZVlOZGVnQVNNV2lLRjV2TEZCU1lIdUZWYnhRUmJ6YUZDTXpPOU1sMlRILVFVOEotQVROSGZvUjNuc2N5dUdSVjJYeU1CdWk2NlZXVFY4dHl3TUVxaE9BQ1JDYUI2WFJuVUxIWkVPZUZuVl9pSzZ3YmJKVWpUMktjOWJCalRfc1BtYzNic1JFME52X0ctakE2ZlFnVEJYWlhCbFZhT3U?oc=5",
-   "source": "JournalArta",
-   "type": "news",
-   "published": "2026-11-30T00:36:00+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "Bitcoin Rises Above $60,000",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96N0VuWTRfbnpvN3ZVQm5BWjFPa3pKYXEtWFBwa05XeUZNeXNhbENteDZ6M2VDdE5GalhSbHNieF95YXNZZ2FLYzQ2ZDF6dFRjVHZZMw?oc=5",
-   "source": "bloomingbit",
-   "type": "news",
-   "published": "2026-11-29T23:53:36+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "3 Cryptos That Could Double in 2027 Before Bitcoin Does",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM2VoZkFxT2d3cmhPYzE0Y3BON0hXclN2ci1PNWtXOHBSY0FnUUJOZUZ5VFY2cXdXRXVPR3VWekg1TkNyd2c1eHpJQnBJRVZvSmJHbFpMNmJROE1BdzVQbHkwS3FFbkFVLXhZdmVRcVlybjRaeWFNN3IyUUJyWWI4ZHFOU0UxVFZ0Z29rSFdpaFJscm1RUlhhWmxTMTVRZ1kwb000UFU4Q096dGl3Qk1VcXc3Q0c?oc=5",
-   "source": "24/7 Wall St.",
-   "type": "news",
-   "published": "2026-11-29T23:43:00+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
    "title": "Trump-backed crypto token plunges by more than 50 percent overnight",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdU96THdybEJpRXJYeDZrZHpsOUMzSW1EQ19FdEFXdlIwZ0hkRFY5RHllM0ZHOEh1Zk1OQXdfNDNEZWZoSVJERUdvWGdqdFNuX2Z4Uzc3dUFJSVlZRm5kamYwUFEyWUo5VEhhWXk3Q1dCdl9qd2JLeDFZRG5xdzFPUkxFWjM5bS1SVTY4dU5JX2M0b2xkdkFVZTdPSHd1OE1ZYXZHTGFjNlp6Ni1GNEM5MTFMT3hpdk9LTkVJ?oc=5",
    "source": "The Washington Post",
@@ -1224,42 +2024,29 @@
    "published": "2026-11-29T23:27:39+00:00",
    "first_seen": "2026-11-29T07:08:01.672966+00:00",
    "topics": [
-    "Trump"
+    "Trump-Backed"
    ]
   },
   {
-   "title": "Ethereum Foundation Makes AI and Quantum Threats a Top Priority",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xUE1iSGZwVW90SWVMcGFMclRHQlBBQy1Ra29lNUxndFpwUlMwMGJVZDFUQXFOclhSUDNrWjZsRlF0TWZvckVsM0otY0VRZWIwcmdNblkycHIzbFU?oc=5",
-   "source": "www.tokenpost.com",
+   "title": "MicroStrategy Faces $1 Billion Sell-Off, But Saylor Eyes More Bitcoin",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNkp1c212WjhnYzJTUEF2QkhGTjlxcTVlSVF0TGc0SDhNSXhaTlBfVnpXQThUOXNzMVphY01lZU5rVV9rSmpWSWd0OC10TEdJejVHeTBVanBmSG1iSTRlcGo4dWJFaDFNVXRrS1N3YWtZT1BfV2ZYblRVLVc4WVZ5Yg?oc=5",
+   "source": "BeInCrypto",
    "type": "news",
-   "published": "2026-11-29T23:26:48+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
+   "published": "2026-11-29T23:14:46+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
    "topics": [
-    "Ethereum"
-   ]
-  },
-  {
-   "title": "Why the Trump Family's Crypto Company Is Scrambling to Stay Afloat",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTzRIZ2RxWElrM3drZU5oZzFQMWh3ejdNMEt0aUIzRFpsZkZwOVczcE1hNGFaR0hFLTJicExldGl4SHo0S29rSWdMSVVOUGtYbUJycW1uYzZEVGJqWVBSYmdOY0lnZFUxQ2Q0Y0RnNHA5T2huUWVKYV9MaUo5M1BRMmYxTF9QZnJpY3RFUkN4WXBBczJEazBrQkNMcGx2WVlheVJxUnpKSElYSDdIWm1ySGkxZDdEQQ?oc=5",
-   "source": "Gizmodo",
-   "type": "news",
-   "published": "2026-11-29T22:50:16+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "Digital Assets Thoughts Of The Week: Bitcoin, Nvidia, Stablecoins, Tokenization And Hacks",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSlgyTWlnaVNDY2xTN0NrTWZTaXdDTFpTYW8wcXN1VDJYM081NFdtbWZjOWwwNmYycjc2VnU1RjRncUlVZDZ6Ti14Vk0zMi1SaTA5M1RLZzZWMTllamVDeVJ5N0VHOHdhdHBkX3JOV2lhM0JjREwwYmRSTGtacmU1aWV3MHdaSW0xMUJyT3FOb21lUzNYMzJqWl8wZWIzZkp5aFBrX2JGVXpjMGwtdkpxNm04b19aRVNRZ0kwbFJfTDhpOHZuMzJRRkhIZTRNRzQ?oc=5",
-   "source": "Crowdfund Insider",
-   "type": "news",
-   "published": "2026-11-29T22:44:55+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Stablecoin",
-    "RWA",
     "Bitcoin"
+   ]
+  },
+  {
+   "title": "Trump-backed cryptocurrency token drops half its value overnight",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZHUwOVM4a21BX3dpRG1tUDlaSllnSUVUVTZ5NFlGb1dRbXVlcjNIRTV2cTV0YnZHR1VRSXYxdXdPSXRuRzd1X1J4aGU5Y0ZsaGZCOGJsUTI4TTZGdDJqdDFSb29lSEdGdTYxeHlHeGpjV3JFTDBrYWJKUnNDbjQyY0lnRDd5QjgzTnNRcUdxXzFYMmc4ZjllSg?oc=5",
+   "source": "The Independent",
+   "type": "news",
+   "published": "2026-11-29T22:02:00+00:00",
+   "first_seen": "2026-11-30T08:49:35.561729+00:00",
+   "topics": [
+    "Trump-Backed"
    ]
   },
   {
@@ -1282,96 +2069,8 @@
    "published": "2026-11-29T21:43:57+00:00",
    "first_seen": "2026-11-30T08:49:35.561729+00:00",
    "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "Trump-Linked WLFI Token Crash Continues USD1 Fights to Restore Its Dollar Peg - TRX Gold (AMEX:TRX)",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdkdqQ0FSb2JnWWJURURUSzJGcEdGODZwU2tPUUNfYlZlSnlFTmdMQXEzVzl0ZURoQVhud0lRRDBVU2tNb2htNkJDWTNiUXVhMGNfdi1IeG0yY1ZjVmIySFNWNlFDeGdzT0NVdXVnX0xhMjh3cHBhTlo3MTh1RmNXVHpsMmExZFpteE93cU9ZcVc1Ym0zMUhYLUxqSXBiYU5ZRzBLaDY3RlVJM0N5TExkSXNlWFpwZ2VpZGFzaHdrb0NWUQ?oc=5",
-   "source": "Benzinga",
-   "type": "news",
-   "published": "2026-11-29T20:45:07+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "Justin Sun calls for action against WLFI and USD1",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbUVDaWxsbVBKUEctTlRCRXRXUHdMOGxHVm9fd1hUUHJmdWF2Mk92Yk4wOVFrdUJNcWtNZmMyOEtmb3k3SUtFMS1lcjR5cnc5ejlWd283YW12THJORHhKekxVWWdUYjE5TU13RWh1X3hLd0o1ZGNDU05mMWxyc2FrVnNWdlNUbGxzZkE?oc=5",
-   "source": "grafa.com",
-   "type": "news",
-   "published": "2026-11-29T20:13:36+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "Blockaid Detects Ongoing Atoshi Router Proxy Exploit on Ethereum",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZVBFWTVyUVhKY0ZLdXRnY19PWVFiTGs5ekFKRWFYd0lSQUlkZ3NHeXdDdG5MUDNCSWt4aC1taTBmTnVJT01fYzFvbk50UnE0OEVIX09hRVE5WXZIUzVUUHdfY1RsdFFkZy1NdVpySzZNTkw3SlZpNUdGUnhXX3Z4S055UF9nb0lQNGZWQ1Zxbk1EVWs?oc=5",
-   "source": "Tekedia",
-   "type": "news",
-   "published": "2026-11-29T19:54:53+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Ethereum"
-   ]
-  },
-  {
-   "title": "Crypto Token Backed By Trump Sons Loses More Than Half Its Value Overnight",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT2swTTNtRW1JS25KTUdPS2hpY01tcUREcGhTS0ZMV0N5QnFEN01LRThJS2JOeTdjT2xMclRSN3dTWm8wUjE1dlJ5U09lU2VvRDUycGdaZEp3U2JZUU9WV3BRbGZNc0tpa0ZoX080cXd0OWthQ21jUTEtaG5aSjlnNEtzY29ZYWRxWFdlRjl6NS1EN19KQndZUS0xOA?oc=5",
-   "source": "Yahoo Finance",
-   "type": "news",
-   "published": "2026-11-29T19:50:55+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "Stellar gains with real-world asset tokenization in focus, while trading volumes and network activity remain subdued",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTzBBWVJqME5SWnNmbXFrdXVHWEhDaGlHMWRRN05USzFnQW1xd253THJ4S0RvMlJmcWVhc0tYV2pRanJYbjRWa1ctMEU2dWhldWdVcjE5ek9MZVlxNmx0SE9zVGVCNUVWRmlBV2ItR1RacTVpV3lFT1JDeG4wbHRBaUtvUjJkcXVqLXJFUm93THI5YWxYdnFTVWxHaU05Sk5VRldz?oc=5",
-   "source": "Traders Union",
-   "type": "news",
-   "published": "2026-11-29T19:32:20+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "RWA"
-   ]
-  },
-  {
-   "title": "Trump\u2019s crypto token takes bigly overnight plunge",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTWg4NXJvNzVDNlloRkRCcDNXcVBOOXJDWm81WHFNODVFNXViYmM0WHNDTEFlT092VkoxUDBVejdycGFQUGZ6T0Q3UndtNlBTb3FQdnVZTDZIaG5JaHV2R25HaFVHelcwY2ZwVU1JX2UyNEdtWE9pQUhheUl1NVZOVmlRa0FjUGttZ3J6TVJKUFFVN2RLWGZmTmNqaHB3cEJqbU1xaWtKeWVtWVNxSkR5NjRvRzM5a0JkbkVoZUx3MFZIWkJkS3RDMA?oc=5",
-   "source": "The Independent",
-   "type": "news",
-   "published": "2026-11-29T19:18:00+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "Trump\u2019s crypto sinks as billionaire ramps up attack",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYm5PSHM2eHJCUmk1V29CTFhBLV94VlhMRmo3emJpVkxMc2lKTk93b1lESlo2MXZVbEFNM3JVLUpoNVZRTW1PX2NJRFFxUHl4cHJUZjhBSzlsSjhSa1VGUUhvY2hzUE12YWsxYzJOekQ3bV9MUW5fZEFXRGgyUlBma1otSWNhSUNlbHZiakJLS3FsWDAwTktzaUZKLVhOc2dVSmN6UWROTU9xTHVGWHJZbzlB?oc=5",
-   "source": "SMH.com.au",
-   "type": "news",
-   "published": "2026-11-29T19:17:04+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "Ethereum vs Bitcoin: Which Could Recover Faster in 2027?",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbGVNLWFPN0k1ajVVQjNlQUM3MGRSeE1NM3RaaWdIaVY0QVZWY3cwcFpzZkYzUFZPdXlNUzRGTldUcXVhWmt3STVoRjFuTDJZSk8tellCemd4YmpLNWJqc1VyRFBXNUNWdUZ3R2lYVUh5c0hoMm12b1hGbm11NW5JeW14bUgzQjI3Y3ZZRW5LcVV3anFtSUhQUUxyRGhLVVNud2R0SExUcUo1VmU4eEN6YlV4OA?oc=5",
-   "source": "24/7 Wall St.",
-   "type": "news",
-   "published": "2026-11-29T19:13:00+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
-   "topics": [
-    "Ethereum",
-    "Bitcoin"
+    "World Liberty",
+    "WLFI"
    ]
   },
   {
@@ -1382,42 +2081,7 @@
    "published": "2026-11-29T18:38:49+00:00",
    "first_seen": "2026-11-30T08:49:35.561729+00:00",
    "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "U.S. spot Bitcoin ETFs post record monthly outflows as tokenized asset push advances",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmxucnRNWG1lQVg5c051eVFHVHRiNm9icUNKU1ZaeEZoS2FBcEI5b3VUUVZDS0VSdjBFNWs1MzlBS0tuTERtM0FiRDdmT2VkbVhLVklMRkY5Z3M0ZDBYVDQtdzQtQmF4X0VKZExOWGh2X3VEdjlJTUd4ZDRlMHViV1NQMFk0OV9mYjFIa3h5SVZ6Wk4tM1pJ?oc=5",
-   "source": "Traders Union",
-   "type": "news",
-   "published": "2026-11-29T18:17:25+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "RWA",
-    "Bitcoin",
-    "ETFs"
-   ]
-  },
-  {
-   "title": "New ABR Pool Opens on Base as Token Trades Near $2 on Uniswap",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVHAxM0ZjbUV0VkNaXzdYMzNwTkhXYmZ6RGNGVzhNQlJ3cm1yOXdqZVVHMnF1NXJzS1Y0WVhYTVJJNXB1a0s4NGtsVjBtZlBHeUdEMlFlQVdWWl9MdjFzN1J2WHlraGVqU0QxREh2U3pzX2ZuR1JoU1ZCZmZfRzY3R19fNHZrRkktMW5tREFYOXhZeklTY0RWV3o1NTNhRmVQaTZEM2RqOE8?oc=5",
-   "source": "Bitcoin Foundation",
-   "type": "news",
-   "published": "2026-11-29T18:06:50+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "DEFI"
-   ]
-  },
-  {
-   "title": "Crypto Market Loses $100 Billion in Open Interest as Bitcoin Struggles Below $60K",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT1NwMTFUUWFmVHNvM1RKbFFaMlRyUjdvMENaOXhpalg2aDhVZHBWNEFJVURoLTc3QkpWU0g5RGo3OXg1dGRldXd4eERQS2hfNm1RNFpSdlotUTJXc1ZSZ3k2MjdxUzlyeng2QkpTYW4yaEdpaXkyOTVxM19YOTJoNktvakFzOUdQb1pUTVVReFZla25sclhlWVpLeUw2VzAtXzg1UFdYUkxRbkl6RFdMMm83cFNlaEo2SHc?oc=5",
-   "source": "CryptoRank",
-   "type": "news",
-   "published": "2026-11-29T17:48:11+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Bitcoin"
+    "Trump-Backed"
    ]
   },
   {
@@ -1428,287 +2092,116 @@
    "published": "2026-11-29T17:34:24+00:00",
    "first_seen": "2026-11-30T08:49:35.561729+00:00",
    "topics": [
-    "Trump"
+    "World Liberty"
    ]
   },
   {
-   "title": "Trump\u2019s crypto collapses as billionaire former backer turns on project",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUgtTUZCTXFndnhGZEEzYmNkVkRINGs1cm5rNUtueVRVWjVpTnBPR3R0Zm95Q3JRYmZ6YlNTalBBN0dMLXYyTlNad1gzcUhCNEozMFBuS1V6MDd1RmN6NFFCb0N1REhrbExsSjlYOGxiNE00aDZIeTkzZnU4YVZ0dldZd3JJczRnYVlSZXFQY1lXYzhCU2UwMXpzMC1lSGtVdmNhYUdURUNicG8?oc=5",
-   "source": "The Telegraph",
+   "title": "World Liberty Crypto Token Crashes 50% In Fresh Blow to Trump Venture: WSJ",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSk92YkxTYWtrMFJpbU5lXzlCTVJsMTFvZ2ZkMTFiOUlEMGRLcE9zdHozXzR4aVdDUWZPTUM1Z2hvaUtuSjU4MF85cUdUeWN5QWo2VHp0eGVPSElXWW9OcFQySmxYbTdTSE5TVUlaZ2JrWGdlSkNBMHFhMTlzNVhScmlvWXQ?oc=5",
+   "source": "Barron's",
    "type": "news",
-   "published": "2026-11-29T17:30:00+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
+   "published": "2026-11-29T17:31:00+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
    "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "World Liberty Financial\u2019s WLFI Token Falls More Than 63% in a Week",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMZ2JnM21ybXJBZW1fTEh1a2x0WWItemVvQmE5TmFRT05JX0M3UzcyaEdadF9HY1VlOU9ySmYzdzBKMjVkbVlNR01PVkhsbEpobWNwY211bWVpdw?oc=5",
-   "source": "www.tokenpost.com",
-   "type": "news",
-   "published": "2026-11-29T17:24:25+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "World Liberty Financial\u2019s WLFI token crashes over 63% in a week",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14T2g3c2FXZThFMEx2S2xJYUc3UWNLMUI3Yy13TVFkYm9DVXdGS1F1alpGUk9fNlRXRGxSTUdidnBmZElnczRUNmRpRmVlYVdVWldRUG5DQ1N4MTZpSUVWM3pxM1FQMnJrR3hVSGMwT3h3NEN4VWFB?oc=5",
-   "source": "Crypto Briefing",
-   "type": "news",
-   "published": "2026-11-29T17:18:25+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "World Liberty Crypto Token Crashes 50% in Fresh Blow to Trump Venture",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVTU1NjM2c0RSWG44X2ZNNU0xaDVHZVZPWW9WNFUzNW03cU1nVzE1eWtDMG1xVHdwcW9ua25MeEp2SWo0bm5nSHFhMTIxTmUyaTFkelZORHFLSXNWempOTnB6azJySXo4VkY4N3R5VmpyNHBRNjYwRk5WWnF6UVptLUJzclRmWkx4NExUOFBwc3NMc0VqSkxReWh3M001ZE1JZDFhQWt2Zm03SF9CVjFTZ0xLU1hLc3c?oc=5",
-   "source": "WSJ",
-   "type": "news",
-   "published": "2026-11-29T17:07:00+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "Britain Plans Stricter Rules for Crypto DeFi Than US or EU",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNckxZS3BGdG1Wd1FFTkN5TlI0YjB3d08yVTA1MTlTMWs4ODhHVDBuTkwzX1diREZfQWF1TXpIckRiSHY5UjRkZFVwcU4wREJIUk5tTVQ3Y0RwVmZsT254S2NIT05zRmtPb0IwWEdKWUxhQ0FPWDY4ZzRUQTRBQ3VySllLRnhxMTFhQ3lCMUNVdWNrVjFkcmhWTGY1UTA?oc=5",
-   "source": "kalkine.com",
-   "type": "news",
-   "published": "2026-11-29T17:04:00+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "DEFI"
-   ]
-  },
-  {
-   "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-   "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
-   "source": "Decrypt",
-   "type": "news",
-   "published": "2026-11-29T17:01:02+00:00",
-   "first_seen": "2026-11-29T17:10:20.654929+00:00",
-   "topics": [
-    "Bitcoin",
-    "ETFs"
-   ]
-  },
-  {
-   "title": "Justin Sun Escalates Dispute With Trump-Backed Crypto Project, Calls for WLFI and USD1 Delistings",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XNTlRb3M4UXNwOWhHRjVScEhzTFB0ZWRtN1dCZS1zcE1xWk9lblJiazdWcjR0czVyeHlMU1BiZWxYZ2E2X2I3ZUVIcjc3aGN1UEowaWtPYi14ZzVZUTdkbUNwVnBxWFBPX0pfQ2xR?oc=5",
-   "source": "Kriptofoni",
-   "type": "news",
-   "published": "2026-11-29T16:38:00+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "Kyle Samani-Linked Wallet Sells $10.3M in SOL as USD1 Stablecoin Falls to $0.94",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSkFYLUtMYUtqUEdIYVNlSEY0ZVhZNEtQQmE3eVpmNS1ablJZMEpWZWhJWlg0WDMxMVFlMWsteldMRVZzQlBTa0Q3Qm15eW42ZVloMXJQdlJGZlhrdFBJNWFzZEdRRTN2Nm5jeFk1Sk1ZQXVUYXczSVVzdFB0eFlnMHhBdlVCN2dhU2VlbGpMSWJ2SFJzYWNTT2FlUkZnVkNNR2w0cA?oc=5",
-   "source": "Tekedia",
-   "type": "news",
-   "published": "2026-11-29T16:27:03+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Stablecoin",
-    "Trump"
-   ]
-  },
-  {
-   "title": "Trump Family\u2019s Crypto Token Suffers Brutal Overnight Crash",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUWxMSVBmaUhwRnQ1X05rMnN6OWVDMU5rd3oxQXotVm12Tk43OF8zTjZScmJ5UUdhWndjSUMzaS1pM1N6Q2NoLXp0X0xtUWdyVHNfektfQ1JURm5vamxRNGVwd2xyMWhRa2JjNFBFbVliLUl1ZlQyUUpMenlwVWFMc1VWXzdLM1k5SDBrZHBoUDY?oc=5",
-   "source": "The Daily Beast",
-   "type": "news",
-   "published": "2026-11-29T16:16:33+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "Real estate, watches and guitars: Trump's 2025 $2.2B income wasn't all from cryptocurrency",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSm1NSkxuTEt5UjdMMTVqWjFycExIWmpWZmR3S3FXSVFjRV9OdWJtVG0xQXJNX3d0d2R0NlE4blRhY0dlMWp3UE40R1hCMnpOVS1sd0RoOGxDMElWZFdkR2QzSXF3VFVzSXhjdGEtMlp4RWRNWldldVNYcXlXY01CS0s5VWxzU0xweVRqai14Y0xBbXExSG5lNS1mcWRteUHSAaQBQVVfeXFMTlhQblo4SUtwTU9wNVVDS3hkajk4ME4tdkpoLUlILUd2d0dUTTVBNUx2Ym9CeWUzbzNBYUlST1A2UmgwcmktNGFDdEFHMlpyeXpuMk1yQldEUjU1d2dyOVM2eDI5ekdxR3JyUUdyY1R6dExLMVEyQkQ5dnE3aGZFWHZUUU5LRzVqdzdfVUdnaWEzWExXT0ZZZ3JWRThQb3IyZ2Z5aDk?oc=5",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "type": "news",
-   "published": "2026-11-29T16:12:34+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "USD1 stablecoin briefly dips below $1 after $24...",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaFZELWw5LXVzWWpqRmNNTW4zd2xsUjVDVGhKNkVxbWh6RTBpVFdBNmtfQlA1RmRXelMxdlR2QXcwbTR1R2EzdE9HN2t6c01OdkJxNmNna3k5eHh1S0pESG0wVlpzUWtFY2Q4ZmYwS2pmZnhYSHVQMldPSWFmNXZIdGR0ZXYxRWhsd1RIaDhYbw?oc=5",
-   "source": "Pluang",
-   "type": "news",
-   "published": "2026-11-29T16:06:25+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Stablecoin",
-    "Trump"
-   ]
-  },
-  {
-   "title": "Uniswap hits $500M volume on new Elysium layer 2, but on-chain data shows $218M",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUktYazFLWEpvdDhYbEZxY2NfNXRqYkhueUVOS3FMY3BhMWVCWjFTMkppQXY0dDNnSTVNY19hQ0NENFc3T0tRbjJIbnB3bzZBQnZpR0VMVTBoNXd3RS1COFBwbjBHZ05xeGFMTGZmdTJOczVQZWduNzQ5dGpWZHRCRzdrZWhaaDQ?oc=5",
-   "source": "Pluang",
-   "type": "news",
-   "published": "2026-11-29T16:06:24+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
-   "topics": [
-    "DEFI"
-   ]
-  },
-  {
-   "title": "Bitcoin Price: $257 Million in Short Liquidations at Risk Above $59,900",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HOUVMVW9Wd05PUE5JMzBXN0RvMGlGeE1kZVVxU0lDOWtjU21MSmo3azNzbHFGUFdnZkVOcFJzVVg4Vk1MdmlNbVdsWUE5Vzk3MDhNQlJVUktFSVJJSDdRY3cwM0pQMVUyVFNuQnlfckRfdDJOTF9fLXhqSGtmNWc?oc=5",
-   "source": "CryptoRank",
-   "type": "news",
-   "published": "2026-11-29T15:50:21+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Uniswap hits $500 million in volume on Elysium, per X post",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91Ymk0WEc4RUdzUGRlZXlHNFNxVmVrb1FVTUtvZ19CNV9aSERNck9yQmUwS21TVWlTVEhmTk9Rd3dSTUl3ZW1QaGMxdnVEaGFqWndTcDljdmpCZHZZbjNmcGFYUmd2a2hRNDhQYmxZYw?oc=5",
-   "source": "Crypto Briefing",
-   "type": "news",
-   "published": "2026-11-29T15:43:17+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "DEFI"
-   ]
-  },
-  {
-   "title": "USD1 Briefly Drops to 94 Cents After $24.6 Million Withdrawal",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MQVJVTGIzMGNGSjFweUkyX040bXJZV2JGYWtYbFBoX3JZZFlqUnVLc0FVMHg3dFJhc1lvMjFlMFZMLTNETWlrV1RwUFhFOGpucmlDSVBfVzlZZw?oc=5",
-   "source": "www.tokenpost.com",
-   "type": "news",
-   "published": "2026-11-29T15:34:04+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "World Liberty blames Binance for WLFI's 50% plunge and pays down a loan",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZksxRmxNXzVOUGJBeGhaZ01UZ212OVNDSWpiSzFDc1Y5WVVtUkc3UHdtaDk1ZzR4SDVIeFpiQ2J2LWx1TXBaRi1YeUZCWEJKUlJFMWJOSW5zSjlUb0JxLUdtYmJYVC1TSFJkUnlyN25vSlowUS00OVJxLXB6di1MYXV2dnlXV05FYm1BNDl3THNsYTNVV0E?oc=5",
-   "source": "MLQ.ai",
-   "type": "news",
-   "published": "2026-11-29T15:15:00+00:00",
-   "first_seen": "2026-11-28T12:09:04.415750+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "Bitcoin ETFs See $1.64B in Weekly Net Outflows as Negative Record Looms",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaEplb2YwUjNDZHpkb2dMVzBQeWxFYWZpSWlUc3AtSXZ3aEdXbUoybDdSVTg2QzlhV1JwRk9zV2t3RXZDS0poTXBLZGM4TXdVQk1GcmJKN0JxV1o1Vm1JSXBWX0gyZ1dvekg2WVVPdGZrYlBLdkYzSFNpYk5BYUc4MjhUczBiMjNVbHBfV1dONGdWNmxIZzh2WVU0XzBzVENjTDB4QndCeFNNUVR0?oc=5",
-   "source": "CryptoRank",
-   "type": "news",
-   "published": "2026-11-29T15:04:11+00:00",
-   "first_seen": "2026-11-29T17:10:20.654929+00:00",
-   "topics": [
-    "Bitcoin",
-    "ETFs"
-   ]
-  },
-  {
-   "title": "Ondo Surges 3.12% on RWA Adoption and Flow-Driven Activity",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIQzJtMkVjbG9PQktQSHB3OTdlaExucmFLeGw3OC04U3dvWXl2V1BVQ3F3eThEUHJWN192MEJNdkhSOVdDWGxvSEI2S1ZsTW45bWRzRWZoWWlRYWNKSXdDaEJHZ3lRVFhXSFJmRHlrQ3Q?oc=5",
-   "source": "CoinMarketCap",
-   "type": "news",
-   "published": "2026-11-29T15:03:32+00:00",
-   "first_seen": "2026-11-29T17:10:20.654929+00:00",
-   "topics": [
-    "RWA"
-   ]
-  },
-  {
-   "title": "Trump-backed World Liberty blames Binance after crypto coin loses half its value (DJT:NASDAQ)",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQmVSVk52N2NaTW1heTB0RXlYTjZGZG9QQ1VRS3g5TE5jaGpjTzgzbFpqdFM5R1lZblVHcGQtemVIVlVPd1Noc0NKcldKVzdjaTZDVEFXc2wtbjd5ejZxRm5tMVpweExVT1FiNzlvOGJTY0I3MnhObWl1YkFUM2c1NzJCMlJpXzFpRzI5WmRnR0lQMVFpbHdfUHdhRGJFdzA5dGg2YkZDYzVqaWUyWnRQejJ6ZmYwRUFzMGc?oc=5",
-   "source": "Seeking Alpha",
-   "type": "news",
-   "published": "2026-11-29T15:01:39+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "Daniel Lacalle: The Coming \u201cMonetary Tsunami\u201d \u2013 When to Buy Bitcoin & Gold",
-   "url": "https://bitcoinmagazine.com/videos/daniel-lacalle-the-coming-monetary-tsunami-when-to-buy-bitcoin-gold",
-   "source": "Bitcoin Magazine",
-   "type": "news",
-   "published": "2026-11-29T15:00:29+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Ripple (XRP) ETFs Defy Bearish Trend as Investor Demand Rebounds",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ09uQlNleVVHOVF2MFRpZ044VWlmbkVmS1FoNVVIcGVYU2MtSWxObFhGczdlMVpIdDd0ZnZCSG5RVWlTaloycEtDejRYTEwxRjA4UWsyVjk4OU9QbFVjb29GUWQ3U24yWXVHVGpLUGczN1JXOXU3UWZ5cUlNLXd1SVFxc3FnWHFzZUlhd0RNNnp6dFE4MU0yc1VnQ3RGb3lfbnc?oc=5",
-   "source": "CryptoRank",
-   "type": "news",
-   "published": "2026-11-29T14:39:59+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "ETFs"
-   ]
-  },
-  {
-   "title": "Trump-backed crypto token WLFI plunges more than half overnight",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRjQtaHhjazMxQlNxRmpzanpyb1hmMVptbjltcU81UXJ6NldmOUxKa0FHZUFFS3F0UTFjYWYzQnM3dU8zMm9BYUhJaGtDQ0tFWjVYczRhQ0FwN0tud19lQmh6UWZKVE51VEtveWFLempQYmtKR3RSa2pVNGRzRjEyNmo2NzJ1ajJ2eWVMMnBoblZYMDMxQnBzNlRrYmktX3pLTVdSOUhXaDRpRlRMUTUtQ01DaTh1TzAyZDV2TDNCeVhYYnVrU0JpY3hB?oc=5",
-   "source": "JournalArta",
-   "type": "news",
-   "published": "2026-11-29T14:39:09+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Trump"
-   ]
-  },
-  {
-   "title": "This Week\u2019s Biggest Winners and Losers Revealed as BTC Dips Below $59K: Weekend Watch",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa1NqOTRDblhMYXpKeVlTakpFM0ZPdFdVUGNTUGVfbkNha3pjaU9NcF9fYWxrZU52YWZmUVRFVWtFR0N3LVhjV2FCSWY1a092TGRBQ25TTUhSLUluTTRXbGRBS0hqT0I4dWZGU3l1VWVfRU4xY001cjNJVTl5ZnBybmlLUlJSVjlPdWdwalVTWmlJTTFvM1JGcGROWU9leGlmMjJHWWYwZS1MejA3UmFHb1F2VE5XSjM3eW1mYg?oc=5",
-   "source": "CryptoRank",
-   "type": "news",
-   "published": "2026-11-29T14:31:10+00:00",
-   "first_seen": "2026-11-29T17:10:20.654929+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "\u2018FTX Moment\u2019\u2014Donald Trump\u2019s Crypto Empire Is Suddenly Crashing Down As \u2018Death Spiral\u2019 Fears Spark Bitcoin Price Crash Panic",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN0RyRVpjdkc0X1ZiSXVnMmRKUHpLNXZOQUFISG4wOVBtRFRONFFLempDMkJSZjBxMmx5dG8yWkJMMS10QVlDVmpEVVlWSlRTdTVqR0tLUU5xOTBBcTE5YmxYdDVKUWVVeDIydmJlYktSSW0yRXhfWmVNeVhaLXBpTEN6SlFtSzExenFNcnNTNzRvcjdjRlFDME14R0FHSE04bmhFaDZkYlJkNm9RSDNnODA5d1hGZGJ6WWJSTjdKNkJkVG9JLTJ2ajZHRFZhVFZhQ3lsQlMxbXNPaHF3N1E?oc=5",
-   "source": "Forbes",
-   "type": "news",
-   "published": "2026-11-29T13:37:00+00:00",
-   "first_seen": "2026-11-30T08:49:35.561729+00:00",
-   "topics": [
-    "Bitcoin",
-    "Trump"
+    "World Liberty"
    ]
   }
  ],
  "stories": [
   {
-   "title": "Trump\u2019s World Liberty Crypto Token Crashes 50 Percent to Record Low.",
-   "outlets": 17,
+   "title": "Trump-Backed World Liberty\u2019s WLFI Token Falls About 50% Overnight to a Record Low",
+   "outlets": 22,
    "topics": [
-    "Trump"
+    "Stablecoin",
+    "Trump-Backed",
+    "WLFI",
+    "World Liberty"
    ],
    "items": [
+    {
+     "title": "Trump-Backed Crypto Platform Leaves Lenders Stranded in $105M Pool",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQUtrTXRieUpRdXlYQ2lEd0xIajdDN2ZxN1FGeFpfT1owNDJGYnR1SzN2ZFpBa2J1ME9xaU44Q2N3UEFmREVZTTZhM1doNFdwOHQ4T0FNOWhPeUdYQ192bUhRREg2X0NlODNrc3AyUmVtcFoybTd3LTFFNXZkejFPc215cmxDUVZ2YmhBa1VaWUUtRFA3UFdDdkE1NmtzaFk?oc=5",
+     "source": "The Tech Buzz",
+     "type": "news",
+     "published": "2026-11-30T16:33:52+00:00"
+    },
+    {
+     "title": "Donald Trump-backed USD1\u2019s recovery masks a $105 million liquidity crisis on Dolomite",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWjc5MS1qRVUtTkN6UG9wQnp6M3dvMmprZjc4VmtpUnR4aGNySUFGYTIwcUVTRVhGOEQtX19XMWUxWjVSZzhtcmdYVWZSYy1WNEhKUzVrM1BJeloxd2Vfbmhpbkx5M0dmQ2pqWGd2SUMwZlhkMU43cTB2d3VjT2RMWDY4MFhIWTZRR0JISDVHNEZfRWM2dnUzcVpVNDM3QXo1V0l4OTczQjRHRGxC?oc=5",
+     "source": "CryptoSlate",
+     "type": "news",
+     "published": "2026-11-30T16:10:26+00:00"
+    },
+    {
+     "title": "Trump-Backed World Liberty Faces WLFI Crash and USD1 Liquidity Crisis",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51LXo4cjkzTDM5S3hocDlic3hyMUtKbmF0UHA0NjB4M3hHcUVxOGdZdU9zeXgtUTZZclM1Z1Znd1VnYzM2d1N4WU1oNmpyLVNTV3p1R25ybFlhOHcyZFBQR21LYTk3ZGljQzBDTXpzTGJqTHBEb2Zz?oc=5",
+     "source": "Demokratis.co.id",
+     "type": "news",
+     "published": "2026-11-30T16:09:45+00:00"
+    },
+    {
+     "title": "Why can't lenders withdraw from the $105 million USD1 pool tied to World Liberty? Almost all of it is lent out",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ3RzQzRFdFJsRThNNkhtZEZuZXpnMFo4SWdiS0poU1JkcHU1UWowTGtPd19nczJtektGaUo4WnJUTEszUHltOUNlQ0NSU08tcGVhaHdpbVZiOGlTZ0NfU1NPdDJudW5VZTJSdVJaQ25VVG0xbzNPZjBDLUl1LWRiOGtEYi1BcEFBdzN5TkJtY29kczRwQ2gzdnNUQW1oUEswUTV1enp3MFBodG9VQkZpSGVYdw?oc=5",
+     "source": "Nacionale",
+     "type": "news",
+     "published": "2026-11-30T15:29:47+00:00"
+    },
+    {
+     "title": "Trump-backed World Liberty Financial token plunged 50% in weekend trading",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeC1ma05aOGRMenRiSnRJSnNoNjY0M2NtZTVqNFJaTkVfcVRJRlZORDc0ZUpLSTU5c3pGYnlvclM4VS1sZUhkMHZtcGdyVGNfNzJHTkZ5U3BmeWlzVEZZc2RUYmM3djA0RWVRWmdrYmluSjVWeV85bGxmVkhsbHJzZUZ6YVdhdlRuX0ZBSjB0eFZuSkFfSUVnRi1ydmttaVpTY1VsazFCM3cxM1A1TXB0RVZZVHR1WXk1b3c4?oc=5",
+     "source": "Yahoo Finance",
+     "type": "news",
+     "published": "2026-11-30T14:38:23+00:00"
+    },
+    {
+     "title": "The Trump family-backed World Liberty Financial cryptocurrency fell by around half overnight, dropping fr",
+     "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxPWGk0OGJPLVFQTDFubmlaQkRJSm5CRk1mRWV0WlQzU2U4MTE5OUpVbExCcGw2M29oc2Z1Ui1EcE5SRVc0NWFIRHFKc0Y5TmZGVDNvN3A4UXE4NGE3TVhYdUctZVJ1TzdESUFmbGRuT285S1BSVDZZWUI1Z3pXNTZxVFZLQjJiSUMzTzBPdWUySTZndFE0UzFUdGdKVGlBRFYtclYtRVYtUTNOSDQ2WVV4TUZXbmdwSEtUVERCaGZyMUxrOEdHSE5kZDhoZWMtZmlfQThhOXNaUkVsbzgxZmNUcFNmeEpFR3R1dTQxQWNuVGxGU3d6djFqN0x4cS02bWlaOEtsTFBGVGlzR1FxbFlxdW1FNjlTMU5WMW9Nd2g0dVdpYzhEZzJYd2RxWGRXVVFNVkJraUhTa1RZUDdPOU5teVNnTk14R0RxdUtLRlhVUk5iQjczS1R4ZmdiUlFlNEVSVFRsaDFHY25ZbDZyRUZOVFVULWliMDhiSUl0c21adlBPUElRWGxv0gGMA0FVX3lxTE9wRUV1M1I2LUFqdFZZMlJsdkt0WnVubWRWUWgxQ19IUmxJREN0eVZzLUJvWVVLNEdRajFUVi00Y2xVSV9lQ0ZjakZ6cVB0MDV0SDRTd0lIamt4SU9fNWVoMmExR0JuaThsZzZnRG00dVhZU2dSdzZkXzFzalI2S3lobVB0RVRlYk9ibVBLWTJOZjhISDZRdTF0M3JWSGtXRm9Vb0VKT0Jram84ZGdDLTFWck9xcVhvY1RPWTMxZzdHQjNUNV9xeFVkdkIxUHp5azdEMnc5Y2RPRDNWMzlrQV9XWHF2X3hBVm9wVHpfdFBTMlBRdUp0Z0wySWlZY3RFaVNESGpSOTFNQkpuZ3JqWXIyZlE2UmJtbkhPNm5DMUNVWkZ2TmZmQ0VmVmdyTkNPa0diVTQ0M1RVcFhOTkNyNndETmEySG1KNXloSWM5ZlFreDBkM0ctT1BFdnlGc1N5ay1xUHlPQ043UTZPOTF0YlRQUnp6eTRfSEgzSzFxdzVGTVhKQ29OZTBoWjBKcw?oc=5",
+     "source": "The Times of India",
+     "type": "news",
+     "published": "2026-11-30T13:49:00+00:00"
+    },
+    {
+     "title": "5 lessons from the World Liberty USD1 pool freeze that trapped Dolomite lenders",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ISldSMFBaQlV5S3ZBU29UN3pvNUJFR19vTGFadmc4OERFVmc3ZEstQlJneC1BX2ZhU0ZXWmw2X19JYTl1N1BOdmQtUWFBdUlvQjdZVngwT001QW1UMktGcDdJbw?oc=5",
+     "source": "qz.com",
+     "type": "news",
+     "published": "2026-11-30T13:27:27+00:00"
+    },
+    {
+     "title": "Trump-backed crypto venture sees token plunge by two-thirds in weekend rout",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTFd5NjNDazBoc3ZsekVzWFJiVjhIbjJCNW1vV1lucURsRFB1bHFUQnQtVElFaUZQNGFjWnMzLUVVRFEtSFZCTnpYSnEycnFnOGFlcXBNdTE1SGJ1Y1d5UFdueGxhTGdhR0xjX1hpNW9YMFAxNk9JVFU1TnRQSFF4UFA1dHRnaGVsc2NnTWg1MWZ2elY0UXl2ZWd2RHh1eHpmWFMtTnFMazZMU0xtdXpSZGY0TVk4cW1HdFFONmEtUkptSV9IenZjekk4NE1pMnNtY3Q3R2RR?oc=5",
+     "source": "Yahoo Finance",
+     "type": "news",
+     "published": "2026-11-30T13:18:10+00:00"
+    },
+    {
+     "title": "Trump-backed World Liberty crypto token falls around 50% overnight Friday",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMkFFVGRJQkZKdUFQdy1RdzlOc1M2UTJmdzU0ZFFhelZLazVCS0ppelFXRGF1RFVKN0wyOFpVeWNGdjlLNFZrcXN1OWFKdU1Hc3dYTFJuSUFEQk5uYjF3T29rNk81UDFfTE9YNEpOSU14OU82RUQ0aDc5LVA5Z0F5QURCUmJBZFIyQ0FSRkxFbl83b0NKb1BldDktdUZiSXE1TFRzbzMxNU83dXhWOUcyb2k3TEFJT2dXR2Q3NWhjcXpWYW43dUE?oc=5",
+     "source": "BNN Bloomberg",
+     "type": "news",
+     "published": "2026-11-30T12:38:28+00:00"
+    },
+    {
+     "title": "World Liberty token crashed as lenders could not withdraw from a $105 million stablecoin pool",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16aEdockNpZ2VJOHVPMWtZZzM0eDNBOHp5d3l1ZlpLVlJ2UmZCSXN5dU9HTkFRTnVob1VwUjBFOW5yc3VoVkNkZ0cwNTRuMnBobmxQT2NubVNrbEdGcklyVEV1eThFT3lpOVM3OVZZTzJVdGM?oc=5",
+     "source": "Quartz",
+     "type": "news",
+     "published": "2026-11-30T12:36:54+00:00"
+    },
+    {
+     "title": "Trump Token WLFI Is Down 96%. Here\u2019s Why.",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WVGQxMUx2a3lVN1ZmbUlfTDlTMG04dDRobzc3M3lGLU1rOE5pTzNZMGVTYzBxZXRnSFhvZ3hzR3ppYVlUSVpDMVRYVDA4XzRQbjV4cFFrajF0X2xBUnpZVkNDRXdSWlkzX2xHUk9BOEJVYlFRNUhDUHh2UQ?oc=5",
+     "source": "www.trendingtopics.eu",
+     "type": "news",
+     "published": "2026-11-30T11:31:42+00:00"
+    },
+    {
+     "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
+     "url": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
+     "source": "Decrypt",
+     "type": "news",
+     "published": "2026-11-30T10:29:56+00:00"
+    },
     {
      "title": "Trump-linked crypto token WLFI crashes 50% in weekend rout",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQWJ5SWJraWlSbHdPSjBxUXpDcnd5R2VSRExKRFZmSnVxMGZDS0hsQXNPbVZ6R1M3QzBDUnhlYjJxV2Rva2tJTERQZncyRWhudS1pbTJNb2RKbkJIRzZtMV84c0Z6Y1UxVW9RV2c1Z3ZlZHpoUDFsTGhndDY1Q0RxTjNSbmtxb3c2azRLbHlMZm9wMVFxTTA4endZV2V5U0VGRF9mWWZPemk2aHdR?oc=5",
@@ -1717,11 +2210,11 @@
      "published": "2026-11-30T10:15:57+00:00"
     },
     {
-     "title": "Trump\u2019s World Liberty Crypto Token Crashes 50 Percent to Record Low.",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRWhWc0RVUU1qYkJHbDNVcGNTRy1tNlc3QWctaGZ1Q2NXaDNiQXNxWklaaUNEY05qMnhIZlBHWTkwZjRGb1ZxREliTnhzOTRHUjc1RWlSTE9xTmpZVVhWeUpabTBJeGZLbU5ubzc5STEtN3ZOelhnbEFuN255U2h2NExmTGs2VF8xVlFZUW1tRGRENkhBaF9uLWswRHh3dk0?oc=5",
-     "source": "MishTalk",
+     "title": "Trump-backed crypto token struggles to recover after weekend crash",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRmRXVVhNM3R6SUh5akM1NjI0S3BqMENoOHQtN0wtYW5uWXlDR3RJOHFYRHdtUlBJNTBNdWVmZHZ3OVpoOWJRNWxSVFVyV3VkTDFpc1h4TVB1ck9CdnkwYUNXY2lLS1B3QW5TYUFXZEJua0pwSGh6RGl5UGNuNU9KTVZvYkpFeHRRSE5rTXpqOA?oc=5",
+     "source": "PRESS Insider",
      "type": "news",
-     "published": "2026-11-30T10:00:00+00:00"
+     "published": "2026-11-30T09:05:40+00:00"
     },
     {
      "title": "Trump-Backed World Liberty\u2019s WLFI Token Falls About 50% Overnight to a Record Low",
@@ -1738,25 +2231,25 @@
      "published": "2026-11-30T07:40:30+00:00"
     },
     {
+     "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMlc5OVJnN01QZVZYM3FST2R3NXF4U0Zva2pSaG9PWTZncFFIbmU4WFZINjBhRG16TVJ1V05lUzN1b2U0ZHJLX2lobURzVGV5cWtReGtDbVRNQno3eFJsRmtNM1JDYnJ3dlU0TGkxOXplVjZPNVFHVDRGVnhxQjhTYUVhUlYzTlZxSlJOZzhOZ3jSAZYBQVVfeXFMTjNVWHNHMFQ4d2x6ZVdoQkpiUmZ2S29nQ3ZueEo4M2ZLUjFSTTFRdmJUbVRYMml2Z3F6Y1R1X2txWGNCd1RXUVFITlAxX2dubjVoQ1M0R0pXOHV2NHdYdlg5eFl0bWJpOE9ybHVESmhIOGMyR2txUkYtOWd0Vkp4R3FxU3l2NkhPZWRjbXBFMUg1ZW91cE5R?oc=5",
+     "source": "CNBC",
+     "type": "news",
+     "published": "2026-11-30T07:18:06+00:00"
+    },
+    {
+     "title": "Trump-Backed WLFI Token Extends Losses After Weekend Sell-Off",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUnAweFM2bWpQTzRadWRFVk1tX2tYcFVtaUNDQkx1SldzUFR2SC1OUVAyeFYwNnB3WlhHRDNMNzZRblQ3T2xlTnRqdkdZVWZNSC1YZzJWM2dwZUhoU1hYdTdEN1FLdF92T21LQkQ2NERkOG5ROXFuNUpHNVlaZ1JTaGVKN0FPbkthWXRaM1BRYl9kV1lZdklSUUpHWUlyQdIBqwFBVV95cUxPVE5FUGdSQ2FselRDNllOMExteEtrazZwdDNzNDdkOWs0c3JRNEVQcDNvYVdHbEZyVTJZZlRmLUxNaXU0YVB2dkJRZXhNcHNrcmpMTEYzakZmYUI5Smt2RmV3cW84QWxaTTdzRnVSa21ZMUpZalBNVWo1RUVJSzI4MlVvS05EZWZxeVMxYTdtY3BGUlBCNnBHQ2hvOFpGREpYem55RmVxTlZUdnc?oc=5",
+     "source": "Outlook Money",
+     "type": "news",
+     "published": "2026-11-30T06:53:23+00:00"
+    },
+    {
      "title": "World Liberty Financial Token Plunges Over 50% In Crypto Selloff",
      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTV95cTh6NmMzd3VMN1lqT05GaHpGMEVYcUVMTjNYUHR6cV9ieU52aXhaYXZQSEVxWWpBNHhJSVBGOWN0dWZlVmdTZVVmSVViUjJJeU1zbGZ3d1BzRVZaNE5BT3lUVGM3RVItUy03V1I4aVBMVFVWU2FpUEFUcGhBcjVKX2NPeXhHTVNZRzh4cU41RmdKN0xXd2NIdUV0MHFwWG14YUxaZEVSVlpiUHZzVWEzamJfNXdCNDJ4a3JZR0w3M0czZjh4TGlSVGJqZkU5M3JnWlBhdW81WE43OG1VNXIzbFVlcktt?oc=5",
      "source": "Forbes Middle East",
      "type": "news",
      "published": "2026-11-30T06:37:10+00:00"
-    },
-    {
-     "title": "Trump-Linked WLFI token crashes more than 50%",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXR1RDhrdGRLd3RQMFZRbHpRUlNJOE9hQXY5SEZybjBQVVhCU010cVpjTDlNQndoLUZTaUUyNzJ5Uzk4SmVsbHI1aUxQTU13SkhvMm84N1NmMWRSUkRhaW85NTBxT3dWZHFFTEl3cnEyaWx0SzhDRlhYb2oxd0hIRQ?oc=5",
-     "source": "CoinDesk",
-     "type": "news",
-     "published": "2026-11-30T06:37:01+00:00"
-    },
-    {
-     "title": "Trump-Linked Crypto Token Sinks 50%",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdnp0VVBJWWFscmJoLVU2UzRhTGFnaFN3QXIwX3dabHJydFV6LW9qOWVMWElfdEJtbVVBT2RsM3loV2MzZnJrMEFUbzRTWjVYcm9EQUNwZUJlM1p4cGwwVzlXRHVTWnkwVzllWjE4X2pzcUFzS1VxUFZGMV9fV3dXSw?oc=5",
-     "source": "Newser",
-     "type": "news",
-     "published": "2026-11-30T06:30:00+00:00"
     },
     {
      "title": "Trump-backed crypto token plunges by more than 50 percent overnight",
@@ -1766,6 +2259,13 @@
      "published": "2026-11-29T23:27:39+00:00"
     },
     {
+     "title": "Trump-backed cryptocurrency token drops half its value overnight",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZHUwOVM4a21BX3dpRG1tUDlaSllnSUVUVTZ5NFlGb1dRbXVlcjNIRTV2cTV0YnZHR1VRSXYxdXdPSXRuRzd1X1J4aGU5Y0ZsaGZCOGJsUTI4TTZGdDJqdDFSb29lSEdGdTYxeHlHeGpjV3JFTDBrYWJKUnNDbjQyY0lnRDd5QjgzTnNRcUdxXzFYMmc4ZjllSg?oc=5",
+     "source": "The Independent",
+     "type": "news",
+     "published": "2026-11-29T22:02:00+00:00"
+    },
+    {
      "title": "World liberty\u2019s WLFI token plunges over 50% amid Binance dispute",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ0o5MVFETm16SW9WYmVOVnVlb291RGFaMS02S19yRXhod2U4Q21KVENac1ZXX3NfVl95dGxQYS1ibEFEWUl6X1VYV0EzZ3Q5UldOSFhvRWNzc0R0cEdIdXBmWDZlbTZMSWZwckxpNk9xVEFWZmZEY3FuUlVyenNqWVBTZEZRZF9HR0JnX01QY0RKckJoQWxvekM1THVTWGM?oc=5",
      "source": "The American Bazaar",
@@ -1773,98 +2273,242 @@
      "published": "2026-11-29T21:43:57+00:00"
     },
     {
-     "title": "Crypto Token Backed By Trump Sons Loses More Than Half Its Value Overnight",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT2swTTNtRW1JS25KTUdPS2hpY01tcUREcGhTS0ZMV0N5QnFEN01LRThJS2JOeTdjT2xMclRSN3dTWm8wUjE1dlJ5U09lU2VvRDUycGdaZEp3U2JZUU9WV3BRbGZNc0tpa0ZoX080cXd0OWthQ21jUTEtaG5aSjlnNEtzY29ZYWRxWFdlRjl6NS1EN19KQndZUS0xOA?oc=5",
-     "source": "Yahoo Finance",
-     "type": "news",
-     "published": "2026-11-29T19:50:55+00:00"
-    },
-    {
      "title": "World Liberty Financial\u2019s Crypto Token Crashed Over The Weekend, Losing Over 50% Of Value",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbDVuVEZfd2ZhTkN4MEc1bG9QRWZLdWxBeWNJWDZMeE1KanUxWDVfN05lRmFDQTV1SUNsZjdyMExIUTRpeldkTU92MWtSbEJ3MVNuaWxyUlpjS0E4OFZ6VDBQakxuRDBmT0FxM3Bad2l6RUdJRlNqNlJhQWt3cG9Cbm5mZDQ1WTBRSGYzQnFfRzdsb0RTdkVuODFoUHhXY2wxQ3lQUU8yZW1xY1pOMDh5Mm9hLWVEMkM1Ti1Sa3JTTF9xTWZ3VWZaS3ZEZzVFbTdTX29mMDNn?oc=5",
      "source": "Forbes",
      "type": "news",
      "published": "2026-11-29T17:34:24+00:00"
-    },
+    }
+   ]
+  },
+  {
+   "title": "Strategy buys 1,195 bitcoin for $71.5M as MSCI index exit hits",
+   "outlets": 19,
+   "topics": [
+    "Bitcoin",
+    "Strategy"
+   ],
+   "items": [
     {
-     "title": "World Liberty Financial\u2019s WLFI Token Falls More Than 63% in a Week",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMZ2JnM21ybXJBZW1fTEh1a2x0WWItemVvQmE5TmFRT05JX0M3UzcyaEdadF9HY1VlOU9ySmYzdzBKMjVkbVlNR01PVkhsbEpobWNwY211bWVpdw?oc=5",
-     "source": "www.tokenpost.com",
+     "title": "Bitcoin Falls As MSCI Removes Strategy Inc. From Global Indexes",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRm1TR1Ryc3gyR0hPNjd1bEdhM1RrMzktcm11Z0pqZmhmY2oxeG5meEZkSUZqOWhZY0FnOUdCRHZVYXhsU3dRYmNQMl82VWI1X0FrTnJrT1RHWkVQMG94ZGRTSTQ1VDUzMUdlN3FvczRaTEh2cE1vX3hWRUs3QkN2bDl0dnpFQkhmLXpQMjJ1SG51cTQ?oc=5",
+     "source": "MarketForces Africa",
      "type": "news",
-     "published": "2026-11-29T17:24:25+00:00"
+     "published": "2026-11-30T16:38:39+00:00"
     },
     {
-     "title": "World Liberty Financial\u2019s WLFI token crashes over 63% in a week",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14T2g3c2FXZThFMEx2S2xJYUc3UWNLMUI3Yy13TVFkYm9DVXdGS1F1alpGUk9fNlRXRGxSTUdidnBmZElnczRUNmRpRmVlYVdVWldRUG5DQ1N4MTZpSUVWM3pxM1FQMnJrR3hVSGMwT3h3NEN4VWFB?oc=5",
-     "source": "Crypto Briefing",
+     "title": "Michael Saylor's Strategy buys $71.5M in bitcoin this week",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUHFGTk9JV1hZczZuX3Zvc3E0bHVXTF9qeWdMb2NTWUxsMEF0cGU1WUVhTmU2VGxHbU5Wang3Umhud3NrUm1Zd2pXa2owNF9wRjV4eUp0S3NBa08tVVNhZ0V2YnN0cDRBaVlWSVM1QmV0Yy1mLVdvY3U2QTlPSnFmaFZicHdnY3BHemJnbXpqMlJOVkdsNS16U1BubUhUM1ZOREUydg?oc=5",
+     "source": "Yahoo Finance",
      "type": "news",
-     "published": "2026-11-29T17:18:25+00:00"
+     "published": "2026-11-30T16:31:35+00:00"
     },
     {
-     "title": "World Liberty Crypto Token Crashes 50% in Fresh Blow to Trump Venture",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVTU1NjM2c0RSWG44X2ZNNU0xaDVHZVZPWW9WNFUzNW03cU1nVzE1eWtDMG1xVHdwcW9ua25MeEp2SWo0bm5nSHFhMTIxTmUyaTFkelZORHFLSXNWempOTnB6azJySXo4VkY4N3R5VmpyNHBRNjYwRk5WWnF6UVptLUJzclRmWkx4NExUOFBwc3NMc0VqSkxReWh3M001ZE1JZDFhQWt2Zm03SF9CVjFTZ0xLU1hLc3c?oc=5",
-     "source": "WSJ",
+     "title": "Strategy Scoops up More Bitcoin, Taking Its Total to 852,500 BTC",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWFBXQ2Ztb3pTWTJKZXNjUTBsVllBcWZibXJwVXo1d001ZWZtSElDTWRXSHZqZ2FzaVNpM2lsVTZTUHBfTnRZY2pQZ25MN0c2S29pYzM5dU9hTXFvU09qajRTb0o2OU0xZ09OekJIQzZqRzhJT2JtcllRRXVBLUZMSmxIRXVtSEtBU09wMEs3TzJoRDNHQXc?oc=5",
+     "source": "unchainedcrypto.com",
      "type": "news",
-     "published": "2026-11-29T17:07:00+00:00"
+     "published": "2026-11-30T16:00:00+00:00"
     },
     {
-     "title": "World Liberty blames Binance for WLFI's 50% plunge and pays down a loan",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZksxRmxNXzVOUGJBeGhaZ01UZ212OVNDSWpiSzFDc1Y5WVVtUkc3UHdtaDk1ZzR4SDVIeFpiQ2J2LWx1TXBaRi1YeUZCWEJKUlJFMWJOSW5zSjlUb0JxLUdtYmJYVC1TSFJkUnlyN25vSlowUS00OVJxLXB6di1MYXV2dnlXV05FYm1BNDl3THNsYTNVV0E?oc=5",
+     "title": "Strategy, Metaplanet Face MSCI Index Removal as Bitcoin Fallout Draws Scrutiny",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCWEYxXzZGaDdWa00zcGhSeDdYZU5ka0F4VVM5b3U2blM0N05Ka0JVcWQwMUVoT0UwcXRYSWVWTUhqNF9tSVJVMmtreDNYc0Rhd3BlYg?oc=5",
+     "source": "bloomingbit",
+     "type": "news",
+     "published": "2026-11-30T15:55:37+00:00"
+    },
+    {
+     "title": "What happens to MSTR when MSCI drops Strategy today? Index funds must sell by the close",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNajlRaE5kdlJaT2pqSkE0OEJJM01mZllROGUtSVFaMV9GMVh6UE1QYnZfTm9XQXY5ZDZRcUttRlE1bGNBSDJQRWh1anlhNEZrRmJRWjBBTWIwSTFPdkdUVTJhdGFVYkhQN0JJWkRjeWdRMWN6Nm9pTFduMjJZbVMzRkk4U0h6bWRBZHFWS29LbmJtekpOd2tGVkZaSllSYUhYWTl3MWdNLW9SSzFEeTFhbFd6V1VJNFp0RVE?oc=5",
+     "source": "Nacionale",
+     "type": "news",
+     "published": "2026-11-30T15:26:43+00:00"
+    },
+    {
+     "title": "Strategy buys 1,195 bitcoin for $71.5M as MSCI index exit hits",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdDVLWWhubjhnaUMzaFZKaUNQRWkzcUJka0pIMTdHRW00dlF3T1pTaXNBZkJ6czNSWk9tLWFVLWdYbVZMMW9Nc0tBXy15NjVaTGxjZkxUblo1cE8tazNZcmNuTURTWDlnbExJU2hYR0NZdkxkeGJhRDFfSVEtd3MwRDdLeDc0MzA?oc=5",
      "source": "MLQ.ai",
      "type": "news",
-     "published": "2026-11-29T15:15:00+00:00"
+     "published": "2026-11-30T15:17:09+00:00"
     },
     {
-     "title": "Trump-backed World Liberty blames Binance after crypto coin loses half its value (DJT:NASDAQ)",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQmVSVk52N2NaTW1heTB0RXlYTjZGZG9QQ1VRS3g5TE5jaGpjTzgzbFpqdFM5R1lZblVHcGQtemVIVlVPd1Noc0NKcldKVzdjaTZDVEFXc2wtbjd5ejZxRm5tMVpweExVT1FiNzlvOGJTY0I3MnhObWl1YkFUM2c1NzJCMlJpXzFpRzI5WmRnR0lQMVFpbHdfUHdhRGJFdzA5dGg2YkZDYzVqaWUyWnRQejJ6ZmYwRUFzMGc?oc=5",
-     "source": "Seeking Alpha",
+     "title": "Strategy Buys $71.5 Million Of Bitcoin As Price Slips",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2FQUHNoMDV2NWd2dkJwbjR5em9TeTlLT3l2bm5NU3pLRG00NjdsRFFVZlV3eW9UMGh4TW9JUEZYekFKWmdyeUU2MHJFUHlkSnYwUXhuZ0R2SWdUX2FQazZKS0l4MGJZU05fOW8teWJXcllGSU1rNThuVmtsU3k0dGhHTkZOam9oTVI3T0h5QkExOGE5T2c?oc=5",
+     "source": "Yahoo Finance",
      "type": "news",
-     "published": "2026-11-29T15:01:39+00:00"
+     "published": "2026-11-30T14:48:00+00:00"
     },
     {
-     "title": "Trump-backed crypto token WLFI plunges more than half overnight",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRjQtaHhjazMxQlNxRmpzanpyb1hmMVptbjltcU81UXJ6NldmOUxKa0FHZUFFS3F0UTFjYWYzQnM3dU8zMm9BYUhJaGtDQ0tFWjVYczRhQ0FwN0tud19lQmh6UWZKVE51VEtveWFLempQYmtKR3RSa2pVNGRzRjEyNmo2NzJ1ajJ2eWVMMnBoblZYMDMxQnBzNlRrYmktX3pLTVdSOUhXaDRpRlRMUTUtQ01DaTh1TzAyZDV2TDNCeVhYYnVrU0JpY3hB?oc=5",
-     "source": "JournalArta",
+     "title": "Strategy Buys 1,195 Bitcoin but MSTR Slips Below $80: What's Going On?",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS1hLUFRhQkljRXl2U05lZjJtRDhDX0oydmI1ai1sRHFCVm91UmhwbHQ3UGVINThiOVM5clBPaWFfbWltbklfakltVnZuYXlMQnhkNl9mcHFEcHZuY0twaEQwMXpWdDUxSUhYOVpOdjY3QXh6ZlBDVzh2TmZrMlRDOFZiZXl0WjVUcFhXM2dyOFh1dUM2bmc1RFdtRHNORko3cHdUWW5nWUVtYUJ1NXZ1b0VZWjNOUV9VVTRKSmVobUMxMFRTMlE?oc=5",
+     "source": "Benzinga",
      "type": "news",
-     "published": "2026-11-29T14:39:09+00:00"
+     "published": "2026-11-30T14:42:04+00:00"
+    },
+    {
+     "title": "MSTR Stock Drops Ahead Of MSCI Exit, While Michael Saylor\u2019s Strategy Adds Bitcoin Amid $14B Paper Loss",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNXzRRYjZfa21SV1FHUVZoUHlaWXQzUHhRTnhXb1VvbzRONzQzVlROaFBpWi1nUThQaVR1MEgydmdITmRYMGhLVkJjdkNlVG56bHBFQW9NbURxNXNMOFNXbE1zUkNTZHptSmdyZHoxdF9QSGVqMnNSc1Rfc3VMNHZrbzl2Zk1mbDk0aGZQSDJndHVHbkhhdHJzVi14TjZnSWdmQ3FuQkpSUTN4RGNoUmg3a1paZk1SeWZQYl9fUUdYemd2dmJmSHROTWY5VE16VW9iNmRhOG9Qamg3dVNxMWF5aVJWTW9KdXlyeWVPeExJcXFBVnc?oc=5",
+     "source": "TradingView",
+     "type": "news",
+     "published": "2026-11-30T14:24:42+00:00"
+    },
+    {
+     "title": "Strategy Adds 1,195 Bitcoin as MSCI Index Exit Looms, Holdings Top 852,500 BTC",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIZ2ozSmNDNzkzdXZVSFl2dm9QcjNVcmVhWkh6a3YzQzFhTUZPbjVBUHdkaW9OcmItck9mM3NKanVZY296RVRjbFluUHY1MEFTR1NiNG9qRzFaSFNRd1hyaTEybzJScGh6WkhETmc4cmViRjYwTEE?oc=5",
+     "source": "BigGo Finance",
+     "type": "news",
+     "published": "2026-11-30T14:05:00+00:00"
+    },
+    {
+     "title": "Strategy (MSTR) Adds 1,195 Bitcoin and Buys Back $227 Million of STRC on the Day It Leaves MSCI",
+     "url": "https://bitcoinmagazine.com/news/strategy-mstr-adds-1195-bitcoin",
+     "source": "Bitcoin Magazine",
+     "type": "news",
+     "published": "2026-11-30T14:04:03+00:00"
+    },
+    {
+     "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
+     "url": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
+     "source": "Decrypt",
+     "type": "news",
+     "published": "2026-11-30T13:37:59+00:00"
+    },
+    {
+     "title": "MSTR Stock to Be Removed From MSCI\u2019s Global Equity Indexes",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdVJkNlhqamdXTlgtM3JsU2QyOXVLTnQyaXNHZlpNY1Y3VVdGZWhBeldZUm1vQ0VYNnlfUnFVeXZpS21heHc4cXdvcDdVNUF1WGJxUVYyMUk0dExrb1htNVVsa0NfUUhFN3VwQU1lWnRncU9wZ2ZoNmpjVWFyOUJBZm05bkJlM0lSQlJIMm5kNVB6Y2sxT2ZwaEtNNDBod9IBowFBVV95cUxOa1h0OXBxMUU5Y01rSWpOU2stZGttazU5eW1rY3JsWk9PMkRaSVFGMVlQcHVwRlRWZ09TWmFRUjRsamNzdHdLaEFTR1c2VXZJeFBLM0JCTnpMY0lDbS1KRERzM0p5NDM2aUowcWZkSDNBMmplWFdCT19MbEZXOUZkd29zQU1kcG9kM2xlUUh2QklFUElPakJxSmpwQVhBdnRKVVFB?oc=5",
+     "source": "Coinpedia",
+     "type": "news",
+     "published": "2026-11-30T13:24:29+00:00"
+    },
+    {
+     "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
+     "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "type": "news",
+     "published": "2026-11-30T13:21:58+00:00"
+    },
+    {
+     "title": "Strategy Acquires 1,195 Bitcoin and Repurchases $227 Million in STRC",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOelF0eXhoNkNRX2hKdUltMFV1aXJvamVONUg5VFlJWGJ6dkFSd2NSZS1uX3ZVZElVdlJaM3hGYmRaX19uRm1nMkFUaW16RE9uTjgzd256UHFabTRJelZ4SnRsU2w4LTVUTkFOVXJ4bW51b09hYkVodGNRME5hSGtGTE1ITjR3R0RoUklDREotOUU5RWNNMWxwcEV0VGpYZ21UWTJQTmVnY0NWd9IBrwFBVV95cUxPVEZ6Y1puaUZkUUtjZUhjakI3dmVkQlBoUFdVdVNXTE9UNk1fMWlYc2lpTFNYTjltZGs2VWZ4TU45YXdLY0pVYmdXZE43eHRMa082ZmJ2SmRwV2xORGcyX0lGUGFfaEdHRjlCNE56VW00WmcwdFhKYTZfdUU2akR3djhsWkN0VHU1RnVMbnNXRlowNXh6OUhEZDhrVXFSMnRONHIyY1dJRFJWc2lXa093?oc=5",
+     "source": "Coinpedia",
+     "type": "news",
+     "published": "2026-11-30T13:14:04+00:00"
+    },
+    {
+     "title": "Michael Saylor\u2019s Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions",
+     "url": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662",
+     "source": "The Block",
+     "type": "news",
+     "published": "2026-11-30T13:09:38+00:00"
+    },
+    {
+     "title": "Michael Saylor\u2019s Latest Bitcoin Move: Strategy Acquires Another 1,195 BTC",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGdXpqb3lhTEhYbldCRlk2Slg3NE53ZWFDdVdHRTlmTkhiel9kdzFWbjN4ZXc3MERPSW1yWjhySjhSNWF6VFh1VExjN3pjXzFjbHNTck9NZVgwR2R3Q2dRY1pGU1hBVk9RdjAwQnB0ejc0UQ?oc=5",
+     "source": "Kriptofoni",
+     "type": "news",
+     "published": "2026-11-30T13:09:26+00:00"
+    },
+    {
+     "title": "Strategy Buys 1,195 Bitcoin, Repurchases $227.1 Million of STRC",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlVxcWhjaDRQQXBPN2VrUk1oaktXU0JfYXpJb2tOSV9Fc0YyTUhfb2h4dXVYVlhmekxWSzBIV0FDOEF6ZlF5YWpPWE90TExadDZncXg2ZnVBUXBhQ2dIVS1DLW1DZDAyWTNqdk5GNGZ6cTBjekpBamQxaEZtNFZnZGcteUZxX0RVajRFMjJldE4xQVBGN21taHN6azZjajkyUUZYbHlBRFJoS3liemdhenpxbUdWWVFxNFU0Y3JsOXQ?oc=5",
+     "source": "TradingView",
+     "type": "news",
+     "published": "2026-11-30T13:03:04+00:00"
+    },
+    {
+     "title": "Strategy\u2019s MSCI index exit may weigh on bitcoin\u2019s price",
+     "url": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
+     "source": "CoinDesk",
+     "type": "news",
+     "published": "2026-11-30T12:37:47+00:00"
+    },
+    {
+     "title": "Strategy\u2019s (MSTR) exit from MSCI equity indexes may weigh on bitcoin\u2019s price: Crypto Daily",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMWlmMGN2T2JvU0hYamNkMWVsZjJOX2RLRnFCaVFvVzdTRW05ZXd4cHNpSlRnN0FTY3pzc3VIRkFRVmExYU9IdDBQZ2lnN3FtNjRza0NsTzc5UUJmM04xQjdOYmkydElpZnZmS29hX2Vual8yQXdHdFhlVjJYTUlZOERwOFo3b2tvLU04RGVqNUpzcWl1M1lERHM4TjZBMEtOQW9rbQ?oc=5",
+     "source": "CoinDesk",
+     "type": "news",
+     "published": "2026-11-30T12:37:47+00:00"
+    },
+    {
+     "title": "Strategy Faces MSCI Index Removal Today: What Happens to Its 851,305 Bitcoin?",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUmNnUWhIQjI3eEQwNVBXb1lUbmtuWXBpWFVHRXd2cG01eW5zTV9fNVB0bWNxZlBxZHhRY1ZNRC00X0xxV1JOcU4wUkNqaGJpUUxDRFlVOFljS2cya1prcU1uVm8xZzlaNXlUa3dBaU1KRmZGdE9kWE1jV0dKay1HNGR3UmxxVm5qNHNHOGIxdm5rU3RGS1hvYm5oMjA?oc=5",
+     "source": "CoinGape",
+     "type": "news",
+     "published": "2026-11-30T09:52:58+00:00"
+    },
+    {
+     "title": "Strategy Faces $1.6B MSCI Sell-Off as Saylor Teases Bitcoin Buy",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYkZqOFpKdFRVOVBZSHlPV2RHSVNlN28xd0FaWHhMcEZHdE5PZ3poR2FlSWFUSmhMVzMzVG40akFXZER4R0tnZFRJUXEtU2VtSV9QNEt2UUk2UUEwRXh3Q3hfVEt0eFVjdWZEdkVMelc3dTJUaHVjWU5oc2NBdEx4V1Z2bFNTMmZMVVFHWFZRLW9fbHpSUnVsYzBVSGgxejBGWWc?oc=5",
+     "source": "CryptoRank",
+     "type": "news",
+     "published": "2026-11-30T09:47:33+00:00"
+    },
+    {
+     "title": "MicroStrategy Faces $1 Billion Sell-Off, But Saylor Eyes More Bitcoin",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNkp1c212WjhnYzJTUEF2QkhGTjlxcTVlSVF0TGc0SDhNSXhaTlBfVnpXQThUOXNzMVphY01lZU5rVV9rSmpWSWd0OC10TEdJejVHeTBVanBmSG1iSTRlcGo4dWJFaDFNVXRrS1N3YWtZT1BfV2ZYblRVLVc4WVZ5Yg?oc=5",
+     "source": "BeInCrypto",
+     "type": "news",
+     "published": "2026-11-29T23:14:46+00:00"
     }
    ]
   },
   {
    "title": "Binance to Launch Trading of Over 1,000 Hong Kong Stocks and ETFs on December 1",
-   "outlets": 5,
+   "outlets": 8,
    "topics": [
     "ETFs",
-    "RWA"
+    "RWA",
+    "Stablecoin"
    ],
    "items": [
+    {
+     "title": "Binance schedules Hong Kong stocks and ETFs for USDC trading",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRGwwWHU3MjkydnJFNXYwQUlnTHI1VWozODRFczdQOFpGUzFEX3YyUExpNkNRWWhJaVNGNU41dWVVMnRFVW9ZSWRrLU8wWkpYQlJsaV9XVnR6T1oxc1VQY053djBqNVMxaE44VnB3SWp6STNURE1tR1cya3Q1MmVmYzg2VXdRZTdMMlVKQ2xlTQ?oc=5",
+     "source": "NeoTeo",
+     "type": "news",
+     "published": "2026-11-30T16:30:43+00:00"
+    },
+    {
+     "title": "Binance expands tokenized securities trading with over 1,000 Hong Kong-listed stocks and ETFs",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdVFQb2NTQ0piQnI5emNGSnVDV28xTEJNOGpZWGp6RkswdnN2SzEyV3cyUUYtenJXYXg4c2RweVZvamwtcnNVUmx2aWg0QVAydHk2NWNSekc4MXloTTJRQjRLU1lCalpUOXFWa3JsSnB4eERIekVsOGFadV9MT2tzeW5UMUNKeVQ5YmRKN2RjMHcxNGstcDRZNUNxTjE?oc=5",
+     "source": "Traders Union",
+     "type": "news",
+     "published": "2026-11-30T13:36:30+00:00"
+    },
+    {
+     "title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
+     "url": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "type": "news",
+     "published": "2026-11-30T13:07:10+00:00"
+    },
+    {
+     "title": "Binance Opens Hong Kong Stocks And ETFs To USDC Traders Starting Dec 1",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd0UyV1JPMlpCMWdUWHhyck9vcWJmWUV0SXNXMzBoZU9ETGtvMlBrRFVXQm40Mm5QVVdjSFJnTFJ3aVU1a2pLYklLMTNtZ0hTRDk1UGhtVG9iY256WVZueG1QT1JzQURpSkxtNlBmRHlRVndMd0RybXpKNDVndVFodGtuZEU2TFlGWnlTc0RGaDhFMHZJR3ZzVjh5MFRnQ25sVTBXZ29Gd0RxMWVCZU9BQTVhX1U1c19aeXV3?oc=5",
+     "source": "Crowdfund Insider",
+     "type": "news",
+     "published": "2026-11-30T12:58:14+00:00"
+    },
+    {
+     "title": "Binance\u2019s Major Expansion: Over 1,000 Stocks and ETFs Set to Launch Tomorrow",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzM0xXU1RtTE0zUkZWQkZIQ2Fqa0M2VkxoQXhJQ09tT0gxX3dONmNSMmJiVlpLM3NXMXkweEVyaHA4elh2NXRmdXh5eWp6S3hpMFdzRVJOY1lSbGEydzF2TjVPOG5IMEF6ems1ZA?oc=5",
+     "source": "Kriptofoni",
+     "type": "news",
+     "published": "2026-11-30T12:04:00+00:00"
+    },
+    {
+     "title": "Binance Expands into Hong Kong Stocks: Over 1,000 Stocks and ETFs Listed, HK bStocks Launched Simultaneously",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGY0NYYkp3SDFnYjVZRk5FWU1hYWlwVS14QnREWFc3N21iYmo1ZHg0bkY4UTVKRG5MeGxmck4yS0RpelNtX1RVdVhYSzlYaGNlTGlIM01YUWNCMXpuZFdnMzhJOUsyMzdFRzVvZUhwbElLUWdPV2c?oc=5",
+     "source": "BigGo Finance",
+     "type": "news",
+     "published": "2026-11-30T10:25:00+00:00"
+    },
     {
      "title": "Binance expands into Hong Kong stock market with over 1,000 equities, ETFs",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00TExib0l4SE5fOXRhcHJjbjZDZTh2NklhZDJuSW8xWTdadjF3ZW0zS3VaVGlYY0NTTmlaT2k5YkVFdEJrSUhDQm5iekJJVE5neF92YUF2SDdhWFVUQ2ktbmhKc3NETDhaTlhqY0VQdUdsTTNncU93NA?oc=5",
      "source": "Crypto News",
      "type": "news",
      "published": "2026-11-30T10:10:00+00:00"
-    },
-    {
-     "title": "Binance Launches Hong Kong Stock Trading Service With Support for More Than 1,000 Shares and ETFs",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BOVZyR0NidG8wOXJFTjdhLXJsRlBiUDFmcmV6eHRQLWt4ZHpCUnBFWWZzRko0ZGVkNl9qeW5KOFBiUXVSR2VaODVRTG9RZ2JsdHAtOQ?oc=5",
-     "source": "bloomingbit",
-     "type": "news",
-     "published": "2026-11-30T09:44:29+00:00"
-    },
-    {
-     "title": "Binance introduces trading of 1,000+ Hong Kong stocks, ETFs, and tokenized bStocks starting December 1",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSTJ5TVhQZG5GMElSeDVadzF6VEtvekJtWU44MFQ0cm4yUGpQYnlwdDlxcnloeTR4dExfN0M0S09OLUNDbFBGSTlIQVUwcVR3OFhwcFAzUEJCc2NxbWZyOTJCcF8xcl9UQWxDU2J4Ml96bmtKNG5sWGM3b193elJFZFNQTEJpVXZfekk1TElhOERBTElY?oc=5",
-     "source": "Traders Union",
-     "type": "news",
-     "published": "2026-11-30T09:12:36+00:00"
-    },
-    {
-     "title": "From Wall Street to Hong Kong: Trade Hong Kong Stocks, ETFs and HK bStocks on Binance",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSWhpd0Z0bjRUbkFuWFlCa0tXWGZRS1JHWmVuR0Z1cEJPamtBbjExamxkbHNibmRyVmFWemNNRHpjLWpZZFFVSTFxN2VUaUd6dnpwU1QwVFhyYjg0RkMxYy1YRkVKSjNVZndIUFVqMXQ1T0g1d1Z4Y3FiZGs4VTFmaEh3dDF5OTUyQWpqQm1jZW0?oc=5",
-     "source": "Binance",
-     "type": "news",
-     "published": "2026-11-30T09:08:44+00:00"
     },
     {
      "title": "Binance to Launch Trading of Over 1,000 Hong Kong Stocks and ETFs on December 1",
@@ -1876,191 +2520,198 @@
    ]
   },
   {
-   "title": "Justin Sun Escalates Dispute With Trump-Backed Crypto Project, Calls for WLFI and USD1 Delistings",
-   "outlets": 3,
+   "title": "Bitcoin Closes Out Worst Month Since 2022",
+   "outlets": 5,
    "topics": [
-    "Trump"
+    "Bitcoin"
    ],
    "items": [
     {
-     "title": "Justin Sun Takes Aim at Trump Family\u2019s Crypto Project as WLFI Crashes 50% and USD1 Loses Its Peg",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONmJaYmxOcG4xcDBtUnZKenc0Zk1kcTZPMGc2cWU3YU8ySjZlcTFjU2lsaVJLcTVqQWVKallpbVNjQWhSdGZIejRESFZtWWR2elBGSkpJSGNjVkEzZXV3UzZvN1pNSnhGTk5rNzZzMmtubm1MTFdqVWR1OEtyRHZ1d2FKcDNJZm52OTFVTHRHSTdjSzEzSnh6VWw3WU1HdmhTX1B2MUg1UHFZNEl0NVg1TXpwdXAtM3VPVHFfZ2JVZnRaV2hzLVpreVZpbw?oc=5",
-     "source": "CoinCodex",
+     "title": "Bitcoin is on track for its worst month since June 2022",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVXpFU3NBbzI4R3FhZl9wdU96dk0ySFdUNFNZUk1SZ2FSekExMWItQkhoNHpCWG5GTzJjYmdoSVpsQno4WmViX2FnOEpPdkhTd1VDYkRrR0M1dFNYeHc0RmF2Z0VkYm1od29NbU9KeUwyVXZBaXRCZWQ3dnNnU2JkMHRPdGdOak01dmwyby11bGxseEpuWG9xN2NBakZ1QW16YjdMXw?oc=5",
+     "source": "Yahoo Finance",
      "type": "news",
-     "published": "2026-11-30T11:16:00+00:00"
+     "published": "2026-11-30T16:25:23+00:00"
     },
     {
-     "title": "Justin Sun calls for action against WLFI and USD1",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbUVDaWxsbVBKUEctTlRCRXRXUHdMOGxHVm9fd1hUUHJmdWF2Mk92Yk4wOVFrdUJNcWtNZmMyOEtmb3k3SUtFMS1lcjR5cnc5ejlWd283YW12THJORHhKekxVWWdUYjE5TU13RWh1X3hLd0o1ZGNDU05mMWxyc2FrVnNWdlNUbGxzZkE?oc=5",
-     "source": "grafa.com",
+     "title": "Bitcoin Closes Out Worst Month Since 2022",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWnVJYTZGSVcxQ1duTmdLTW1MUzZPSjN0QjdyTk5tRHQwZVE1X0owNDc4QVJRUDc3cHdnS3JHUjViV2xZb0UtTXZ4SldnaXAwYVUzcWZzVmdMcFg5c015T2pTdm9PbnpmU29jenp5QXFRa1pMaDl3UjBEY2ctR2NhaFVPN3BJZVMtTFBrQ2JvMVdOZ1BVajZwS19ibl9nQQ?oc=5",
+     "source": "Yahoo Finance",
      "type": "news",
-     "published": "2026-11-29T20:13:36+00:00"
+     "published": "2026-11-30T14:53:00+00:00"
     },
     {
-     "title": "Justin Sun Escalates Dispute With Trump-Backed Crypto Project, Calls for WLFI and USD1 Delistings",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XNTlRb3M4UXNwOWhHRjVScEhzTFB0ZWRtN1dCZS1zcE1xWk9lblJiazdWcjR0czVyeHlMU1BiZWxYZ2E2X2I3ZUVIcjc3aGN1UEowaWtPYi14ZzVZUTdkbUNwVnBxWFBPX0pfQ2xR?oc=5",
-     "source": "Kriptofoni",
+     "title": "Bitcoin Price Trades Near $59,000 as November Closes With Worst Monthly Loss Since 2022",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-trades-november-closes",
+     "source": "Bitcoin Magazine",
      "type": "news",
-     "published": "2026-11-29T16:38:00+00:00"
+     "published": "2026-11-30T14:49:14+00:00"
+    },
+    {
+     "title": "Bitcoin Loses $350 Billion in Crypto\u2019s Worst Month Since 2022",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVlDd0dvSHlqMEt6al9nZlR3cWZtSkJnRmxfUGhmSWFRdU5Nbm81a0NqZld3SF9OMXVEVnRhLS1EVm41dms2dnFQY1FKeGVwYXNfWmMtS05DbktQTzZwMWl2TXE1ZU94dzZDV2lraFphYUlvTnZkSTdmUkhwdnd1M1JRVE52UXBKNDYwdUhsbXV5M1dBTlRtWXlmWVlkUHpFd2h2V1ZR?oc=5",
+     "source": "PYMNTS.com",
+     "type": "news",
+     "published": "2026-11-30T13:41:38+00:00"
+    },
+    {
+     "title": "Bitcoin Sheds $350 Billion in Worst Month Since 2022 Crypto Rout",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaV82OXJqTlVrc2EtOEJGMWZnN200cVdJR0JSeXhrbjRBLWs3eV9jZDI2UkNMa2RFZzV3U2w4WnJ2LTNCc1UwTWZIM3JFRk5lOVoxc21vXzkweUtmOFJsSUpUb3VKSHpkY1ptWURhREdvUFkxX18zdFZRdHlEa3JuUDRqRzBMQ0xWN0UydWJRR2xkWXVVMXZQMHAzRVNUdXhjU2Rsajg5STFiMjFCNnJ0OTBFYjc?oc=5",
+     "source": "Bloomberg",
+     "type": "news",
+     "published": "2026-11-30T13:25:15+00:00"
+    },
+    {
+     "title": "Bitcoin on course to close worst month since June 2022",
+     "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
+     "source": "CoinDesk",
+     "type": "news",
+     "published": "2026-11-30T11:30:00+00:00"
     }
    ]
   },
   {
-   "title": "Binance Pay, DK Bank and Tether plan stablecoin rollout in Bhutan",
-   "outlets": 3,
-   "topics": [
-    "Stablecoin"
-   ],
-   "items": [
-    {
-     "title": "Binance Pay, DK Bank and Tether plan stablecoin rollout in Bhutan",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNGhTRHBkWmJXd284U2ZjOHdNc2ktOTdCWFRKSXVyYmVPeGNFVi1vc1hJTHZkM21pcUh3VlFxRHk3TmJJUF83b05BeFg4eDlHcW5mV2h3T1h4UmJpLWJXN3o1UDAxQTFTSEtBcGd3NExEbFJ1RHhia3lVUHBLWGkwYWpoS0hSeUxuVHFpeHJPWExoSkJEREc5d0pCbVN3RWZXU05MRWRqUFVFM1dNazlXd2tLOHVQamthR0E?oc=5",
-     "source": "Electronic Payments International",
-     "type": "news",
-     "published": "2026-11-30T10:47:18+00:00"
-    },
-    {
-     "title": "Bhutan Stablecoin Payments: Tether and Binance Pay Plan USDT Rollout",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORTJmWmY4Z2xYVDZYRVN3TEtDVFQzZW9UVloyM01PdGR4Tk1aM3p6MDlpdEJ6aGU2QkVtMXlTNlRhdC1TM2hzWUpIOWNsS1FuM2w4V0xhWmRVbE9vdXgyLU53QVhSQjM5QmpoR19GMzRIeDUwWjcxS19MYjBuT2RlZDNaQXNrdk9VdHBaNkNudW16S3E1Q2lJekVZVVIzSlNHTjEyTWJxSVA?oc=5",
-     "source": "FinanceX Magazine",
-     "type": "news",
-     "published": "2026-11-30T08:24:40+00:00"
-    },
-    {
-     "title": "Binance Pay, DK Bank and Tether partner to expand stablecoin payments in Bhutan",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOREk2Z0RoUHF3UVp0VS1adDM4a0I5ZXZEclhaaW04Umx4YnFtMHRwemFhWUVrZ09tT2o4WmlwbHNtNUFxdkpaRkl5VU9kVDhEb2VfcG5xN183QWpWaHdzWXdzdnZtcEgwbXpjR3BxNUFoSC1PcE9KVnBQNVNtdnhtYkEtT1F6bWtMVldxa3JCUlBXc1hpLXB2MTliQS1nRWpDX0MtRXhodk02emhfWGFaZ0hvejBBUmpk?oc=5",
-     "source": "IBS Intelligence",
-     "type": "news",
-     "published": "2026-11-30T06:21:22+00:00"
-    }
-   ]
-  },
-  {
-   "title": "Trump-Backed WLFI Token Extends Losses After Weekend Sell-Off",
-   "outlets": 3,
-   "topics": [
-    "Trump"
-   ],
-   "items": [
-    {
-     "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
-     "url": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
-     "source": "Decrypt",
-     "type": "news",
-     "published": "2026-11-30T10:29:56+00:00"
-    },
-    {
-     "title": "Trump-backed crypto token struggles to recover after weekend crash",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRmRXVVhNM3R6SUh5akM1NjI0S3BqMENoOHQtN0wtYW5uWXlDR3RJOHFYRHdtUlBJNTBNdWVmZHZ3OVpoOWJRNWxSVFVyV3VkTDFpc1h4TVB1ck9CdnkwYUNXY2lLS1B3QW5TYUFXZEJua0pwSGh6RGl5UGNuNU9KTVZvYkpFeHRRSE5rTXpqOA?oc=5",
-     "source": "PRESS Insider",
-     "type": "news",
-     "published": "2026-11-30T09:05:40+00:00"
-    },
-    {
-     "title": "Trump-Backed WLFI Token Extends Losses After Weekend Sell-Off",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVE5FUGdSQ2FselRDNllOMExteEtrazZwdDNzNDdkOWs0c3JRNEVQcDNvYVdHbEZyVTJZZlRmLUxNaXU0YVB2dkJRZXhNcHNrcmpMTEYzakZmYUI5Smt2RmV3cW84QWxaTTdzRnVSa21ZMUpZalBNVWo1RUVJSzI4MlVvS05EZWZxeVMxYTdtY3BGUlBCNnBHQ2hvOFpGREpYem55RmVxTlZUdnfSAasBQVVfeXFMT1RORVBnUkNhbHpUQzZZTjBMbXhLa2s2cHQzczQ3ZDlrNHNyUTRFUHAzb2FXR2xGclUyWWZUZi1MTWl1NGFQdnZCUWV4TXBza3JqTExGM2pGZmFCOUprdkZld3FvOEFsWk03c0Z1UmttWTFKWWpQTVVqNUVFSUsyODJVb0tORGVmcXlTMWE3bWNwRlJQQjZwR0NobzhaRkRKWHpueUZlcU5WVHZ3?oc=5",
-     "source": "Outlook Money",
-     "type": "news",
-     "published": "2026-11-30T06:53:23+00:00"
-    }
-   ]
-  },
-  {
-   "title": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
-   "outlets": 3,
-   "topics": [
-    "Trump"
-   ],
-   "items": [
-    {
-     "title": "World Liberty's $105M USD1 pool leaves lenders almost nothing to withdraw",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYWo5cUFjNUhjQnVMazlreEJLS2dKTUNBOThEUU9fNTVqbUhCdVR6emwyWWlRMkpXdFQ4bHJTNFYxYVhJRHY3QS1IdV9DUm4xSlRGSFM5TWRRRWt6TDdUYVo3RV9SS3VzbndqQnpfZ0V0bEZJZGRLbmtEMmJZSzRTdW5fYm82T0ZRQUNoOGFyTHJCUDNBR1Bn?oc=5",
-     "source": "MLQ.ai",
-     "type": "news",
-     "published": "2026-11-30T08:41:48+00:00"
-    },
-    {
-     "title": "World Liberty-Linked $105 Million Pool Leaves Lenders Nearly Locked Out",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sYmNuRDN1SXVQQ1ZaRVMwZU1jYkRkckFxdHV2eHJnZ2NkOHFiVVo2dkZIc1g2bVdzR3IwTTVTZE9rRTJmVENKYVFLN180NWlRc1BLY1JsLWlnZw?oc=5",
-     "source": "www.tokenpost.com",
-     "type": "news",
-     "published": "2026-11-30T07:21:15+00:00"
-    },
-    {
-     "title": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMlc5OVJnN01QZVZYM3FST2R3NXF4U0Zva2pSaG9PWTZncFFIbmU4WFZINjBhRG16TVJ1V05lUzN1b2U0ZHJLX2lobURzVGV5cWtReGtDbVRNQno3eFJsRmtNM1JDYnJ3dlU0TGkxOXplVjZPNVFHVDRGVnhxQjhTYUVhUlYzTlZxSlJOZzhOZ3jSAZYBQVVfeXFMTjNVWHNHMFQ4d2x6ZVdoQkpiUmZ2S29nQ3ZueEo4M2ZLUjFSTTFRdmJUbVRYMml2Z3F6Y1R1X2txWGNCd1RXUVFITlAxX2dubjVoQ1M0R0pXOHV2NHdYdlg5eFl0bWJpOE9ybHVESmhIOGMyR2txUkYtOWd0Vkp4R3FxU3l2NkhPZWRjbXBFMUg1ZW91cE5R?oc=5",
-     "source": "CNBC",
-     "type": "news",
-     "published": "2026-11-30T07:18:06+00:00"
-    }
-   ]
-  },
-  {
-   "title": "Ethereum's Glamsterdam Upgrade Goes Live on Sepolia Public Testnet",
-   "outlets": 3,
-   "topics": [
-    "Ethereum",
-    "Glamsterdam"
-   ],
-   "items": [
-    {
-     "title": "Ethereum Glamsterdam Upgrade: Sepolia Date and ETH Price Impact",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZXlxQkZhNm84UDhrOGpndVdwa0hSVXFIdlhCY1h1WXB1Q1dDZGx5aUdXUmVnN2Q4RFVqZWYyVTFmWnN4aHFOM1FNRGZPR0xOdVJFNHE4NzFpekl3Yjlwd3NVWVl0ZnZ6WXd1TVhWVzJfNmlWUmFDZXdKb0ZRaDN6NURvVTFaYTZrNEV6YVhoSDB5WlEyVFRMbXJNNGRoNy1lZVpweDF0cDU1OW9RSTdZbmNfaHdrdmZ0LWV1TkpJN08?oc=5",
-     "source": "WEEX",
-     "type": "news",
-     "published": "2026-11-30T08:09:09+00:00"
-    },
-    {
-     "title": "Hegota Upgrade Explained: Next Ethereum Fork After Glamsterdam",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWEllR0xKUmN1N1o5T01yM2cwdjlqTlZDc2h6aG9WMFZWeGtxY3pRekhJY1Z6U1FmSWlNUFFpZTZtX3FfYXdqOTRFbDY4MHE5ZTN2T2dUUjh1WmQ1cTFTVXJFV0xGMElveVVTM1V5YVZRcjVQYS1tSnRoZ3czdGFwaVpJWDREOXV5aXhnMXVpV2F2SGNETVE?oc=5",
-     "source": "CoinGabbar",
-     "type": "news",
-     "published": "2026-11-30T05:33:00+00:00"
-    },
-    {
-     "title": "Ethereum's Glamsterdam Upgrade Goes Live on Sepolia Public Testnet",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNlM4R3k4eHE0dExuVUNPclFUb1ZzaGNndWhGajI3Zi1YZ1pRRVdveGw2UmxpRU5iSERMbEx3d2JUWjVYdUtlakNiU05jRlgzZ3dlTElUcnJqb0RTRTVtTnQyV1VOdzNyaVcycnc1OGVrQVJkUENHc3E0ZEJuZ0ZsQ081cEVuVy1GMkpj?oc=5",
-     "source": "CoinMarketCap",
-     "type": "news",
-     "published": "2026-11-30T00:38:29+00:00"
-    }
-   ]
-  },
-  {
-   "title": "Bitcoin Rises Above $60,000",
+   "title": "Cryptographer Says Anthropic Result Does Not Affect Bitcoin",
    "outlets": 3,
    "topics": [
     "Bitcoin",
-    "ETFs"
+    "Ethereum"
    ],
    "items": [
     {
-     "title": "BlackRock\u2019s ETF Sell-Off Could Be Keeping Bitcoin Price Below $60,000",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZHBRZjJZcWhvNUNkWjZqQ1Q0UnZCRnE2OVBpa2RicG9nTXZaYlF2eDhLUmZXT1NjWkFURDdpdzBDbU9BQlJKREk3Y0dUN1oyeEhYX2dBSmtpSEFtWDRlblNEc0JEX013V2YweEhqS3gyYXJYakttcGU2M08wS0hfSg?oc=5",
-     "source": "BeInCrypto",
+     "title": "Cryptographer Says Anthropic Result Does Not Affect Bitcoin",
+     "url": "https://bitcoinmagazine.com/news/cryptographer-says-anthropic-result",
+     "source": "Bitcoin Magazine",
      "type": "news",
-     "published": "2026-11-30T06:00:00+00:00"
+     "published": "2026-11-30T16:55:00+00:00"
     },
     {
-     "title": "Bitcoin ETFs Suffer Record $5.78 Billion Outflows as BTC Falls Below $60,000",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GaDY3bmV1ZENLdDk4RktIZV9meDVta3ZVVVBLb1M4bEF6bEgwUjNDLXlWcFlqWFlqbjhRd0RyZXhJZEZ1R3AwTGltaElreUZaS0U4V3RBUUphNUlWMHNvVURzQ1oyTzI2a1hMS0NZV2J3REs1?oc=5",
-     "source": "Businesskorea",
+     "title": "Bitcoin, Ether, RSA Not Broken by Looming Anthropic Result, Cryptographer Says",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaTRyX0ZIQmhXTUZzZ0pRX1BMa0t1S0pJTXVkazNmTWVOVTJBQmRfVmJjeU9PdXRoRzM3UWxWM2twTkFVbTZzMVZLanBUaHdMQ2FtRnRJSTRIODlYUWc1MVJDOGlNV21fY1JZYjZhTmVrUjBzZzRKUEE5ZnZqMzBfb0J0UExubXhxNUxETnJHWWI0OVZ1UTlTZFdRVzRsSDR3QzhVZTVGcw?oc=5",
+     "source": "unchainedcrypto.com",
      "type": "news",
-     "published": "2026-11-30T00:39:25+00:00"
+     "published": "2026-11-30T16:16:00+00:00"
     },
     {
-     "title": "Bitcoin Rises Above $60,000",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96N0VuWTRfbnpvN3ZVQm5BWjFPa3pKYXEtWFBwa05XeUZNeXNhbENteDZ6M2VDdE5GalhSbHNieF95YXNZZ2FLYzQ2ZDF6dFRjVHZZMw?oc=5",
-     "source": "bloomingbit",
+     "title": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum",
+     "url": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
+     "source": "The Block",
      "type": "news",
-     "published": "2026-11-29T23:53:36+00:00"
+     "published": "2026-11-30T14:18:05+00:00"
+    }
+   ]
+  },
+  {
+   "title": "BitMine Adds 7,640 ETH as Tom Lee Says AI Encryption Fears Will Speed Tokenization",
+   "outlets": 3,
+   "topics": [
+    "Ethereum",
+    "RWA"
+   ],
+   "items": [
+    {
+     "title": "BitMine Adds 7,640 ETH as Tom Lee Says AI Encryption Fears Will Speed Tokenization",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ2MwUEkwTFdBcmhHeEptMDRHS2pxZjQ1NmtxR1Y1UXJ6aGdDWTJvWmRMQk1Yc1VZR3VPcFAtcHk1SUNsRnpkXzd4NXByUnFYUERVRE5yV1JsdF9rLVk0MDZMVHNiVUFpSU1JNWJjemVINnFfbnRyTFUwOG5TcDZZZ2g3eFk1RXNtN21fTEo1cGVUem9CMlRyVTU5OE9JUm1zSUk1T1EtSEZjRTg?oc=5",
+     "source": "CryptoPotato",
+     "type": "news",
+     "published": "2026-11-30T16:41:00+00:00"
+    },
+    {
+     "title": "Tom Lee Lauds 'Unmatched' Streak as Bitmine Buys Another 7,640 ETH",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOE5MYlVHUkRkOFZuNzZpQUh0bUloTVZ3dUhRNUN3cDNHdnFWX2R0MDVROHg4aE9VZEVWd1ZvdWNJY0UtLVZJLTRRUEZXSUd0S1dkWENVd3gwRjhaYzc4QzZIckdiSVRvelFaVl9Takh4eHVYN0pKMDExc1RPMTlXYzN2SjZqVkJsSWRyUFJrWTlCZ3pYLWhsdUxKSDJOeFB4Wkd3dnJGZzgxLTRhenFGRnpCMUFhal9JVVhRRkhkclNxbGc?oc=5",
+     "source": "Benzinga",
+     "type": "news",
+     "published": "2026-11-30T16:02:06+00:00"
+    },
+    {
+     "title": "Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift",
+     "url": "https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095",
+     "source": "The Block",
+     "type": "news",
+     "published": "2026-11-30T14:47:51+00:00"
+    }
+   ]
+  },
+  {
+   "title": "DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks",
+   "outlets": 3,
+   "topics": [
+    "DEFI"
+   ],
+   "items": [
+    {
+     "title": "DeFi Development extends Solana buying streak with 4,308 SOL treasury addition",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbTNYeXZHOHRZLTRTb1pxZlBXTWQ5a1d1VUpZUFBXTnlYZ3NQaDgxZ0FmbnVqMlI4MDZCdkpnOG9XZnZpQnNhSTJlOVNtMWp2Qlo3WW40dnF6MjRCbHBjX0U0RGJPb0IzVFZUeE1BWFR5VWJoTVlVdDRWNnM5Um43aFd6X2Voak51UHZKR19PRWg0c2k3aG9Kcy13?oc=5",
+     "source": "Traders Union",
+     "type": "news",
+     "published": "2026-11-30T15:57:51+00:00"
+    },
+    {
+     "title": "DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks",
+     "url": "https://www.theblock.co/news/markets/2026-11-30-defi-development-sol-treasury-12-weeks-chad-448106",
+     "source": "The Block",
+     "type": "news",
+     "published": "2026-11-30T15:50:02+00:00"
+    },
+    {
+     "title": "DeFi Development Corp. adds about 4,308 SOL, extending treasury streak to 12 weeks",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hUElFUDh5LVFTQTVPZmJFMThlQllkWEg2dnFRRExCLTVtN2twX1VUMm5TSFdhQVM0YTNENFRsMWVjWnBxWFgyOWwzUk13ZVh1STBRVi1DTS1jYy03TUQtdVViRlRYLUlhdHZja0d2cU8?oc=5",
+     "source": "Crypto Briefing",
+     "type": "news",
+     "published": "2026-11-30T14:23:35+00:00"
     }
    ]
   }
  ],
  "events": [],
- "headlines_served": 17947,
- "trend_candidates": [],
+ "headlines_served": 18070,
+ "trend_candidates": [
+  {
+   "key": "msci",
+   "term": "MSCI",
+   "count": 7,
+   "sources": [
+    "Bitcoin Magazine",
+    "CoinDesk",
+    "Cointelegraph",
+    "CryptoRank",
+    "Decrypt"
+   ],
+   "baseline": 0.0,
+   "ratio": 7.0
+  },
+  {
+   "key": "strategy",
+   "term": "Strategy",
+   "count": 13,
+   "sources": [
+    "Benzinga",
+    "Bitcoin Magazine",
+    "CoinDesk",
+    "Cointelegraph",
+    "CryptoRank",
+    "Decrypt",
+    "The Block",
+    "Yahoo Finance",
+    "unchainedcrypto.com"
+   ],
+   "baseline": 2.27,
+   "ratio": 3.97
+  },
+  {
+   "key": "strategy buys",
+   "term": "Strategy Buys",
+   "count": 5,
+   "sources": [
+    "Benzinga",
+    "Cointelegraph",
+    "Decrypt",
+    "Yahoo Finance"
+   ],
+   "baseline": 0.66,
+   "ratio": 3.01
+  }
+ ],
  "baseline_days": 7,
  "sources": {
   "CoinDesk": "ok",
@@ -2070,7 +2721,6 @@
   "Bitcoin Magazine": "ok",
   "CNBC": "ok",
   "MarketWatch": "ok",
-  "Google News: Ethereum": "error: HTTP Error 429: Too Many Requests",
-  "Google News: Bitcoin": "error: HTTP Error 429: Too Many Requests"
+  "Google News: WLFI": "error: HTTP Error 429: Too Many Requests"
  }
 }
