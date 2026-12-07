@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T07:14:05.317119+00:00",
+ "generated_at": "2026-12-07T12:14:32.522919+00:00",
  "first_run": false,
  "topics": [
   {
@@ -14,7 +14,7 @@
     "Tether",
     "GENIUS Act"
    ],
-   "item_count": 30
+   "item_count": 31
   },
   {
    "name": "RWA",
@@ -31,7 +31,7 @@
     "tokenised",
     "tokenisation"
    ],
-   "item_count": 11
+   "item_count": 17
   },
   {
    "name": "Ethereum",
@@ -42,7 +42,7 @@
     "Ether",
     "Vitalik"
    ],
-   "item_count": 52
+   "item_count": 53
   },
   {
    "name": "Bitcoin",
@@ -52,7 +52,7 @@
     "BTC",
     "Satoshi"
    ],
-   "item_count": 78
+   "item_count": 92
   },
   {
    "name": "DEFI",
@@ -71,7 +71,7 @@
     "yield farming",
     "lending protocol"
    ],
-   "item_count": 11
+   "item_count": 10
   },
   {
    "name": "Buterin",
@@ -85,6 +85,17 @@
    "item_count": 23
   },
   {
+   "name": "USD",
+   "kind": "trend",
+   "aliases": [
+    "USD"
+   ],
+   "first_seen": "2026-12-07",
+   "count": 8,
+   "ratio": 3.03,
+   "item_count": 25
+  },
+  {
    "name": "Act",
    "kind": "trend",
    "aliases": [
@@ -93,7 +104,7 @@
    "first_seen": "2026-12-06",
    "count": 6,
    "ratio": 6.0,
-   "item_count": 12
+   "item_count": 16
   },
   {
    "name": "OpenAI",
@@ -104,7 +115,7 @@
    "first_seen": "2026-12-06",
    "count": 5,
    "ratio": 2.73,
-   "item_count": 20
+   "item_count": 22
   },
   {
    "name": "Cash",
@@ -115,21 +126,918 @@
    "first_seen": "2026-12-06",
    "count": 5,
    "ratio": 2.61,
-   "item_count": 21
+   "item_count": 22
   },
   {
-   "name": "Trump Media",
+   "name": "Margin Call",
    "kind": "trend",
    "aliases": [
-    "Trump Media"
+    "Margin Call"
    ],
-   "first_seen": "2026-12-01",
-   "count": 7,
-   "ratio": 2.95,
-   "item_count": 16
+   "first_seen": "2026-12-05",
+   "count": 6,
+   "ratio": 6.0,
+   "item_count": 10
   }
  ],
  "items": [
+  {
+   "title": "Anthropic and OpenAI advance post-quantum cryptography plans",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaG1zY05oaXh3Z1FTN1BaaURKVEZmaXlQWWxkYTN3VGtVSGxJRm1YREpBWUhIQ2JoRXBVZ2RON3Z5YXBqcVNhSGNJSnA1NnhyV1VIOWN3a1JHMGdQVTJ6eHNpVk5VYWFWaDB1SlJoc2pMbUpLSG1Oejd5YjNuejB2WldXTGRYZ2FFaEpn?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-12-07T11:58:41+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "OpenAI"
+   ]
+  },
+  {
+   "title": "Global Stablecoin Supply Falls to $275.09 Billion, Lowest Since August 2025",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LVFJzWVZiSnFDWG80V25ndEZqeFp1YW5hLW5LREFwMXhwNXBnbk4ybzg4d2ZwWFEtTVY3RmpiOW1Cb09XamhpeHp5UGQ2TDRYYmI0Nw?oc=5",
+   "source": "bloomingbit",
+   "type": "news",
+   "published": "2026-12-07T11:57:46+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Stablecoin"
+   ]
+  },
+  {
+   "title": "Tech Giants Google, OpenAI, and Anthropic Pause Cryptographic Research (Report)",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNldnOVdBU0ZIc2dnYWFSX2hhTDlhNVdnSGE2QXpiNXhsSTBYa3lidERHTTh4Y1lIYTltQkpfR2FVZ1dfbERkX1E3S1VLYjBxVVpEMGZPZ2ZfRG5kSV83VmNTaUN4QzQ5R1pZeHhkNjRUdHVQTEFTbG1SYzBrU1Y5ajRGUmhwNTBPRXNYenlrMlVVVGl5VzJ1ZFItLVBnckhFYVUw?oc=5",
+   "source": "CryptoPotato",
+   "type": "news",
+   "published": "2026-12-07T11:55:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "OpenAI"
+   ]
+  },
+  {
+   "title": "NSA weighs unprecedented restrictions on AI encryption research after OpenAI and Anthropic discoveries",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hZW9YMGxTMlQyVDhSc3R4RkFSQWdfYVNJVXFqQmxCR3lFUXloSF9ZeDV2MTBQc2hBemV2ZEJPemY3MWhHalF0cFJqR2g3TmhnS3k0NGZ1clYydnJSNUdOd0NGOWE0RFNWcV9XRg?oc=5",
+   "source": "Ynetnews",
+   "type": "news",
+   "published": "2026-12-07T11:51:24+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "OpenAI"
+   ]
+  },
+  {
+   "title": "Global stablecoin supply drops to $275B, lowest since August 2025",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43akhJOHpCMXEwR3VXWHZ1TG9vWm9ZWHlINzRUa24xdzNfQVdNNmZuZ0l1UEZCM3RkQUtPWW1GNTJiTkNOcXVKeUN5cjZnQ3J5R3F0MEpBVnJ0cEFFSml5MGNUUUY3dk42dFZ4THp4Z1JBMGdPUkIweVVB?oc=5",
+   "source": "Crypto Briefing",
+   "type": "news",
+   "published": "2026-12-07T11:45:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Stablecoin"
+   ]
+  },
+  {
+   "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
+   "url": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
+   "source": "Decrypt",
+   "type": "news",
+   "published": "2026-12-07T11:40:49+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "RWA"
+   ]
+  },
+  {
+   "title": "Jamie Coutts Says Bitcoin Must Act Fast on Quantum Threat, Warns Freezing or Burning Satoshi Coins Risks Irreversible Damage",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zNkNEVS1Ga3JRV1RJTFZydnZRTHFrUXNfWGVCX1ppWFJOX3BCZXNhR1EweXVobFRoYVJHMTNpQ1ZjeWcweHJjYUpkS2REYXlvSGp3OA?oc=5",
+   "source": "bloomingbit",
+   "type": "news",
+   "published": "2026-12-07T11:39:38+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin",
+    "Act"
+   ]
+  },
+  {
+   "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
+   "url": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "type": "news",
+   "published": "2026-12-07T11:38:28+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWV4MVp2ZXdJM2xwNmF3M3R4dFlyZ0Fpd0FaTzR2by1XQVB0VGpoSWpobG5JeVZ0Zm1LenhhcmFNN0ItME1Wb2xQVjFOaEdrYUlXajVLbnpDSXBvT3loQzNvS0szYnBKdmlfZUkyamdJLUxaRUVmRzZGSU01Nk5tb25Id2xpMXphTXk3b3BHTDNSZzJTdzlBVEY3Y19lZG9STWloVEEyM3l3SjA5ang0NktsbFRiN03SAbwBQVVfeXFMTUdzWmpUTTJkcGtwaGtqc2FUWkhaSm52YUlQaVNoN3QtSW1qeUg1ZmdYS3FnS1hBdDNiYnVkckttWE1EQ3c5WWt2aE1vMHJIdk1SNGhyUHM0Z2ZQSndwZ2prQlFTRE1zb2IxWkNobGhTbzAzajY0Rmw2bUdhcnp4NVg4Y2RqaGxyaHFhbWMtMHRQUFpiZnhRWi1aN0RnLV8zOEt4aG1Fck93ejRkakEzNFVoUTZJY1BiQmQ4VEM?oc=5",
+   "source": "CNBC",
+   "type": "news",
+   "published": "2026-12-07T11:38:17+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin Rebounds, but Its Exposed Wallets Pose a Years-Long Overhang",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUFhjXzIwS3ZUcTk1bEh6YjgzR2w1NmE0UVRMeFFEX0FuNUlnNlBzMGNtUTEyNEQzaTI0UkJFM2doS04wY1RUTjBrSU1wQ3RQT1EyQm0xM09faHVYQmNDak1YOFVuTWtzOGFwXzlrQnZWNTFoWDBPMTV3aFZ1a183THFWa2otUUpmRTAxb2JjempqTkRVQWZsVE0wOGF5dXJ5VUhmWA?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-12-07T11:35:09+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Institutional Intelligence Summit & Demo Day to Connect AI x Web3 and Real-World Asset Founders with Institutional Investors During Consensus Hong Kong 2027 Week",
+   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPVlRRaVRLSTFLZDFVUjVNcnRZV1d6ZFRBdW1icEw4Xzk0UXpXRHh4bDRlVkRyaVhtaXFaUy02ODhpcktBOUtoMk1wQ1d4T1JWQlNNMDFhdVp1RmFZb3BUalE1WmJiQmE2WXpXOGNkMFQ2UHoxcEQ3MG5ybHp5eDNiamxrWVFmVWZxSkk4NzJWMGg4T3plRVZRaHJLX1B4OXUya1A5SS1BaDZ0d2Z2Y2xtQ29vNEs0eDdoVkc3QzdMM3ZGN0o0TmpwbUdWQnFiOGFmSWZPeS1ER1dySkVaX21uVTMyQnl3eXlMTlFKLU5idWswZjJjWnhrcFRITkdTT1Q3c0wwalBjTkY2c1lHOTlHaXNBU2YxOUJaQlg3eUN6QzNjSV9ySklSNUJTWHB0dw?oc=5",
+   "source": "Disruption Banking",
+   "type": "news",
+   "published": "2026-12-07T11:34:59+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "RWA"
+   ]
+  },
+  {
+   "title": "Anthropic, OpenAI: Cryptography Weaknesses Not an Immediate Threat",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRjJDV2pKdVkyUEVMTU1jYWpRemNZMVBmWUxSejl2MjF0a3VFMzFYazRFQl9VUWtIQmw3S2pvQ2RIc1BUdFlOdnYwdWJQN3lka202QVpEWmxrNXVVdVZUcl9IT0o3NDJNTXRJSTB6dEFleXhmQWJocXUxVVQzU2hmcV9uTXBlTy1LamNoWW5hMi02TU1iM001alJSYXo1bzdkdHBFYQ?oc=5",
+   "source": "Yahoo Tech",
+   "type": "news",
+   "published": "2026-12-07T11:30:33+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "OpenAI"
+   ]
+  },
+  {
+   "title": "Traders flinch as Bitcoin, Nvidia, and the Fed set negative tone for stocks",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa1NVcUZmMWo4Y1FoaENTOUtsZDFBRmtMcG5wQzJWcDZaQ1lyWDhIcS1LRUs3TV9neFdGcWN4eVNtVnh0eGlJNVo2VFl0MmlHYXo3SFh0RGtYZ2FXQmVxTUtYZGtqdnhPMEVXMUdvU0RWZjZtalhtRUpYdHVWcWY5V0xCQzZlNVFJaGFXcXVSMkt0VkpOYlc4clBFRl83WXFBUUF3RXRUTE4?oc=5",
+   "source": "Fortune",
+   "type": "news",
+   "published": "2026-12-07T11:30:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
+   "url": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
+   "source": "Decrypt",
+   "type": "news",
+   "published": "2026-12-07T11:28:35+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "OpenAI, Anthropic confirm cryptographic flaws; browsers shift from P-256 standard",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbTA0SkpNS003czZiSjg5M3JTOGVya0F0Zy1rNDgwRUEzOVpoM3ppVTBRcHR6cTZWb1ZQUTRIMklFbzdqNzE5RmJIVmlHbE1uVU1Qekk0ZVc1UXNiVVJkNEtnamstU3FVNlRJS3RkMDYzVXB1eGxKYmRnVklWZ1R6bTYydkhhenFVazNoSy1FQjlCZGJwWUM4UkpSS2Vkc3E0U1ctMVpDVGV5ODg?oc=5",
+   "source": "Crypto Briefing",
+   "type": "news",
+   "published": "2026-12-07T11:28:24+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "OpenAI"
+   ]
+  },
+  {
+   "title": "Ethereum Can Support Quantum-Resistant Accounts Today, EthLabs Says",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FRF9fQU5odHVxbVdWdVd5a3RINERqRkZvd0lURGdTQllESkdPSG1WX2FRNU44T2lxQUd2STd6WUpPRWlmcFZXUG1jRHBMaUg2aDZBSjdrSWFFMVBJcUpob3FYZVBSZ2ZjS0p5bVNnUnd6b21GeTg5TmE5Q0lwSzQ?oc=5",
+   "source": "CCN.com",
+   "type": "news",
+   "published": "2026-12-07T11:19:25+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "\u2018Bitcoin To $1 Million\u2019\u2014The \u2018Bitcoinmaxxing\u2019 Price Cycle Has Arrived As Clavicular Predicts Trillions Are About To Flood Crypto",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQZi1TeHVqS2czZ3B2UlVvSW9XOXNpdmg5T0V1WHJ5cUhia2xvNk84Zmc0YXBFSWhUWm5QMHMzMkFUdjNxRUI0QUlwZmxmSzNvUlBZVHFLOXV1cXlHbVRWSXRxY2tJdVJFbGpNUGZqU3pnd0hyUXZXNi1LQVNTbkVwZjdrMDJ1b2xxZVlydlZ4cTZHUHJJblN2Y1J3bVdMcXVLUUU0LUZDN3pLV3FSNkVlTXVXSVZSSDJmay1GUC1tQnVWbDk1Rm1ycTVXc0oxRWdtZkVUNFhjQm9fQm9vNDVsanVXTE1DUlh4VFZMUzNrWmpYUkMxZUVBaXBndnVrM1lhakRDNGsyb1NiQQ?oc=5",
+   "source": "Forbes",
+   "type": "news",
+   "published": "2026-12-07T11:15:48+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Vitalik Buterin Raises Ethereum Cryptography Concerns as Security Roadmap Changes",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWExfRlZYcV9Jbk1hUXB5SVVhVkRadVN3T2FrZnhQSnlGQjh0M3N1SmdVQlpVV0dSM1Vydk9RbUE4eDlzblBHX3ZmUTlZSXdqc0tDSUh4Zk1yU1JMOHFGMnN2Skl6b3JKR1JwQ010M1FZeXVZQU9sV0c0andpZWVVNmtjcFQwbVJhcmdjT0l3?oc=5",
+   "source": "Kriptofoni",
+   "type": "news",
+   "published": "2026-12-07T11:14:59+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Ethereum",
+    "Buterin"
+   ]
+  },
+  {
+   "title": "3 Reasons the Crypto Pain Isn\u2019t Over Yet as Bitcoin Price Rises",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZbTYwajA0aDJ4MWdXRXlsZXBJbTlySGpiazhfM0VmTWRQVzFRd29LM1ZUT0dWQm8zTVdLMm0xSmZlVnZxOW4ycTdhdjNYWlI5U2NrNUVHQ3FIbi1mbFR2dkx0WkNONUNySDdfTXJlWUhYc0g4UWFmVWRibw?oc=5",
+   "source": "Barron's",
+   "type": "news",
+   "published": "2026-12-07T11:11:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin Hit a Nearly Three-Year Low: What\u2019s Next?",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWnhsdnlwU1RVMkVyaEUwWTBXQm4xTEdEWVc2NjdLQjctdHJtd2RhMDRYYzZvMGdpdmRwVWRybzlJMVlGeXZkOEE0UHpjc3Z2LXc5dFdwRDZscFdYdmhmLUYyZ05rbE91SXBWWk9wY3BKMjg0RDdQR3VpS3BpM3RPN21MTXliU0FYUjh0QlNMVFE?oc=5",
+   "source": "CryptoRank",
+   "type": "news",
+   "published": "2026-12-07T11:08:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaGFkSWdqVS12SFFDTlUyQWkwbk9yOW1XSGNoVGQxVzdSVUJybFNEa2dLTWtwSkllWmJYTUR2TzhHTTZrU0FWeThHUy0zMHBlM3NiNEFBTEc3MkRkQTJVT1liel9rajRmMTZqb2t3cGc5R0FJUDFrTC1BSHYzTzJzeUdYWEVISEdoX01DdWZwV0JGRlNydEtBbDhLVnFJZWR5RlVYcXlSeEZMWjBZT2tCR0I5MFl5dF83M0hXcDRmQlVoZXpHWElBTVlkOG1KSWlGeHpaVE1SMG9GZw?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-12-07T11:05:46+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt",
+   "url": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
+   "source": "The Block",
+   "type": "news",
+   "published": "2026-12-07T11:03:45+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin\u2019s Rebound Remains Fragile as Traders Assess AI Risks",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlE4TlZLNGxPZ19vc0pkSWtDQUJZaUl2aFVvZHhIQWhvVkJ3TjFlOUxMclJsakh3OUZMZmVMUTJwM1JMMm1LdEl5djQtRlVDN1Z6NmNMUGswV29lX0JTMkRtWmtVN2M1MUdMTEZ6bUYxSmdRZDNzUkxEZHpza1Z5aTZVY1FraFVWREwzMEtBemVrQTZxek5SOWpxSTZ3OFRlS3V1ai1uY2RKMk1ENUh5Sw?oc=5",
+   "source": "Bloomberg",
+   "type": "news",
+   "published": "2026-12-07T11:00:09+00:00",
+   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTmdYMWdKV0Y3YVA4ZU41clBMbEJ5d2o2YmRVTGhNUGxPZmFvMzZNVnd2TnR4Ui1DeHBFaExuODhzXzVGajUxT3lOQlJRcG1lNUdYM2VnV3B1RjVMY2hZamV4bzhyb1dXREF6d195WS1DQ3B6a083QzRyeTlPNHR1LS1KMkxxQ3djX1BTdk9TdVJ3aDd0bjVYdTloYnFPMEpKc1FRaGtzbTdzZVhmYU9HRWNMVGVaaWxxaEZqQ2RFck9FLTM1QnpRRVlBOTZCS1NqSC1v?oc=5",
+   "source": "TradingView",
+   "type": "news",
+   "published": "2026-12-07T11:00:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Stablecoin"
+   ]
+  },
+  {
+   "title": "1 USDC to MTV - USD Coin to MultiVAC Live Exchange Rate",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95NmhZWDBWUno1WXM4Z0VUVmZJenR5eWRoTGg3SWQ1OC15UkRRd094U2ZDTHZpcGM2UXdNNzlnZWl5U0FxVG9xU1VJQ2tES250MjBCejNkUDg3akhVUlVydGthb1Z1TVN3SUdxa0xVdVBaT00?oc=5",
+   "source": "Bleap",
+   "type": "news",
+   "published": "2026-12-07T10:54:48+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Stablecoin",
+    "USD"
+   ]
+  },
+  {
+   "title": "1 USDC to WPLS - USD Coin to Wrapped Pulse from PulseChain Live Exchange Rate",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50WlB3QzJoMGZ6UWVQS3BMa01DSXdlZFhOWWVuMlN5NmdnZ3duMktmcXMzZHBkTGI5OXl0OGZoZDdoYm9pVjE4VDJrazJwUzdPUVJ3al9xSU1sM0s1bm1XWHc5RUJycjBXZ09Nbzl3MU9tUTND?oc=5",
+   "source": "Bleap",
+   "type": "news",
+   "published": "2026-12-07T10:51:55+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Stablecoin",
+    "USD"
+   ]
+  },
+  {
+   "title": "The Walls Protecting Bitcoin Are Starting to Crumble",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTVBGNnM4QTBxclR2RFBFNUllMHN3dlBBazFfTHlxOXBCT18tNW16aENiRUdKSERHMFBuOUtRMXg1bmdGZ1N1OGw5NUppVnRBSnFnWjlWZkxqUWl6NC1xTjVJb2tINEl4MS1vRUliNXR1aXA1cHUyZ2VGdjJtTks3Q0lqdF9jaWZEWkpNRVpTQUdTSDlCcWI4UG9ScFNJQQ?oc=5",
+   "source": "WSJ",
+   "type": "news",
+   "published": "2026-12-07T10:50:54+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin's nine-week slide gets a quantum plot twist (BTC-USD:Cryptocurrency)",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLUdvWkZlQkJCNkhvNjRMaW9aN3hFQlRGRXhyMUJFMDJ1NVc3b0otc2VlMnhILTFuSDNMOWRIQ3RJWUluN2s3TzNpOEdRNHRiWk1IVkRPZG1PZkQ1Nm9mVV9jTVJuRDRNTHJuSTgyWTM1X2J1VThmYV9YSFlRUlRyRW8zYnZZUnh5cU1FOFNfcExJUQ?oc=5",
+   "source": "Seeking Alpha",
+   "type": "news",
+   "published": "2026-12-07T10:46:36+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin",
+    "USD"
+   ]
+  },
+  {
+   "title": "Crypto Today: Relief rally continues for Bitcoin, Ethereum, XRP",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVzZzb3FpSGtZcndLMUs5OEtFMXJyMl9Zck5PellZRUp5VmhsY2R5dnp1eDBSSnRRamZVVmFiVkZpYWlfbUdEbzhXQTRNaGFSZWJvMUVoZFdRUFMwanFfZWFWV00zNllVbDJTanptMGplNjBDRWpQTjBqMkdRZFAxc25TS2lMTFNqZUstMkdsbE9HU0Q1SjhDVkIySk54ZkhsdlIwajB3bG5nNXBDUnhaZk9lNUJQcUx2S05SUQ?oc=5",
+   "source": "www.tmgm.com",
+   "type": "news",
+   "published": "2026-12-07T10:45:50+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Ethereum",
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "1 USDC to LOULOU - USD Coin to LOULOU Live Exchange Rate",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IRDNXSURIblFRM2ZLa2dJSkFiZTMtdTJrYU5kWDBrcFNOUkRKeDZYdGV0N2w4SzZVWVRSV3ExRDFsa1VHUXJoMzhSN1FaSHpNY1BqNlVJYXNaQnZlUS13UVdpNy11R3pYLTJMQmRRN003ay0wbkFF?oc=5",
+   "source": "Bleap",
+   "type": "news",
+   "published": "2026-12-07T10:40:20+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Stablecoin",
+    "USD"
+   ]
+  },
+  {
+   "title": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
+   "url": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "type": "news",
+   "published": "2026-12-07T10:36:57+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "1 USDC to OPSEC - USD Coin to OPSEC Squirrel Live Exchange Rate",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdEhWTGNDOEJYRHhzRE0tcDJqM2ptMjFvZGhoSTNvanlGMUJ3aWpjNm1VcG9fLXRhRjhqSFJVbTROZDVHX2hJNE9DSHBsMGVSY3U4aExVWWFLSjVYcVhQUjhtSjktQjE0cDVUVjdfQUo1UEZGSUE0LWVtNHBtQmRIZWRR?oc=5",
+   "source": "Bleap",
+   "type": "news",
+   "published": "2026-12-07T10:33:37+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Stablecoin",
+    "USD"
+   ]
+  },
+  {
+   "title": "Orbio.so price today, ORBIO to USD live price, marketcap and chart",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mUjN2MjZjdGNKeTZmaVRnSGZ3eGxWOFp1cWFISWdpQ3YtMUhkdVlKcFcxUGdxTG9CU1dlYjM5TnNKZGJQUFAtWG43Q283d2JEa0FpdWRVM0VDQQ?oc=5",
+   "source": "CoinMarketCap",
+   "type": "news",
+   "published": "2026-12-07T10:32:49+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "USD"
+   ]
+  },
+  {
+   "title": "Japan\u2019s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion",
+   "url": "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877",
+   "source": "The Block",
+   "type": "news",
+   "published": "2026-12-07T10:32:16+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "RWA"
+   ]
+  },
+  {
+   "title": "Ethereum rebounds 20% to near $1,500 after ETF outflows",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UWVpfRFFoTFlBOGZvOGEtOVFOYW5tR1JBRmpuaFpBalpxNi1idW9hT1huVEhoRUtUdUJQdmlPUXUzLUtDNDdUVXFFLXFOZW9YOWpqdzk0b0VwYkZqcHMtSlpySm8xc0ZIR0pDdE0wUlJ6R2ZJ?oc=5",
+   "source": "Crypto Briefing",
+   "type": "news",
+   "published": "2026-12-07T10:30:37+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "Margin Call Bitcoin Loan Impact on Trump Media Finance",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92S2ZIX3pYZTBVMVAxYm1ReGU3b1B5UzgwQjExN0J5U2ZxcVZPSEc2al9IaEpGaVVMQlVFbFNaV0FvU2VEVWRrWHg0UnNvTGs0dVBGRzhQenVUa2lVeXVvVW8xcm8zMGtpLTMzbjg0a0I?oc=5",
+   "source": "The Cryptonomist",
+   "type": "news",
+   "published": "2026-12-07T10:30:08+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin",
+    "Margin Call"
+   ]
+  },
+  {
+   "title": "Lloyds launches blockchain wallet for tokenized deposits and money market funds",
+   "url": "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872",
+   "source": "The Block",
+   "type": "news",
+   "published": "2026-12-07T10:21:59+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "RWA"
+   ]
+  },
+  {
+   "title": "UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZHpaSzFwTUswVXRLY0M1cFNRa240MDU1ZzlSUXA2aGtGQlIxM2FrNXJLYUl2cHpab2Z3OXJPc0ZfU1dvdmRRUHowY0tTSUxMLUoxMGhvNGt0bXFsZi1nenFCb2lKUUtmZ2J3YjdLTzU0QWxYTVZVRW1ydlZSb0k2dlhscnVyM2l3YzluU3FYVy1hNElpSVFoWmhfMWRHeG56NlI1YUV4MzRmVTdrbWpDdFFiWWpWYWVzR0V5aHUzSHBhSFpPUkNHSA?oc=5",
+   "source": "CoinDesk",
+   "type": "news",
+   "published": "2026-12-07T10:09:20+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "RWA"
+   ]
+  },
+  {
+   "title": "UK targets near-final tokenized securities framework by mid-2028",
+   "url": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "type": "news",
+   "published": "2026-12-07T10:08:30+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "RWA"
+   ]
+  },
+  {
+   "title": "Ethereum Price Rebounds After 1.9 Million ETH Change Hands on Binance",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2pNOEREX2ZxclgxRXNabHM1QkZGbGN1N1YyZ2xYSGZMQkYtZXV5Xy03RDV6SUo3d3dERWM5c3FhQXZmX3pzSFpVTUF3VndVQ04zY0gwZll1TUNscVdCUWxkR1RFWmNyNklubGdCZmtpbWVhRUxLSm1HbXMyUDdaRE91Vk5JbHl5bjFjV0lwLXhQeWFxRHpCOWxLRWZ3UEljOWxwMGkzR3J2Y1JVWElrT1I5OUswTEJUVzlMdnFxMUE1RVBwUVE?oc=5",
+   "source": "TradingView",
+   "type": "news",
+   "published": "2026-12-07T10:04:31+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "Dexsport price today, DESU to USD live price, marketcap and chart",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ad0tNSHZiYUFGTUxLVjB3Skx5WUthUnNJdW13T2MxNmpqdGx2Z2piRF85OGJlYUZBTEh6ZU5EWlNDWXVSd0hHeGFnZE5IV1R6RF9kR0hSekY3QQ?oc=5",
+   "source": "CoinMarketCap",
+   "type": "news",
+   "published": "2026-12-07T10:04:20+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "USD"
+   ]
+  },
+  {
+   "title": "Bitcoin prepares for \u2018end-of-the-world\u2019 trade as AI comes knocking",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVEZZVERoTkhfNENmQlZFR2h0SXUxUl9FU291aVdsNUk2OUh0cDFsWmVfb04zZ05JUHF0Z2ZrX2hzYkxTSVJHeDlOeVdYRHo0RVFfb1pjNDQ4dTZSUHkyVzhIY1hzb3N1cDhxajZmTDVWd3haSkVVZzdwOGctOVFGS19CNmh1UFk0UG84a1dBVGpmSV9HaGZQd29tUldobm0xVVVxZXlJT1Y1a0VsVzJSWHcyN0VndkVnUGZEaTFtbnU?oc=5",
+   "source": "AFR",
+   "type": "news",
+   "published": "2026-12-07T10:04:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Crypto Today: Bitcoin, Ethereum, XRP extend relief rally",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDh3UHZ0RGNEMmVaNGloUDFtSXJrVDBaVEpzSFhjR1FGNFdBci1sbjdJQ29yaGw5SFRhUmQ5OW1DWEpOcS1zTncwMmR1UTlvSkRqNTZkdG9kMnF3bEhMX2c1MjNtMGR2U2pra0dfcmZxQzQzc2t4RS16S2FDWHlJRThiblFscXl4R2FKYnVNMnEzT21zTXl0NmxCS0QwRm1BU3VaQ1BBQXpZVFdpdWRaNnBGNA?oc=5",
+   "source": "FXStreet",
+   "type": "news",
+   "published": "2026-12-07T10:00:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Ethereum",
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Uber Technologies, Inc. \u2022 Robinhood Token Price: UBER/USD Live Price Chart, Market Cap & News Today",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhMVpuTGk0b3JqcVVXanE0S2Y0N2pPUTljNnAyVWlpNDI2M2lLeExQNXB4dVpkRk9Zal90N1B2aks2clJPcENKVFF1c0FmY0VyUFg1T2RzOHd6RjUtM0hrWGh1M1o3eER2Zjhid3FuZnpqM1BNLWpTWTRUSGc?oc=5",
+   "source": "Coingecko",
+   "type": "news",
+   "published": "2026-12-07T09:54:15+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "USD"
+   ]
+  },
+  {
+   "title": "SayGM Analytics: Price Dynamics, Quarterly Returns, and Annual Price Changes in USD",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rdUFSZVp1WHpSTGVRVVFPTXd6MV9Wb2oyS293RnlsNDRidk05M3B2QlhCTXFvTXNVQi1CYmlKU0REZXdfVjA2MVpEbU9jYWhBRE4zWWl3?oc=5",
+   "source": "CryptoRank",
+   "type": "news",
+   "published": "2026-12-07T09:40:18+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "USD"
+   ]
+  },
+  {
+   "title": "When would the CLARITY Act let token issuers stop filing reports?",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdjJsZWNMZ212QjdSZ0JjU1BILS1vXzFOTlIydDU1eDdvME9GYWZFNnpTeFY2aExQM205aDhzMEZHd0p3WFVwOC1PVnBuQW9VV0FpclgyN2VDVGdmcy1mcmdfaXFNMlozcE1sUVpaQVBMN1ZXMWRzYS1PUmlmRGZWYzBoUnlJUFFYY1EybmJ3?oc=5",
+   "source": "Crypto News",
+   "type": "news",
+   "published": "2026-12-07T09:38:05+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Act"
+   ]
+  },
+  {
+   "title": "Ethereum rebounds amid broad short-covering from deeply oversold levels. Will the recovery last?",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTGszSFdoN0Y1NklzdldDdzJzUTlKWklOT28zbkZZQUc3MUM1VWRmVEhQWGlveVpjRk5vRUFxYWNlRzR6RWRHOVhLbzZ2eThPWDdSakF6OFI5Z0hJRTk0T2pTdHRiR3BsTkZrbkRvVG1EV1JnWThQMXZ3VWhveFI0X09TVzVKcFA1NUMzdmc3QnBKR29tcGVpRHYyalU4aVNONEkyM0lVckxyT1dIVFl5QnU1RG14UmQ4cktxM3BEU1M4TjlXVDBCQXlzcXpJc2pBa3c?oc=5",
+   "source": "investingLive",
+   "type": "news",
+   "published": "2026-12-07T09:36:35+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZHJkS2k4YmlQZDhZUDRfZnItYjJxNk1nNEduTEtxTnB4ekJaTER5Z2dhVmdQVGtTb09Ja0ZfZVZ2dGVKTXpZREV1cVUtY2JOZHpnaGp4NFVlZHJIaVFJa3RHOWlTX2JkdHRPdnFJV2Z3NWh3VTZXSnhDbGxqaHJ4QmRfSHE5cU02MHhuRkVHOGNBYmotTUMzd0xkb1NLLWw4SkJJeDIxSzZ2Y0HSAbABQVVfeXFMTVpMNDhKV1hCOWNLdnZyQ3EzVU16UG9HRi1VSGVSblotY3llY3ptOEN5NWJIcy0wQjBuU0hIMS1OU0hXSllQR2JBXzZXVXpBWHpFdnhNbXRjRVlyQ2p6b0MxcTcwdGUtaTNMaXRwRlNSQ09ZMk1rNjhIZzhrZHRfZ0VxR3FRdmhScmdobUtOdnJVSVJ3anROMF9JTnpxOHE1ajBFZDVGQlN2YlozOUZXOVY?oc=5",
+   "source": "SecurityWeek",
+   "type": "news",
+   "published": "2026-12-07T09:35:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "OpenAI"
+   ]
+  },
+  {
+   "title": "DAPPOS price today, DOS to USD live price, marketcap and chart",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LSWNMQnpBVjI4b2Y2QXVLN3liTGN4NmFNbnlTNTAycWNjMWVRMkhHMW5OVzVTdmVsR1M3TXZBX0FfRU1YTmJvR0J3VkVMRTFFN1A2cDN2MA?oc=5",
+   "source": "CoinMarketCap",
+   "type": "news",
+   "published": "2026-12-07T09:34:25+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "USD"
+   ]
+  },
+  {
+   "title": "Trump Media Transfers $25 Million After Bitcoin-Backed Loan Margin Call",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORGRrdHp1Q19zR0VaLUJjdnk3WHBVTzdwZklHZ1NNTHBXUVJYa05EdFUwdmtpREF0MXJoNExmeXA1MFcxUFlLZzlxZXIwQW00bnhlbEdMN3hwSDBUbkZaN2owc0JwbXFLaTFycVd1RTlRd2VpZlMwVTFEZmRjcjBaR19ZWHZSQ2lRMnR3R002V0NSM09QNGxIc2VmZ1J3Tko1bm5jWl9RUXI5NDRGXzdoR0Y2ZG85RnlGZ2UyMFM0azM?oc=5",
+   "source": "marketscreener.com",
+   "type": "news",
+   "published": "2026-12-07T09:29:17+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin",
+    "Margin Call"
+   ]
+  },
+  {
+   "title": "Ethereum Foundation Warns Crypto Curve BN254 Is Insecure",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwbHpoeGNCa1NlcGtBV0x0VG1aY2g4NlZwZXUzX3dxWmIwWEVjU201MWRWVDlsT29mcXJKbnZtVmlkdGQwcXF2UXRyRlVFYkc4UlRXM3JKc0VPNzJ6a0R4YVExSGRSOXNfd2k4MnB1TDkyVjg?oc=5",
+   "source": "www.trendingtopics.eu",
+   "type": "news",
+   "published": "2026-12-07T09:27:03+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "Google, OpenAI, Anthropic Halt Sensitive AI Cryptography Work at NSA's Request",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWkFkakx3cXhXZDRac1Job3dBcENvTVBKa1JRWC1MbFNhNndGX2dLR3RvTlhWZ3FxYlVSN1RHS05VZTR3WlFKYjEyZ29JaWVTZmlnTWdwZG5HbXFWcldFNnRLZUdSdzktTEVRSndTMFFGSjVXY1JSNjRBbWJZME5zTVZVR3pldGNscmVBQThJbnVWdlZpekpPamhCUXVPaUpjM0Y1cno2Q1k5OGJWcHF3WUZBTkRyUTI3M1N5dDIzVFljNzNwNXpGYg?oc=5",
+   "source": "marketscreener.com",
+   "type": "news",
+   "published": "2026-12-07T09:24:40+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "OpenAI"
+   ]
+  },
+  {
+   "title": "OpenAI & Anthropic Find Quantum Flaws In Internet Cryptography",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOXNxZVB0VUxGeGRqd3hDNWhuSlhHRUllQ0NTQk9sa1JaZlBlbUl5Q0lrNU4wN01MTk50cVp2NWJzWEpOQ0tNZnpKWWZ6VXl2M2cyUzdFcG1IUXliWHl1QjF3Rm4zMDVwWEZEVjEwTXBhLWdHdFM1dlFPZ3JJNGN1UHFzY0FxeUZ2WEE?oc=5",
+   "source": "Quantum Zeitgeist",
+   "type": "news",
+   "published": "2026-12-07T09:22:30+00:00",
+   "first_seen": "2026-12-06T12:00:05.858027+00:00",
+   "topics": [
+    "OpenAI"
+   ]
+  },
+  {
+   "title": "FEED EVERY GORILLA Price: FEG/USD Live Price Chart, Market Cap & News Today",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0dmRtTl9pal9Ec2xld0NwelU4c0VlZXE2cDRMd3VpX1d2OE1GRjZ4VDVtY0ZNRTk3MHU5RHdvNEo5OFlFTG56dEU0ZzFDeDRjdXZhTVVKMA?oc=5",
+   "source": "Coingecko",
+   "type": "news",
+   "published": "2026-12-07T09:22:10+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "USD"
+   ]
+  },
+  {
+   "title": "OSL BizPay Expands Enterprise Stablecoin Payment Capabilities for B2B Platforms Serving APAC Markets",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZmNqUmxvc3hWdTJvcDB3QUxQdXptSHU5WWFuQldTNVE4Uy1RSk45ZEl2RTk3VlI5R1FKVWNkNjFFeTJxLTk4SnplUkctRnFjWkljZHI2Mnk1M2IyV1VrbG1jb3BuVnV1eV8xLVVkV1RlajNTM09kb3AyakIwWlZCS3o5VGNiOXZ2VHU1U2FnU3l1QUR4ZVpXRE8tMlBfVFRrb0UwbE5rWHBJNnBrMnFfRkNCOUlSZjdob3FOekttcmY0YUNNTV9rV0M2a1lNOWJFalcwam5kY3o4N01ic1FvYzU5Wk9CTnpxWFV0SDFrekxwYTJOUDd0UERVeEJLQ0lmaVFHYmNn?oc=5",
+   "source": "FinancialContent",
+   "type": "news",
+   "published": "2026-12-07T09:15:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Stablecoin"
+   ]
+  },
+  {
+   "title": "Stablecoin Development Corporation (SDEV) Stock Chart",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96NDVlczBnYml3UmRYd3Q0MFJmd01TbFZGRmZucHZYSGo4NmhpczUtOVowWlNfSjJnZXJ1MlZDbFdxdnRxcW85NGJSbExiS3p1?oc=5",
+   "source": "Stock Titan",
+   "type": "news",
+   "published": "2026-12-07T09:11:28+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Stablecoin"
+   ]
+  },
+  {
+   "title": "OpenAI, Anthropic Stop Sharing Cryptography Research Over Internet Security Concerns",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ0kxNFd0TkNPSFQ2dklWSDlfdkNzaExiQlVsa2QzWlRibzBTZ0ZLdWNIR192U0JCLWhHck5ISnFodlRnUEYzTzdwdE9UdkxMMElEZDQ5alVrbVdHTXBRR0lhbHZ5UEs2bV9wYWF5YnhxWjdvaXpfcUxvcFJ5elZRVlZSUkJQeDZnTjVGdDhhNWtESVA1NEFONi1CckFSMS1ReTRZQTZXT3BzSzdYdmd2cWpNV3ZRR0NlejU1ajlwNkU5RFFCMnNjNWlzaFNWNmYzazExSw?oc=5",
+   "source": "Tech Times",
+   "type": "news",
+   "published": "2026-12-07T09:10:57+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "OpenAI"
+   ]
+  },
+  {
+   "title": "Binance Moves $15.8 Billion in Bitcoin. How Real Is the Quantum Threat?",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYWQ5TDZPdUVZVVhDdGdMNmI3dUhSNmJEVEFzR1pfRFJwUnBmMHFqRjJJZ0stTE1SeTVCQ1FHcUNQR21PSWtLb1pwbXRjOEdvcF81ZXlMTmxEanpBaGd4ZnVNamN4NmJDRjJQY1BROWJPLWhkNjYwOEJxMHhVSFV4d2lLV0U2aWJYMTc4SFFncXkyS29ER3dDblJtUXZOQ284MG1rYVozRGJRZXFYdGY4NWdqYVdwd2QtZkFVTHg4WWY3QXVM?oc=5",
+   "source": "TradingView",
+   "type": "news",
+   "published": "2026-12-07T09:10:04+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Why Is Bitcoin Going Up? BTC Rebounds 9% Toward $48K",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObldIS3F3NXdpM3Y4YnNzazItd1F0aU9vVmhveUl2anhESGQzVlk0eGg4UGUyRGtDX3hNODRILVRwdDczUlVPb19XdV92OWtVN2pfUUMwUXl5dkdNTWtaYzBNd0thZFkxekoyVzd0QkZRX3ZMX3dNUTNnS0h0YXB2RU5XSDhBN3FsLXlVdGJYTE1RUFE3U0V3MnVlYw?oc=5",
+   "source": "Bitcoin Foundation",
+   "type": "news",
+   "published": "2026-12-07T09:05:22+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "REALITY CHECK | Google, OpenAI, and Anthropic Reportedly Halt AI-Powered Cryptography Research Amid Further Breakthrough Fears",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORF9XNjlvYUlZWGhkZ2JOWmVxUjBDWFhCemJvcERQTml1RFB0LWVUNENNMHJpZEY1YW9PYTdaelJQQkFEUTFIUEVnRHpVeFRUVXlVbmN6d3picXlueVNRSGhHWTloSHF6MlJJdzVjRTRjWHVlLVNIbHZJOHdhMWpPbnIxN2ZDOFU?oc=5",
+   "source": "BitKE",
+   "type": "news",
+   "published": "2026-12-07T09:00:11+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "OpenAI"
+   ]
+  },
+  {
+   "title": "Bitcoin\u2019s biggest threat may be its own philosophy",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVVh1RGUxbnR2VUpxc0Zrb1NNMV9hVWNnNnhFNnV6dVF2WkhtY1lrQ2h4dWRVOG5pNWtReGxTSXdDN3hkaVVvNmE1Y3BiUW5hOWVET2VDbXQ4V0NwTjFCdlFSY3c4MF9pM0xNQzFWbnRSMXd6TlBBUFB3cWdwSVMwLXhWQTJ2aVUwMXhCWEx4R3JYeTh5X2hMTDlTcDZXZjNQSU1Zd3dRRzRBam5qMXhneW9iNkhkUQ?oc=5",
+   "source": "AFR",
+   "type": "news",
+   "published": "2026-12-07T09:00:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is \u2018near the bottom\u2019",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeXV2UHRVTmI4V0ZYdWpCcW1VVW56S29qSE8xUllYd1drdERWLVhoQTlaQnFpQXZJUHBpM0dqbXFxSE83dFVLbGNyb2F2WHl6N0tGUzVrcTBxdGV4ZTNBdEhmN283UHFndWc5MS1FYl9YclY5Rlg0VzZlWGZsNjI5ZnRna9IBiAFBVV95cUxQM3pDR1RDdHR2Z3NzWHRPN01QYlRKQVRKeUdkQUx2VVZRXzVUR3AwcWJOVUVuLTZBNGZQQjFVQ2cweWgwMmRLclZZa0JzMGlFZ0hOeHlwWDE4SFVpSjdnUzBWMVRCM3RDcnI0a2FHM0tMdzVPNldEWGNSdnJYWFNlcWF0Um5ZTHlK?oc=5",
+   "source": "CNBC",
+   "type": "news",
+   "published": "2026-12-07T08:54:36+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin ETF assets plunge 21% to $56B amid quantum fears",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS290YkRxMmQxYjNFNHlUcWZEaHI2M3VJYmxZVWNDZnhodVdCbDNSSVlYOS14aUYtaW1Ob19xUG9ELUtGU2k5RzRjNW5oaDgwX3BCZUZSUm5UUUJtSlJCUW5MX2draWtFYzEtM01LRGI3a1RBZk1KX2ZILWNEZVc3RjEwTk9Eay01a3VOZEpLQmFjY0ZqeHBvaXpRV21sTkVqQl9vZXZUUkxUNV80M0x6a01mY1o2NFNabDJr?oc=5",
+   "source": "TradingView",
+   "type": "news",
+   "published": "2026-12-07T08:52:02+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+   "url": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "type": "news",
+   "published": "2026-12-07T08:40:22+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "3 US Economic Events That Could Make or Break Bitcoin's Bounce This Week",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5XWUtlXzdyUF9qRmNMbjVjc0Fjdl8tQVlRQVNwR0pyV3hHZVFqSncyMVFZLVF1bDNRSFVNUGZ2UE5WOTVPQ05aSkEzU3NxOC1BNWhhX2lsd3ZOY08tMnkwRV93Qy04SzNubWFTVUhGLVd5R2RrVzNhag?oc=5",
+   "source": "BeInCrypto",
+   "type": "news",
+   "published": "2026-12-07T08:33:31+00:00",
+   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "OpenAI & Anthropic Jointly Confirm Cryptography Foundation Breakthrough \u2013 Sealed Research Results & 6-Month Post-Quantum Transition Deadline Issued",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kNTQ2QWdyTkxLeVM3QkRuOFphQ2EtaVFYenk3eVRjX21DdTlNYVdRc21rM1ViaWlTQkZSYTZidzRhTS13MjVLWVZHdVFzX0lDb1FN?oc=5",
+   "source": "36Kr",
+   "type": "news",
+   "published": "2026-12-07T08:23:29+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "OpenAI"
+   ]
+  },
+  {
+   "title": "BTC, ETH and XRP Rebound After Steep Crypto Slide",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY0NHZUQ0T2xZa2IxVlFEVW9raHR5ckVYRVVxZnpyWE1uRkJtVXUwVnFnTmVlZXdRbFhyNFZnV0xQTXNwSEk3LUR0cTU1bE03X2xCYzBOd016M0lyT05pcVZDT2hSXy1ZdlZVU0VMaThpVW93SjBmUmluUXg3M0NJV2V1UEk4QzFsMFFCYkRMTjYtNWs?oc=5",
+   "source": "TradingPedia",
+   "type": "news",
+   "published": "2026-12-07T08:20:15+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Ethereum",
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin Rises as AI Companies Seek to Ease Encryption Fears",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUDc5S085WEx3ZkpGMDFuT2plLWNMZDFsVFVFb29GLThOdVdBc3RxQmYzQlhTUzNfa3RBdWl3SVo5THMyaXdTWVpCQmxSSnYySVlPOTJocU1JaVo1NmYwU0tfb1Vwc2xxRUhuS0JaUndNbU5MUW1TRk43NFgwZXdhVHNwbHhlTVVxX2EwckZ4YkR5bUV4dzhWSzM1WkFwWVdka0hoWXRTX3dyMkpJ?oc=5",
+   "source": "WSJ",
+   "type": "news",
+   "published": "2026-12-07T08:09:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Circle CEO says GENIUS Act and open blockchains could make global finance safer",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00bXY2YjRRdUpNeW5feU4tZEQ1OGpTYVl5VDdDXzBJeGpHSzZhaDJ5MFg2Z2x0Z0FuYXFpdExaUEJ3SWpCandHNlVkMDRWeTlDak9yRUFDT2VBcFpzZ0xYbHRWTjBlNUwzV1VkRWFoejhMOWdLS05fV1UzSS1iZw?oc=5",
+   "source": "Crypto News",
+   "type": "news",
+   "published": "2026-12-07T08:05:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Stablecoin",
+    "Act"
+   ]
+  },
+  {
+   "title": "USD.AI price today, CHIP to USD live price, marketcap and chart",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9XaXNMS0MyanRsUjZOV0sxOHo2SzlaWld5Y2x6VzlXYVp0ME5aNlZZRlpzaWVVbmhpNkQzVGJfUFBCVllLaTZmWjMxb0xGSmtZTVBnNy1jbw?oc=5",
+   "source": "CoinMarketCap",
+   "type": "news",
+   "published": "2026-12-07T08:04:33+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "USD"
+   ]
+  },
+  {
+   "title": "Morph launches stablecoin shopping on Bitget Wallet",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcGZ6cWotVXNNU1JCNDVQXzhxWE1RV2t6TDlfS2E1MVk2RUhBeXBjZGo3X09ZZl9tbGNvR0gtUXQxdXNDMzRSb2F0RnRCN3lFVm5peG8ySVFic1JpdlhDWUt3a255SGo0Zmt5ZUtUMjFOeUJSMm9FYmVlcnRkanNDZzY2TVNjYzU4ZlA3T3haSQ?oc=5",
+   "source": "ecommercenews.com.au",
+   "type": "news",
+   "published": "2026-12-07T08:00:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Stablecoin"
+   ]
+  },
+  {
+   "title": "Buterin says Ethereum validator signatures are \u201cno longer comfortably safe\u201d as ether trades below key averages.",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa05hRlduZGdTT2dOSzRBYTFYOHdYQlpsTFhOWFBtVUY3SjM5RXZlLTFidW9iNjlYMXRYVlc1QnoyTlk2YjAzNkZKU2dLWUw4ZkdoWnpVMXZnWmpTeGNHWlJJaXhVOUZPWndrNVNJMXg1S1BHZUNjMW9hWkhTTERLODR3NjNZUDNYVjdERXZZZHF0WWsxdkpCZg?oc=5",
+   "source": "Pluang",
+   "type": "news",
+   "published": "2026-12-07T07:56:13+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Ethereum",
+    "Buterin"
+   ]
+  },
+  {
+   "title": "Buterin warns Ethereum\u2019s validator cryptography is no longer comfortably safe, raising a long-term security concern.",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPam52OVJqUnlHMTI3dE5tS25PemR1TGpxSlRuQU1sbFI5TjlXSFlLZWFtaXdOY3NvVFo5dmo1M0ZseE5JMnBzdF84ekY1U3JSQmdnbzdzOEZlR25RemRTem5nUDRwYlc3Q2tfcUszQnNSZG1mQUZTRDZCTjVOUWZfUXMwZjdTQ2Z2MzlQN2dxVHpzdzZoeFNkRnJn?oc=5",
+   "source": "Pluang",
+   "type": "news",
+   "published": "2026-12-07T07:56:13+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Ethereum",
+    "Buterin"
+   ]
+  },
+  {
+   "title": "Bitcoin Cash rose 12.6% in 24 hours to $185.90, but remained below key moving averages and resistance.",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb09NdmN1bzBxanZreEJxZmFScFRjNVFIQVdPYkQ4QUlsMWxhZzR2eDZSQ3ROajVYR1FCUmlTMVRvMENPUEhlQXo5bEE4U1cyb0UxNVZnSDh5Y0NHaWVGSlJEODI2dlRCYks5MU9sd2NiSWJ1X0ZLRnI5aExBOHVfVnhCUDBPeXNNb2xYcWxIclM?oc=5",
+   "source": "Pluang",
+   "type": "news",
+   "published": "2026-12-07T07:56:13+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin",
+    "Cash"
+   ]
+  },
+  {
+   "title": "Wild Bitcoin weekend led to margin calls, worries at CFD brokers",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa2QxQklNcm02UnJEa2dXSXFDRmpXdldUQ3luM0V1Y2xTS2RWMk9RZGxwMGQ0V2JTd2FQVF9zeVdDYUhkY0RCTFFFQTU4c3MzQUl6d1gtdnEzYXJNamNKMTlpQndXVTJDa1pUdVNCNHZ5ZmxqdENscXRKNXhjUHBNS3ItekRFYUNzMkhNM2k4N2ZnNEtoMnZzOUg0M0FHTmZJSGRWT2w3aWUzQVZsT2o2aDU4V0s?oc=5",
+   "source": "FX News Group",
+   "type": "news",
+   "published": "2026-12-07T07:52:40+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Trump Media reportedly faces margin call on bitcoin debt",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNTY5SGlkQXhJVDE0MDdvV3p0aEVDV2dWLURhTlZmNk1GdTZBRGtJa3k3T3NuVkJ3UExvd2VmMU9rWVYzcV90b1ZFZHE1ZnRZRjVzc1hIWkpJVDN6VERvZF80OEdCeG1sSEx6d095TDVDQklvenRmcE94RWRMcTJRNGVoTWxWWGJvY080TjhvRUo4NlhSZWpnblVfdkRUN09fTTVBMWVQb1RxRG8wRmc?oc=5",
+   "source": "marketscreener.com",
+   "type": "news",
+   "published": "2026-12-07T07:45:02+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin",
+    "Margin Call"
+   ]
+  },
+  {
+   "title": "DeFi : France wants to make platforms pay in case of hacking",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZGFucEczc2hYQVJTWFhyaTFQRUNqYlRxdTNyRW9rLTFRalVCQ0xOTFhGaFpSdmZYXzlhbk1icjFPTkVnOU9NUGVscWstNEZSYWFhNkptdkRaN3djd0ZNMWRsUGpvMW9pa29jQTBFYU1vQVhKNEU4eGF6TEJjUE9BdnJfRjQwT2JoaUlkUUZiSF8?oc=5",
+   "source": "Cointribune",
+   "type": "news",
+   "published": "2026-12-07T07:43:38+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "DEFI"
+   ]
+  },
+  {
+   "title": "Cryptocurrencies set to play key role in AI agentic payments, OpenAI executive says",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWWlZUnVLbFZmYmNhMVRzUmE5MV94UXdoTGtWTzhuNUZSc19heXZfUFNQdnBtb1Z0bVJmdjNjd0hNY3RNeGFlWURacWxhLWJzRS1wbUJCNmUyUGNSZ05NSlBGQkZYVGFjT1AydlRfaU5YZVBELUZiNkJqUktoV0VwZjZLRWRHTFFFNk5tdEFWSjRuREw4TWR2eDlGbEFvN0NvSDJLVXcwd1ZYM3hQOXB0Y09vM1JfYW0xRUN5b2FzWkE?oc=5",
+   "source": "Anadolu Ajans\u0131",
+   "type": "news",
+   "published": "2026-12-07T07:39:10+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "OpenAI"
+   ]
+  },
+  {
+   "title": "4 major events that could shake Bitcoin price and crypto markets this week",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NUTlRYkYwQ0xiaWFPQl9RM3NWZUJnV2h1MjlhczNFMm93MWZETTJ3OVh2amhNTGpSM3hfT1F3ZkFXNzNETk5HMU9pX0VpT1NwTFJDVkt4UlVsUXBEaVQ3eWhQQkVfM3dScFZKdmpfZTlNbmZ5TzBWYnhQZVhGdnc?oc=5",
+   "source": "Crypto News",
+   "type": "news",
+   "published": "2026-12-07T07:39:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin steadies above near-3-year low, but worries over AI risks persist",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5",
+   "source": "Reuters",
+   "type": "news",
+   "published": "2026-12-07T07:34:34+00:00",
+   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
   {
    "title": "Vitalik Buterin Warns Ethereum Validator Cryptography Lacks Safety Margin",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91NWpmc3A5NndPZ1lsNV82V0NQZWotN0diRUNTY2lSRU1BdENmSUhNQmQtMnpuMEdQTlRRcVppM3hiZ3Q5NnBMUkNlNnFpUHBDdjFVUXVhMl9zcWM?oc=5",
@@ -143,14 +1051,14 @@
    ]
   },
   {
-   "title": "Bitcoin Rebounds 9% From Two-Year Low as AI Cryptography Fears Ease; Standard Chartered Cuts 2027 Target to $100K",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrZjduMkpJY01BakhVX2puc2V1OHlsS1ZscGw3NzJmSFVmb1F0UXMtNnZIeG9ud05XMGYwWi0yeS1HU3Y1QS02MlhWRFVKWnlRMkpGMVNxUkVRbXlBWFBLbWZOWXk4MzFQdnRON2xfVlVFaVF6ZGc?oc=5",
-   "source": "BigGo Finance",
+   "title": "A Security Breach on Ethereum Invites these Crypto Users to Withdraw their Funds",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeTVUNU5oVzVMbk5JYTZnZ0hDZm9ULTdqRTFhUjdVMEg0OVdKUm1Ta0NWcU5ybzFkTGhNVlFvR1hid1R1MUgtbE83MXpmN05SUDh1UXZwUzhpdFdGNWx5MWtSeVcybmlvSm1tTDdUNzFVTG9qVUtPMUZZZjlScEt2NzhGUEZHTWhTVTJmbzl3b0gtNzRFb0xZMkE3MHhFOE90YmhRaTVGUHd4bDA2b0dzOGl3?oc=5",
+   "source": "Cointribune",
    "type": "news",
    "published": "2026-12-07T07:05:00+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
    "topics": [
-    "Bitcoin"
+    "Ethereum"
    ]
   },
   {
@@ -189,15 +1097,80 @@
    ]
   },
   {
-   "title": "Vitalik Buterin Says ETH's Validator Cryptography Is No Longer Comfortably Safe",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWDFoaDRlajZIdDQ3UFhLZUFrSHFIN0NxMHNzRlpOZVVaNUlFLUVPMTFic1VOQ19HaHZ0cWZKR3FzUG43UHR4SWJSczFHWjRJdVp5bXdzRFBZTHp4LUhfVGdmaWhieGRUZkZyZXM0UkRaZXJOeklYbnRiWGZOWk1RMDVqSkkyT3JPX2JFRkdpZkp1eW9oMGJabG83Wi1wMG1hVC1ZckxsUkpFV3E0MU5ESHlB?oc=5",
-   "source": "CryptoDaily",
+   "title": "EUR/USD trades at 1.0820 near 20-month low as Fed hike bets lift the dollar",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnNfZlh6Mzd2VjJMMk8xbkdkb1JQNmlsajZVbUtpNDg5TFhJLVl4OFpVc3FGV2owSkVnVHFaM1plMDRKVTAzR3hWUDh1UFRNY3RGc1dwNmswMWZNdDQ5OHZRYW9GZWJMbVc3VmhrallNbjhpVHNSVkVtZVNvTFJvNHlsMVRBN2xhZ3RXX010dV8yVlpRb1hMQlEwWGxqQnVkelpreQ?oc=5",
+   "source": "PrimeXBT",
+   "type": "news",
+   "published": "2026-12-07T07:02:21+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "USD"
+   ]
+  },
+  {
+   "title": "UK Regulators Publish 18-Point Roadmap to Move Tokenized Securities Out of Sandbox",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY19uSlpDVnllaHZoOTJ1Mmh4UzNZSDZHTTFoS1BrdmFtQ0h1TXQtcklubVFDMTJ0Tlh3T3Vub2UxZ2d2Sjl0N2Nrck1CUFVibnpTOW1zQmpUSkNIWFBTTW9FOVVkQm1UazAyVll3TnZBNUlYM2Fva05BTkdHQ0Z6TEVxcVlXTGE2T1A4dm1JNmk3ZWtQM3N2M084MndMRWRLRUhWTzRyZGZfRkU?oc=5",
+   "source": "PrimeXBT",
+   "type": "news",
+   "published": "2026-12-07T07:02:20+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "RWA"
+   ]
+  },
+  {
+   "title": "Bitcoin Faces Fed Rate Decision and CPI Data After Brutal Week for Crypto",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVjUzTjJCMEtCNVZNZXUzQjU4MkF5WXJ4eGE1NzNYOXFBVE43X09GRkpfMlhPVXptcTJHS3g2alZZMk9MdHpONTdJM2R3d0hoOF9PN0VEV0wyc25leE1oblVtTWRqRWdwTFBfUklFeThYMHRZMDVFLWtGM1RCMm1LZkZ1NVQ5YTYtajlrM1BhVklPeXl1X1plaHhXS2dxWG5vWVE?oc=5",
+   "source": "PrimeXBT",
+   "type": "news",
+   "published": "2026-12-07T07:02:19+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin\u2019s 4-Year Cycle Looks Intact: How Low Could BTC Go Next?",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JY3JFVVIxY095UTNYSmQ1amNFcXh6MHI1VjJETjVYM1JyeFo5czB1X2lPeXZ3TllWUEROS0NtZDNsaGZhTkx1b19PNkFLVTUzR1RRQlF1WVRJTWRCRlZ2YmlHNjA3UTI2QXgyQWF5Yw?oc=5",
+   "source": "BeInCrypto",
+   "type": "news",
+   "published": "2026-12-07T07:00:00+00:00",
+   "first_seen": "2026-12-06T12:00:05.858027+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Robert Kiyosaki Cites a Bitcoin Purchase Price Market Data Does Not Support",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wUWFWb3A3cHpkcm1Ba1BhdHZKU3NNZWpXckFhZGUxMEk3Umo2VkpqNmpFSUt3THBWVnhYcGMwR2hkbF8wVFh3ZFJtaHU5Q0lwQWg0VGNTai1ZbHJYSDlGTW16TmZsTzZmdm4yb1JHcWRDLTNnSVE?oc=5",
+   "source": "BeInCrypto",
    "type": "news",
    "published": "2026-12-07T07:00:00+00:00",
    "first_seen": "2026-12-07T07:14:05.317119+00:00",
    "topics": [
-    "Ethereum",
-    "Buterin"
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Elon Musk Agrees Bitcoin is \u2018Extremely Safe\u2019 From Quantum and AI Encryption Risk",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PWUlHVjRwbWlzRmYycFIydUF3bEc2Rnh5U2lDcmVSSmEyend6eUtXR1AyeW9mcl9iMHlKazhXUEh3ZmtLSFNPcmt0bE5QOHlKQndvdVhmVlVVdUMxS3M1Uml1NVM5ZVJ3WGZ0TWxsckYzZFNTTlp4TA?oc=5",
+   "source": "BeInCrypto",
+   "type": "news",
+   "published": "2026-12-07T07:00:00+00:00",
+   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Stablecoins or Greenbacks? Two Answers to the Debt Threat",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbFJUYThKdzl6V2R4eXZBNTlxOFhIdTRkS05vMnYtdmpaTm5ReVNCNHpTQ09RY1ZZRklwNjc0d1JsSGhGYmZnZWoyR0RLWFpWSDVPaUVXekdkcmdEVF9UVFNLbTdhMkl0aVNjdkRDblg4SEI3c0t6eEJfZnBDalpVT0xaMVpSS1pzMEY4cDd6VDNQVlpMYXBPcTFtbGJNQQ?oc=5",
+   "source": "CounterPunch.org",
+   "type": "news",
+   "published": "2026-12-07T06:59:12+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Stablecoin"
    ]
   },
   {
@@ -224,27 +1197,26 @@
    ]
   },
   {
-   "title": "BTC, ETH, XRP, DOGE Rebound: Vitalik Buterin Says Cryptography Will Survive AI \u2014 Citrini Eyes A Y2K Hardware Play",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNV1VPU1Nib2JkY05UdXNMMjhMNnRTS0UzNk5QZkZBdllqR3A3MTRTUXQ4LW9tSXFHUndNOGNHQ0JjRlJoQ19laGszbG5DOWV5RUgzMVIxT2RabDdNcGpMNXI1cV9fV2lGd0Q0LThuQXRkSE9zemlhR0FpSm1sUWZfU0dRZUk4V2hod0hQWEVIbGkyM1R6U0ZGaHVCdDRuX0p2SUVleFJpR2s1QnJWbl9hSHBFTU1iNWRqUDFNd0h3ZzFZb2Q1bllYU2pyMkhqWGI5YkdKS2lqdWZHQk9ncXRyZnpfbU55SFRvS05DRmFGaEhacHJ4UVNLOEJuMy0?oc=5",
-   "source": "TradingView",
+   "title": "World Friendship Cash (WFCA) - $0.0056",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lQ0Y1OEE0VWtmbWo2RVV3a21GTXJCWFpXRlpOSlUxQTk4MS1PSlozQV9IVXFSY1VVRU9QdnJYVHliOElIYzQ0THg4WmotOWVYblFIaS01cFI5QTM4YVE?oc=5",
+   "source": "Bleap",
    "type": "news",
-   "published": "2026-12-07T06:47:00+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "published": "2026-12-07T06:51:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
    "topics": [
-    "Ethereum",
-    "Bitcoin",
-    "Buterin"
+    "Cash"
    ]
   },
   {
-   "title": "AZTEC Token Jumps More Than 40% After Vitalik Buterin Remarks",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xWDA5NHBYRmxiOUJQYTd3anhpRkJLNW9XZ0tDSmc2ZXozdnBrNEtXZktRZTlNTlJNRkJXendXMFlmcEJuRlpsQ3o0Y3hNNDBOY1BnMjcxSGE1UQ?oc=5",
-   "source": "www.tokenpost.com",
+   "title": "BTC, ETH, XRP, DOGE Rebound: Vitalik Buterin Says Cryptography Will Survive AI \u2014 Citrini Eyes A Y2K Hardware Play",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQ0lvSVhMWXEybWo2ODBhRlNYbkVnRFhsTUJUQ1NSOHJNQlU1SzU2N2hyaTlqbTZSbVdmT3U0dTlHSU9NZWdBY2w2Rml2Sm56eUlnUTVEaUhTN1ZKblFzTVBPa0RLb1Exc0p2elFHOXVRQW1KSVZKTno0WllWamRrOThlY1pwVk5LYTNMY0NIa1NldU4ycVhsQmM5TlpuRVJNNUVTZW5SdlVQZDY1ckFzWlZjNWhxWTZBOFRraWVBOGRkcDZfZl9lMVhBZzdpT3JDbXItSDJ4WVBRVWV5NzhGWG5oQ3FMY0M2am5CSTdNbUs0eTRu?oc=5",
+   "source": "Stocktwits",
    "type": "news",
-   "published": "2026-12-07T06:46:25+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "published": "2026-12-07T06:48:44+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
    "topics": [
     "Ethereum",
+    "Bitcoin",
     "Buterin"
    ]
   },
@@ -261,13 +1233,26 @@
    ]
   },
   {
-   "title": "Bitcoin rebounds 9% to $47,900 as quantum computing fears ease",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ1ZyYTY4M21DV0F3Zm13MENFcC1GZ2RMVUVDR0Q1QTNpdnQtc1AxX28yeWJOT3RyQU0tZHk4MkFjbDVXemI4VnJIVEYtd0NBclZlSVh5dG4zMWN5TkN3cTU2TlpjWG5ySUlFeFpJdmp2T0IzdTB4dmwwQ3J1Z09NWHU5a1U1b1FWTGQ5cTIyTUJtU0wwTXdDNEo0RkcxQQ?oc=5",
-   "source": "Anadolu Ajans\u0131",
+   "title": "Why Is Bitcoin Cash Down? BCH Against Its Record Close",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV1I1dWdic1ROTzJTMzgwdnk5emhfUWZyZmhvOFBLaG84bGdjY1FyeERKUllmRFlSSHBuX19sOFV1TXNYTm5aYUlBeEN1TFRrY19zNldIak5xN25tN0VfYlRfdGZDajB2YmlHekEzbE9Vb3pPOF8tLUFPX3BsSWxXS2J4ZF8?oc=5",
+   "source": "Phemex",
    "type": "news",
-   "published": "2026-12-07T06:43:06+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "published": "2026-12-07T06:44:56+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
    "topics": [
+    "Bitcoin",
+    "Cash"
+   ]
+  },
+  {
+   "title": "Ethereum ETFs Outrun Bitcoin in a Record 10-Week Run of Outflows",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMzlzQkJZcG51SGkxcVJ6dXJUUEJld184QktCYU9yYkdIdVBNVjhVQTJzcERERUFqTmwza21Ud3BwZVJpdGt3MGRkd3BHZVJyNjhJbnlpTlFlakE5WFU1RDRQSFZVWVQ4ZUpET1NDdDNPeDNtRF9XbnZHV1o0X0JxVy1ENDh0UzZBWDhhXzdDeUN6RWtUX1ZycU1sbmlyNG9ybUE?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-12-07T06:43:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Ethereum",
     "Bitcoin"
    ]
   },
@@ -307,22 +1292,35 @@
    ]
   },
   {
+   "title": "Vitalik Buterin Warns AI Could Erode Cryptographic Safety Margins In 2026",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMU5yaEZYcUh4cUFWcC01RFBncjBZUlJjamNBQXF6WVUzZ0daak0tSnUzRno2dURxZHRWV1dkNmhIbGo2U2hkZlZ6ZkxEbGN1eFVMNjVrWU1rdFhSYm5YZVRuZ1dUMGRYeHdRSVI1Q0cxd205cENNWnZ1eGxKYUdDQzJwTzNCMklOU2V1YTZvMnJSZ3h2NXBBZGlNZThJTkJIUWJJMFRla1RFenY3XzBYS1lNMA?oc=5",
+   "source": "OneBullEx",
+   "type": "news",
+   "published": "2026-12-07T06:33:09+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Ethereum",
+    "Buterin"
+   ]
+  },
+  {
+   "title": "Circle CEO Jeremy Allaire Confirms GENIUS Act 1:1 Reserve Mandate For Payment Stablecoins",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOXczZkw3X2p0QkM5eV84ZkN2cUtvR2dSQ0dXN1BDM2c0RUI5OFphQUwwWXBzUUVMdVlOd0U2c0djVE9nRjI4Z0NQTXpBeGJEejh5aWJnQWtfbkg2dW9abUt6eUJjRUNTc2F4eTVGbFQ4ZnNEdDZHLWk2NndpWlJ0VDJKQ3ptakNuWnJOVDZ0TTQ4dXJmMGh5QVR0bjc4UlBvU1VKVmFFZURNRkRBOVBsMDhBVXFMU2o0OW9STEdraHRyQm5zSHZuZw?oc=5",
+   "source": "OneBullEx",
+   "type": "news",
+   "published": "2026-12-07T06:33:09+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Stablecoin",
+    "Act"
+   ]
+  },
+  {
    "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
    "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
    "source": "The Block",
    "type": "news",
    "published": "2026-12-07T06:11:51+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Bitcoin Rebounds Above $46,000 as Encryption Fears Ease",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMGxRU0c5eVZHczFSNTlhX3ZoYVJCN2JUZkc3ZlJ3X3VRRjJRUHYtV1Q2VnQzNGFmUGt4dmcwbC1rU2hLMS0xVWEybzM5YjAtYmY4U1FiVENRaWNRYlFHck9hUW1wZXluWG9lcTM2ZWFoWGtQeERwRnBYODdQQXNJaHNSbVZpVFBTWjVteTlrSkY4Ums?oc=5",
-   "source": "Dawan Africa",
-   "type": "news",
-   "published": "2026-12-07T06:10:55+00:00",
    "first_seen": "2026-12-07T07:14:05.317119+00:00",
    "topics": [
     "Bitcoin"
@@ -351,29 +1349,6 @@
    ]
   },
   {
-   "title": "Ethereum ETFs Outrun Bitcoin in a Record 10-Week Run of Outflows",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uWUNYUndEeS1lWE1Rd19CZnEtU2l6ZG5tMlZkZm1IZmRTRFdOVDFHalVZSktaTFNfQzV3NmxHaDZMY3BkcHphMUdtT0xHcHQxV0kyU3RQVUpSWk1UU3FJcWtQMk11ZzJDR0V6NzBqX1R6eUotNUE?oc=5",
-   "source": "BeInCrypto",
-   "type": "news",
-   "published": "2026-12-07T06:00:00+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Ethereum",
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Dormant Bitcoin Is Waking Up, but Only 9.7% Has Reached Exchanges",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiTnR1cnBNVm5OS1BDT195bWtxbFphNWE1WG1haVVVNzZhazVvMnlNYVF0NHQtU0JqMkx5blhickkyWm50SHNtd3BNU3VWVV9sWjU3NVB2SDNoTDVPZUduUkwtaG9CTVh3Q3dV?oc=5",
-   "source": "BeInCrypto",
-   "type": "news",
-   "published": "2026-12-07T06:00:00+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
    "title": "Hanwha bets on Abu Dhabi for digital finance, stablecoins and tokenized assets",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZnluVk5vdTQ2TC16VUM1VVVfN3M3Wk9IY0lLeXVjYkJWa3J6SHNZNU0yVjFMdndGRW9pWHJiQ0VBcDBRaEdJOUJlWWwwWXJ5dnFaRjZQNUtsX2hpTWhvWDdiOGVjNGdpaHNOUXhHWFdWa0xRMF9TdzV0bXRzRjlYaUF4MWlDQTdiZkxvU2pCZmNuTVRNN3JFTFpNMjNGdUlzSFJKMHBjcnFXb0kyRTlOSHY4YlRXVnZHYVJFeUpocEp2dWd6UVp0ZmtB?oc=5",
    "source": "Korea JoongAng Daily",
@@ -398,17 +1373,6 @@
    ]
   },
   {
-   "title": "MiCA for Non-EU Companies Paid in Euro Stablecoins",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWl2TEtYYngySnZ2Q1dibWI1VHNRNFpsUG1YMFRnakZCRWR6MVI1LV9LSmdCZ3k3RHVIZ3c3TGxuMVAyZURsRFBudFZKQzY1VU95VGZ5Ujc0Ni1QbmNjX2Q4UjFxZmtjb1UzM2VYdnl3bHQ0WXQ3a1NkQmtaRlJSc3dEZ2c?oc=5",
-   "source": "OneSafe",
-   "type": "news",
-   "published": "2026-12-07T05:50:51+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Stablecoin"
-   ]
-  },
-  {
    "title": "NCUA GENIUS Act Final Rule Hits White House Review",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PUmZjb0tKblhhVW1taElzNUIzcWhCVGFaUGlXYjVWTTdBWnhLN21CR0Rkb3RJS0RaX1VUdWlGamk3RW9ZNTdHdWlYUV9wY3FUdWJaM1h1RDVJTklWNUwyT3NSSnBSaDUzcFZFcm95bGZIWmg3N1ctelJR?oc=5",
    "source": "OneSafe",
@@ -418,39 +1382,6 @@
    "topics": [
     "Stablecoin",
     "Act"
-   ]
-  },
-  {
-   "title": "Michael Saylor Says Bitcoin Is \u2018Secure\u2019 From Quantum Threats For Now Even As Coinbase\u2019s Brian Armstrong Says Companies That Upgrade Fastest Will Win",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQWdVdTRYcE92VXBMOGxuMzNjMHlXQjJxdF8wT2Z3c1VvR2h6d0hBSHFDdzlkdmpHSzREeExWd0pVam9Uc1huVzYycVVOb3ZKb05WNW5GUHh0aUdqRkhsUTRiNGMwUE9MNlJsVmRxWS1PMlJTdjBBRnBuUXdoTGl2TDZwb2V6bzM1ZERUdnhGby1JcXZLM1h4RlgwUTBjMk1O?oc=5",
-   "source": "Yahoo Finance",
-   "type": "news",
-   "published": "2026-12-07T05:49:00+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Ethereum to conduct 65,536-validator test for quantum-resistant security",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMS1hTmNxaVpCazh1eTRUVTdGV3UyamR4R0lUSVF4VkdtUml1VHl4Y01jZl9lUGJBYTc2WlYyY1ZMWXFiZzAxOUFaX2s3YnVGWGlEeFA4RzRhcE9NVVAyNURRX050ekszUkNydFhOSmVYX0hVMUhmcTdjcmpNMC10aENtLWFEUFJPQU94aU9Cb2wxekVuYkp2LXdybVlGQXV4?oc=5",
-   "source": "Crypto Briefing",
-   "type": "news",
-   "published": "2026-12-07T05:42:31+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Ethereum"
-   ]
-  },
-  {
-   "title": "Bitcoin\u2019s Rebound Remains Fragile as Traders Assess AI Risks",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlE4TlZLNGxPZ19vc0pkSWtDQUJZaUl2aFVvZHhIQWhvVkJ3TjFlOUxMclJsakh3OUZMZmVMUTJwM1JMMm1LdEl5djQtRlVDN1Z6NmNMUGswV29lX0JTMkRtWmtVN2M1MUdMTEZ6bUYxSmdRZDNzUkxEZHpza1Z5aTZVY1FraFVWREwzMEtBemVrQTZxek5SOWpxSTZ3OFRlS3V1ai1uY2RKMk1ENUh5Sw?oc=5",
-   "source": "Bloomberg.com",
-   "type": "news",
-   "published": "2026-12-07T05:34:00+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Bitcoin"
    ]
   },
   {
@@ -466,17 +1397,6 @@
    ]
   },
   {
-   "title": "Bitcoin forecast: quantum computing fears drag BTC to $50,000",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpBcGlyTU9mWDlLX3JHa09lcWVFRzd3YVU?oc=5",
-   "source": "StoneX",
-   "type": "news",
-   "published": "2026-12-07T05:29:58+00:00",
-   "first_seen": "2026-12-04T17:00:05.898055+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
    "title": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUVluMnIxakk2YnBPejQwZGhpTlJxMzNPTVVnTnRwQ2Jzdzd2dVp4cGlmZFNTYkVnaVNXTmhHT1FMLXc3UVYtTkpkRUNNc1lyTXhpMTYxbG94dXltQnF3ZTJFZHItM3lIbmkzcXdybENsM1JiUFhVM3pOMTZYdFhFMHpEbXpxRjV4ZE5GbXBGRUU5SzIzSXJjcFFZLUxGNnRQbFJvRmxHT01UbkVPTFZicFhFNE53QQ?oc=5",
    "source": "CoinDesk",
@@ -485,6 +1405,18 @@
    "first_seen": "2026-12-07T07:14:05.317119+00:00",
    "topics": [
     "Bitcoin"
+   ]
+  },
+  {
+   "title": "Vitalik Buterin Says Rumors Point to Weakened Elliptic Curves",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdHg5UVpTanVjR3lsN1locWpvQ2hkSWVBdXY3YVRYbjgwRnBLUjgzMVFCWDY0bjU3WFRfaWFXdWR5eGl6OVRuMmZhbGFLcndzMkNvNlQ5Y3Z5NWRxYkJTaVNDbnlMbV9Mc29RNXJ5UW5lQnBZVThLc3I0YVlwQjY1WnNHTmZ4NElXTERr?oc=5",
+   "source": "CoinMarketCap",
+   "type": "news",
+   "published": "2026-12-07T05:23:59+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Ethereum",
+    "Buterin"
    ]
   },
   {
@@ -500,50 +1432,26 @@
    ]
   },
   {
-   "title": "Vitalik Buterin Says AI May Weaken Some Cryptographic Systems",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EVEo3TDJaRFdXakkwZEM4bnk0WEYxTDRfdU1sQ001T3pFdTc1NUw2LWpiLVo0Q0tVcTFteFAtRG1xTmNQbUc0bHFVWEFYVjdMbGV1eUlSTTlSZkU?oc=5",
-   "source": "www.tokenpost.com",
+   "title": "Morph launches white label stablecoin powered digital marketplace on Bitget Wallet",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMko5Si01SnhhQnRqSGZWektsTjBLU2dhLWVIMFFqRWI2cmNWcnN1OG1kQmtrVmtOUXVsN3l0M1VsUW9CbVU0ZnFzdGphU1dQbTBoNXZJaUE4ZGcxcmNjX3JJdzVtSzJpMzk2ZU8yTjFGOXpqX0F0WmtBdWY5cGphc2kxTlY4aUZ1NFZHQzR0ekhzbmVBZm1oRjlRQ0dIRENlT3Qtdlp5VXkyTTB0ejhZeGRxSXdWTFMzTW9vVEVYc05PZThMdmZxd3gyTEFNdw?oc=5",
+   "source": "Retail Technology Innovation Hub",
    "type": "news",
-   "published": "2026-12-07T05:21:46+00:00",
+   "published": "2026-12-07T05:22:48+00:00",
    "first_seen": "2026-12-07T07:14:05.317119+00:00",
    "topics": [
-    "Ethereum",
-    "Buterin"
+    "Stablecoin"
    ]
   },
   {
    "title": "Vitalik Buterin Says AI Cryptography \u2018Doomsday\u2019 Would Be One-Time Event",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44eWJVNS13alJ6bkY0bWx2dHg3NVZNRDktOFhaSE5RUHprbzRRMktHOVAtNHlXQzUwdTdEZ2VVOUs3UkVOcVZxUWdXOENtZWRwekROTlFvZjZnLUE?oc=5",
-   "source": "www.tokenpost.com",
+   "source": "TOKENPOST",
    "type": "news",
    "published": "2026-12-07T05:19:00+00:00",
    "first_seen": "2026-12-07T07:14:05.317119+00:00",
    "topics": [
     "Ethereum",
     "Buterin"
-   ]
-  },
-  {
-   "title": "Vitalik Buterin Says AI Math Combines Known Blocks With Diminishing Gains",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ocEhqd1hPZHlmQjNCcy0xeHZhX0x4Sk5JYWdPdUU3WFY4N1hkbkhVbGRtWVY4QTV2V3F3Y1BCMmFWckhiZ1RfS2YxX01LdlJwNzVScE1rN2FORWM?oc=5",
-   "source": "www.tokenpost.com",
-   "type": "news",
-   "published": "2026-12-07T05:16:40+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Ethereum",
-    "Buterin"
-   ]
-  },
-  {
-   "title": "Morph launches white label stablecoin powered digital marketplace on Bitget Wallet",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMko5Si01SnhhQnRqSGZWektsTjBLU2dhLWVIMFFqRWI2cmNWcnN1OG1kQmtrVmtOUXVsN3l0M1VsUW9CbVU0ZnFzdGphU1dQbTBoNXZJaUE4ZGcxcmNjX3JJdzVtSzJpMzk2ZU8yTjFGOXpqX0F0WmtBdWY5cGphc2kxTlY4aUZ1NFZHQzR0ekhzbmVBZm1oRjlRQ0dIRENlT3Qtdlp5VXkyTTB0ejhZeGRxSXdWTFMzTW9vVEVYc05PZThMdmZxd3gyTEFNdw?oc=5",
-   "source": "Retail Technology Innovation Hub",
-   "type": "news",
-   "published": "2026-12-07T05:15:10+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Stablecoin"
    ]
   },
   {
@@ -565,31 +1473,7 @@
    "published": "2026-12-07T04:51:12+00:00",
    "first_seen": "2026-12-07T07:14:05.317119+00:00",
    "topics": [
-    "Bitcoin",
-    "Trump Media"
-   ]
-  },
-  {
-   "title": "Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to encryption",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5",
-   "source": "Reuters",
-   "type": "news",
-   "published": "2026-12-07T04:50:03+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
     "Bitcoin"
-   ]
-  },
-  {
-   "title": "Vitalik Buterin Says Ethereum (ETH) Validator Cryptography BLS12-381 Is No Longer Comfortably Safe",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ETEpVRFZiWHFlZ3M5TXdrT2Q1d2FCN3hXYWYyQ0xXRFhYUk1sendWTkV2WlRCcFJ1R1NYbzZmVnl0LTJnWmN3LVpfa0UxQ3lvb2NUdG44ZlBqQQ?oc=5",
-   "source": "Cryptonews.net",
-   "type": "news",
-   "published": "2026-12-07T04:44:13+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Ethereum",
-    "Buterin"
    ]
   },
   {
@@ -604,25 +1488,49 @@
    ]
   },
   {
-   "title": "Binance Moves 340,525 BTC to Fresh Addresses as Security Measures Ramp Up Fast",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUlNBOFZYaUFGaXBRTzI3MkExTHJsdS14THpIZjhuOHZMV1Z5cUJVbC1iNTh1TU83TF9XUUZmMDBjSjE4TWdGY2ZmUzJMRkVjanJibERid1RReDF0Wnk2TkhjdGN0YXItWFlfT2F6ZzhLZElvWG5wV1lDYUVGOHdPTWFkQmotZTNDM3E4U0FnX0w3VzlI?oc=5",
-   "source": "Yahoo Finance",
+   "title": "Vitalik Buterin Says Ethereum (ETH) Validator Cryptography BLS12-381 Is No Longer Comfortably Safe",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ETEpVRFZiWHFlZ3M5TXdrT2Q1d2FCN3hXYWYyQ0xXRFhYUk1sendWTkV2WlRCcFJ1R1NYbzZmVnl0LTJnWmN3LVpfa0UxQ3lvb2NUdG44ZlBqQQ?oc=5",
+   "source": "Cryptonews.net",
    "type": "news",
-   "published": "2026-12-07T04:28:00+00:00",
+   "published": "2026-12-07T04:30:00+00:00",
    "first_seen": "2026-12-07T07:14:05.317119+00:00",
    "topics": [
-    "Bitcoin"
+    "Ethereum",
+    "Buterin"
    ]
   },
   {
-   "title": "Bitcoin Options Still Favor Downside Protection Near $47,000",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbm1aNzMwdEtVNzRoWjVGQVlpdkJDZUNvcTVmSmV4empWSDF2dGpHS0dzeE90X1o0NE5wLWNPUFNOTmY2V3VVZmlXQWNOTWlMSWdnWFVJUG5kSjBCdFAwRElRWUY5QkVuNE8xM2hsaVBrMkpoY1c1cnlzX2RjeGZwLW9HNWVLQmdzRGpnVlo3ZDdDM1UwZ0V1Qzh2LVBlZi1NbkM5eWgtZnlMQ05wYjdMOHRyOGgyTkx0?oc=5",
-   "source": "TradingView",
+   "title": "Tornado Cash (TORN) - $2.56",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5d1RnOG1pNUFtZmlRblphclU5VWlKRU5EMGR1TkZ5ZHZhQk95LXV6NGFFTmxzX1Q2alZmV2FfU2NOT3FBSkk5U1k5SlR0T3VjeTFDbzd0Q1lGRm1ySlE?oc=5",
+   "source": "Bleap",
    "type": "news",
-   "published": "2026-12-07T04:17:00+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "published": "2026-12-07T04:30:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
    "topics": [
-    "Bitcoin"
+    "Cash"
+   ]
+  },
+  {
+   "title": "Umia price today, UMIA to USD live price, marketcap and chart",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fa095ME9fSG9TaF80WXgyU1hRS3lINXpNTzVuRXE3OHRPRWsxa0ZLZHFiMW85RTBGZnBTNVJNQ2tmcTRLOE9zbWpBc21YYndlRGdhbw?oc=5",
+   "source": "CoinMarketCap",
+   "type": "news",
+   "published": "2026-12-07T04:29:53+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "USD"
+   ]
+  },
+  {
+   "title": "Ethereum Foundation Says BN254 Is Insecure; Tornado Cash Users Told to Withdraw",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUmp4M202bjZ0ald2UnFCTGhyZEFRNWhyM0F5dXpLVTlTczZCdTdzRUxPR1lFZzQ0Z0ZVZWVNMXVrc3ZsRzloQlVBdFVLbmE0QlJCM0pUZ1AtR19abnNyaWZ4N3lScFJDR0Zoei0yVThNSDA1TkUwTUV5OTZBbjd6TDBlMXMzM2pTRHZUVHB2T043QQ?oc=5",
+   "source": "Briefs Finance",
+   "type": "news",
+   "published": "2026-12-07T04:15:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Ethereum",
+    "Cash"
    ]
   },
   {
@@ -661,19 +1569,7 @@
    ]
   },
   {
-   "title": "Active yield and $30 bonds: How tokenized RWAs are outgrowing static stablecoins",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rQXZ6V0I0d05RU2FuZ3pfNU8tS2FfV1gzWDduUkxJMjVjRXJ3UUtHeTVZdGJmRU04NjM5dzFOMXp3MFQzUEhDZEw1Zk9RRjBYWktWQ0dsOE0?oc=5",
-   "source": "Cryptonews.net",
-   "type": "news",
-   "published": "2026-12-07T04:07:30+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Stablecoin",
-    "RWA"
-   ]
-  },
-  {
-   "title": "REALITY CHECK | Ethereum FoundationUrges Tornado Cash Users to Withdraw Funds",
+   "title": "REALITY CHECK | Ethereum Foundation Warns Tornado Cash Users to Withdraw Funds",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3OHhoeVBCbFZsMkgwbHdTTUJsOXE1d0tRbmZnR1NzNWJYaGhTZTBuV00zcUFjbVozaDE3N1A0djFlVmNqMk9RYVNPWWZnb2ZnUTlSdlhYSnJlSi16QkxVY1RPYXNLWUNhTTF6TEF2VHNpT3lySEg4RDd2Y2Qwdw?oc=5",
    "source": "BitKE",
    "type": "news",
@@ -682,6 +1578,18 @@
    "topics": [
     "Ethereum",
     "Cash"
+   ]
+  },
+  {
+   "title": "Active yield and $30 bonds: How tokenized RWAs are outgrowing static stablecoins",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rQXZ6V0I0d05RU2FuZ3pfNU8tS2FfV1gzWDduUkxJMjVjRXJ3UUtHeTVZdGJmRU04NjM5dzFOMXp3MFQzUEhDZEw1Zk9RRjBYWktWQ0dsOE0?oc=5",
+   "source": "Cryptonews.net",
+   "type": "news",
+   "published": "2026-12-07T03:59:44+00:00",
+   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "topics": [
+    "Stablecoin",
+    "RWA"
    ]
   },
   {
@@ -707,7 +1615,7 @@
    ]
   },
   {
-   "title": "OpenAI, Anthropic Move to Post-Quantum by 2027",
+   "title": "OpenAI and Anthropic Move up Post-quantum Cryptography Timetable to 2027",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc3FBMjVFWnRfdER6d0FBY2ZHZDdQRFBGWU80X1EwLTR1Y3dyUFM3aXhiZmlPaVdiT0VXVUNkaVJ1T2ZrZmtJWnpKclhHSzV5SFEybmV5dFR6MmJSSGVwU0I0akNhQlBwbTI4a3lqRTVDd2F3dXZTZGo1ejE3ajFRMmlnVHVQYnBBSXZ5QUpnR2pBQQ?oc=5",
    "source": "Briefs Finance",
    "type": "news",
@@ -741,6 +1649,29 @@
    ]
   },
   {
+   "title": "Bitcoin Options Still Favor Downside Protection Near $47,000",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfa00zOGpxemoyN3VPYUVYQ2pqV1dhbEF6Tm9jNVZWSTJTd3NObTRrUlVyRjd4QnJFdUNSNXNOSTRXUVZfd181ZXp1LXBidHNOQnZSN2J3endBbUtSM28yQ3ZnenAtSzhLNU1vRFJXWUdxWDVUMGEzX3dpZVVSQQ?oc=5",
+   "source": "CryptoRank",
+   "type": "news",
+   "published": "2026-12-07T03:32:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Vitalik Buterin Sees Hope for Crypto Security Against AI, With One Elliptic Curve Catch",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92enRZcmo0U2xmQVo5Z2ZQUl92UXVpZ0RDWXY4d2k4ek5vc1hCNXBlSDhZT3NrU1ZRdXNGcXVCWmoxNEttUHZRUzJ3dm9LOHZVZlhsb19QYU9ISS1XT2o4WXlDNUowb3NnZ2o2b3F4V1FhS0o0NkFqZFNNY25Sdw?oc=5",
+   "source": "BeInCrypto",
+   "type": "news",
+   "published": "2026-12-07T03:29:04+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Ethereum",
+    "Buterin"
+   ]
+  },
+  {
    "title": "Why the Ethereum Foundation Wants $490 Million Out of Tornado Cash",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSSGQ3YXNtNmpUdFpfcERXZ0YydzRRN1JJbUUtWHpxd0R4eUtCbmhzb0JPRTlxWFZkVE1vb1h4RjJzc19Zdk5PUnhGdGl5RDJ3MGs2NnZxOVZqejR1a0VZS0ktWjRzVmVmaVNIWFMxVXVBYm5NVkF5SA?oc=5",
    "source": "BeInCrypto",
@@ -753,69 +1684,36 @@
    ]
   },
   {
-   "title": "Harvard Dropped the AI Bomb in November, and Bitcoin Just Paid the Price",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZXVicmVfN2dmM3pra2EzRFhQN1R1cEk3aHZCaUphMzZ2UVRXVnlwalJONzlVOEhEOWZOT3hZQjRiR0VGQ3dzS1VYRThfT2VNSlF2VXpHeGpud2tDdmNzNGk2a01zeFhhdmRyd1Q1TkJHekd1a3N5aUN6R1dyc01QOS1YVVNHWE84Um50LXVEQ3JhcHRGaWtzYVlMMXNMUQ?oc=5",
-   "source": "Yahoo Finance",
+   "title": "RoboStack USD (ROBOT-USD) Seasonal returns chart",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BS2ItM0tOT1RlbC11ZzZfbkstcEtLaUVKSS1wb2J3NWdPZk5vVzlNU2NWbzdXbkpkSUpOWUNlS1Y2NGh4S1FseVRvNTZFVGpUY2h6cTRBM2pNbi1HSGYtZFRWOWFaSzZP?oc=5",
+   "source": "Yahoo Finance UK",
    "type": "news",
-   "published": "2026-12-07T03:29:00+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "published": "2026-12-07T03:16:18+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
    "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Robert Kiyosaki Cites a Bitcoin Purchase Price Market Data Does Not Support",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wUWFWb3A3cHpkcm1Ba1BhdHZKU3NNZWpXckFhZGUxMEk3Umo2VkpqNmpFSUt3THBWVnhYcGMwR2hkbF8wVFh3ZFJtaHU5Q0lwQWg0VGNTai1ZbHJYSDlGTW16TmZsTzZmdm4yb1JHcWRDLTNnSVE?oc=5",
-   "source": "BeInCrypto",
-   "type": "news",
-   "published": "2026-12-07T03:27:11+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Elon Musk Agrees Bitcoin is \u2018Extremely Safe\u2019 From Quantum and AI Encryption Risk",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PWUlHVjRwbWlzRmYycFIydUF3bEc2Rnh5U2lDcmVSSmEyend6eUtXR1AyeW9mcl9iMHlKazhXUEh3ZmtLSFNPcmt0bE5QOHlKQndvdVhmVlVVdUMxS3M1Uml1NVM5ZVJ3WGZ0TWxsckYzZFNTTlp4TA?oc=5",
-   "source": "BeInCrypto",
-   "type": "news",
-   "published": "2026-12-07T03:27:11+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Satoshi Wallet Moves 50 BTC From 2009: Is It Really Him?",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BMi1rSnluOUxzYkl4akY4dTFsRV9LTFBDV1JYdjlHaWlwMkVPdWpIMFFkTk1IR29mMUtzcXZad3hob0RhUXdkTHVVSmMzV1hHTmFGSHpGRHJ4NGNsa0N3UmhackdRSjRjak5F?oc=5",
-   "source": "BeInCrypto",
-   "type": "news",
-   "published": "2026-12-07T03:27:11+00:00",
-   "first_seen": "2026-12-06T07:00:05.462092+00:00",
-   "topics": [
-    "Bitcoin"
+    "USD"
    ]
   },
   {
    "title": "Even Peter Schiff Says Bitcoin Slump Is Not a Crisis",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQnMzSzlMRkc4RmNjcmpsMTkyd1RYcFpNTXJHRXJmZ1h1U01QT28tOXM5OHROQnlUa2prS09sRnRRVUUtQUF6Rm9INkJ0SGhEbWxqeGh2T1lSSm52dUxRa2lvQ3hHVk5qa3pMLTBPNTFvQVY5c3RiXzJpNnBlQ3o0NTB0QnRkaTFITVIxODY3MDJUd0NteFdPWTFqRQ?oc=5",
-   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hbHktUUdROFZ6SndSOTlzZWltMzdQWlRvLWJWNmNGZ1JzRXFHYUtwaXlwNTBVYXI1blNjZFdEMldaLXoydnZSenVGN1R2TzgwRTJtZnB6RE8wdjZXcGp2RUJYNFZ4anpK?oc=5",
+   "source": "BeInCrypto",
    "type": "news",
    "published": "2026-12-07T03:15:00+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
    "topics": [
     "Bitcoin"
    ]
   },
   {
-   "title": "3 US Economic Events That Could Make or Break Bitcoin's Bounce This Week",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5XWUtlXzdyUF9qRmNMbjVjc0Fjdl8tQVlRQVNwR0pyV3hHZVFqSncyMVFZLVF1bDNRSFVNUGZ2UE5WOTVPQ05aSkEzU3NxOC1BNWhhX2lsd3ZOY08tMnkwRV93Qy04SzNubWFTVUhGLVd5R2RrVzNhag?oc=5",
-   "source": "BeInCrypto",
+   "title": "South Korea's Digital Asset Act Stalls Over 20% Cap on Exchange Stakes; Subcommittee Hearing on the 8th Also Uncertain",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BeERsZWFEUHB6M0lFRXF6dWV1YkU5VS1WUU5WMXUwVGdpRnJYTVZGeFNncnluOHZlY3pqanJ5RHBpdzNxN1FDbzVybmNBUWNMRUk2b3pRT2Z0QUhXMzNRa2tWbFR2ME9JY3l6YWFJUU41WTFKYWc?oc=5",
+   "source": "BigGo Finance",
    "type": "news",
-   "published": "2026-12-07T03:15:00+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "published": "2026-12-07T03:05:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
    "topics": [
-    "Bitcoin"
+    "Act"
    ]
   },
   {
@@ -843,14 +1741,15 @@
    ]
   },
   {
-   "title": "OpenAI and Anthropic to everyone: Stop getting scared, these weaknesses 'are in the underlying mathematic",
-   "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPLVRseWJOOXkxckc5U0hSSFlYc3JPZUdiZC1LNTcyODZkY21BT3F3Q3VuNUtxYlhaNS1YUkJ3MGNHV25RUERZNlRkV0dpVVUtanotSjhpX3pTRVphVUt0VlBzbHhWYVF2dlM2bUhzTGFpSk0wQ3pycFc4YnhwVFN3enlwbTB1UmRjRmV0Ri1kaXBUQ21NN0l5eEl0SFNHYmhjbG1vT21fdE9FbFlEcE9BN0hZVVR2UkswOGR3elhmeXJ3S09yYmpIX1hoUTM0b3lMajd3cm1LY1dyRlA5NGh1UkZ4Wmt0THZYWDl0NlBmcE1zVGtiUnJ1VXhwN18wazVKYXpWLXZ5dlhLRmUxeVZOQUowQ1k3MW1ka2VibVNHN0ItQW5FcEsyS3hvTThISy11akhiV1ZJb3N2bGE1bEVDMzdXRi11WlF0QWx6T090MUdXTjNiaUJtMTN2NW9wbjjSAeQCQVVfeXFMTlhWTjE0Rmg4NExhb3JsOHd0ajBvbXc3VzV0VnJBUmU5RlczZkR3R19nLVZnRzBrd2dmVGJYQzZZcVpobE1OdVNUTkxWdmNKc3d4dmdJS0l2bnJSQklXRHJZalJmSjFGNE5KODBlVGtqb2c3Q2NZRlN6Vlh1Z0RIb0x6U3AyY3JqVzFDVm1jOW92ZF8zam4tZ0Z3V25NRzl4RDFhSlR4NUUxS1Z5bHFnZkFfWmNLNXVrNFhyUlhfZTRJTjNjTC15S1lzMFNTUVpaTUVzQ2JJMXZ5clRfTGRXQjFDSDhBNFJRUUFONVNZaDE3aGFmb1AtZzFNS2xQQXVCMG13SnQ3MnlDQm9Oc1dmTU9UR3dsVXp6VHZibHNXYnlfV0FkMk5lcEM5TDRYYndzbmFWcW1LREtxeV9aUjlkTWJfaTAwT1lhVGJZZzdRTDdCYlFHeDBFMmc2aXRXNFNUVzBDeUc?oc=5",
-   "source": "The Times of India",
+   "title": "NCUA sends final GENIUS Act stablecoin rule to White House for review",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ0FLNS1vMlhBbUx0aXVxVk9aY3hoeXlQS1htNGdyV1VNNWNVc0lSblNQbDZBa1ZvTWVzd1R5RzZzYTBMMFNWLXEtR3k4ZlMxR1BQUjRGTlVfV0N0UjZ5dmxBQzJpazd2a3gxRnBLc1gtN1dfYUYxaW5ycWQwb1FCUHR3?oc=5",
+   "source": "Forex Crunch",
    "type": "news",
-   "published": "2026-12-07T02:44:00+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "published": "2026-12-07T02:46:15+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
    "topics": [
-    "OpenAI"
+    "Stablecoin",
+    "Act"
    ]
   },
   {
@@ -876,12 +1775,46 @@
    ]
   },
   {
-   "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+   "title": "LOG EM DB USD-B-ACC (24677246.IR) Seasonal returns chart",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFcklwTElzSEdjRENQNEdTRlZkVWgyRVJJSjB3djNRSUJLTUg0VXJBa0JNQy1wVU1sLXRlaDRkSnVVODBuN1hSYnhoLXNoZlFVTFlwVWdzdTZ4UU5PMHZheWlWMHE1UEZGRDV3?oc=5",
+   "source": "Yahoo Finance UK",
+   "type": "news",
+   "published": "2026-12-07T02:32:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "USD"
+   ]
+  },
+  {
+   "title": "Bitcoin security fears spur push for cryptographic overhaul (BTC-USD:Cryptocurrency)",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSEh4ZmlQcUlXMVREekRXU1lPX0tzUm1UdWxDRVlISHdZYTI0NjhsQWdIZUhKSTZyNC1DRnAxUHFyV0xGSjZXV1F6RzF2Y2FCcVhFTGZ4S0QteXc3b0M3aFB0NGlDdHcwbnNPN0F5Z2F3S0xVWkE5YnRBLTRkd21vcDF6cFBwSHU5NndsLTJKTm5NMlpONmRwbXRBU3M4QQ?oc=5",
+   "source": "Seeking Alpha",
+   "type": "news",
+   "published": "2026-12-07T02:31:34+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin",
+    "USD"
+   ]
+  },
+  {
+   "title": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wYjZ1d1FtZzg4UGtMb1VUT2dNVERQM0QyeE1JMUlFdW5CY3VBZjBONkg0LVpudHNXN21zTDlROTJmZ0h0TmF2akhBVXp2MHdEY0ZCanY3RzBSN1plUXJxbkFGRXFQcGoyUzFvRHFDX21RVFIwTkHSAXtBVV95cUxPSVhyeFNKZUZ5a19Fbm90RWFkTS1CT04zcDBvTjh5YzZYZmdNNF81MHRnLWlic1M5NHpHVDdyV2JGRHJWSC1BOVFVYlpPQ1FuN0thaXVmSUhnX2ZvQkp2bGhfUDZ4MWtVOFZhbXJjXzRXeGpFLVhIdlQ3OWs?oc=5",
    "source": "CNBC",
    "type": "news",
    "published": "2026-12-07T02:30:00+00:00",
    "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Crypto Market Rebounds as Meme Sector Gains More Than 7% and BTC Breaks $46,000",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcVFmZ3FQa3VwRTZWSmloTUoydXR2WmdINjZtTjF6dkFNUW5uQjJRRk9qOWFmdHZSWEtGM2FacTd6TkR0a09QNHFWb3VrM1FBdkRwbko4eTFTVzNWUFlVTGJrNVJGZnFNdEdYNG1QSUEzeFFvMGVsNUswNnJTX0xvZllyUUlyLW01dE9wc1NPbDQtcWtIVVdYbFYxQjN6QTd1MlBVUzVYTk5LbnNBZDItZ1BQYTcwcUN4OElOWE11LWNWTHRhWF9vRVBJYWhPX0hXV28yOGYtUQ?oc=5",
+   "source": "TradingView",
+   "type": "news",
+   "published": "2026-12-07T02:22:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
    "topics": [
     "Bitcoin"
    ]
@@ -906,7 +1839,7 @@
    "first_seen": "2026-12-07T07:14:05.317119+00:00",
    "topics": [
     "Bitcoin",
-    "Trump Media"
+    "Margin Call"
    ]
   },
   {
@@ -921,25 +1854,47 @@
    ]
   },
   {
-   "title": "SoftBank Credit Risk Climbs to Highest Since 2009 Amid OpenAI Concerns",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaXZfR3lXb1ZLS3oyTGtiU0R3anFhYzZnMkh5TXVCOEk5eHRIb0h0TERnYUpKaE0yU3hyN3Z1TF9oSVhzU3VOQU1HdG9qdE1PQTIwM2lGQ0o1R2xlMW4ycVZxN1BvWUpRRGNyZFJiak5XaDdUakF3SkZQYXZJOERWZjlmaG5HTU9IdldXYk5rd1BmQkV6VjhZbVR6d3pJVVNtX1JVRERmNU1ZV0N4YU5fRHZGWXA2bUttVkZqNGtQWklIcm1FQVhhQ0lidHkydw?oc=5",
-   "source": "TradingView",
+   "title": "o1.exchange price today, O to USD live price, marketcap and chart",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIVEJ4V3oyZ3FWczlDSTFWSWotYzhDUm56U2drX084TTVPODNGQ3dTdVdJemdDVEF3aVJsVC1FQV9BMmliQkRYN29GV2dTbjFRUl9aWnFoRXl5UHZyR2c?oc=5",
+   "source": "CoinMarketCap",
    "type": "news",
-   "published": "2026-12-07T02:02:00+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "published": "2026-12-07T01:36:15+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
    "topics": [
-    "OpenAI"
+    "USD"
    ]
   },
   {
-   "title": "Wallet tied to Coinbase user thefts buys $23.5M of ether after slide to 2026 lows",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQjhSSFlaclVTVmtKVHI2Nl9uZ0xveDdJbFJSODJXQzN2LXBKajBkdDZBdDJIMDRtZ3ZKSVhzWlVxUGJnLW0tblhUeVhubmt6WHl0SThWOWtEYURHR2NMRXc4RzVUekluQ1NlRDdEb3I2RXdQQ3pCYTd0SmdWZjBJUFF1aFlpY1gxbGNyU1hxNkR4eUlkUFd2MjZseXpfS0pUX1FWS0NqVzNKNXZWVjd6Rl9fT1JDSE9PZWJkVmstWQ?oc=5",
-   "source": "investingLive",
+   "title": "BIS Says $300 Billion Stablecoin Market Is Mostly Outside US",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONENpTExiOU8tOHhtZU4xRzg1dHpsVi15WjdHWjB6QnBUcXNjd1BtMG1VRmFqbXVjUTFOV3M1SmtYQVd3MkFhcHMyVW95aHpWU01RZGotWWhvUC1rY1oyZ0R1emREYzQzXzNYNEFHYnY3WHFYeFcwQlRZbE9MckctNENfelY3VVg0OEdwek0xR01lQTRIUk54VURoRElUd3J5X2p5ckJR?oc=5",
+   "source": "PYMNTS.com",
    "type": "news",
-   "published": "2026-12-07T01:42:27+00:00",
+   "published": "2026-12-07T01:34:27+00:00",
    "first_seen": "2026-12-07T07:14:05.317119+00:00",
    "topics": [
-    "Ethereum"
+    "Stablecoin"
+   ]
+  },
+  {
+   "title": "OCEAN (oceanbnb.vip) OCEAN40940 (OCEAN40940-USD) Live Price, News, Chart & Price History",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UZWwzSHcwdzFFVVVlaEp0N0JEaER6c0xGLXN0bkdCS2wzZGlHRWFua1ZQWXo0ZldqODhFa2JKakJldExTems0WUJqbGhfcUJfdkY1dUhEOTNNLW5RUnlr?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "type": "news",
+   "published": "2026-12-07T01:31:49+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "USD"
+   ]
+  },
+  {
+   "title": "Bitcoin Breaks Below Cathie Wood's Bottom Call: Is a $20,000 Low Next?",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeVNocmM3N1lONk9odUp1Nl9FZ09XVXFyMnh6VG94UDhoUUxVVTNJNTZnZnRLSEQtQlV6TGprbHdPQnhGNEU0bWdIcll3VmpZR1hXT0ZHQkZObTFIX1VJaGxkN3R5T0FiSEFoRnQ1VFdEaTRZbXJkLWRXWE00aS1ZeGhubkxBWDluSGNzVU4xMTRFSTMxdkQwdi1pa3BRWXM?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-12-07T01:30:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
    ]
   },
   {
@@ -954,47 +1909,14 @@
    ]
   },
   {
-   "title": "Michael Saylor's Latest Article: The Three Major Quantum Evolution Stages of Bitcoin, When Are Mandatory Upgrades Requi\u2026",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY2J6d21DQllwVHphMDdxakZGYUNNcTNwYk90N1B0LXpIM2tMel9VNnlxT1I2ZFV6dlNoMm44MnhQdWNveHZmV0hCOTZvUFItNkIwMTZhN2FUYmtZYVdGX1FsUVdNeGlieEJUOVNudG1hSzBRd3k1aGRnTzFBNks5Z181RGg?oc=5",
-   "source": "\u6df1\u6f6eTechFlow",
-   "type": "news",
-   "published": "2026-12-07T01:24:10+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "BIS Says $300 Billion Stablecoin Market Is Mostly Outside US",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONENpTExiOU8tOHhtZU4xRzg1dHpsVi15WjdHWjB6QnBUcXNjd1BtMG1VRmFqbXVjUTFOV3M1SmtYQVd3MkFhcHMyVW95aHpWU01RZGotWWhvUC1rY1oyZ0R1emREYzQzXzNYNEFHYnY3WHFYeFcwQlRZbE9MckctNENfelY3VVg0OEdwek0xR01lQTRIUk54VURoRElUd3J5X2p5ckJR?oc=5",
-   "source": "PYMNTS.com",
-   "type": "news",
-   "published": "2026-12-07T01:19:41+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Stablecoin"
-   ]
-  },
-  {
-   "title": "Top Tokenized ETFs by Market Cap",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zWFpsQ0xndFBVeFkxakVrWDVZUFpwNmRSdk9jLWQ3WTlUYXhBOWtnTjE1RXhaN0xPMEQyZGFfd1pRVTlYOF9hZg?oc=5",
+   "title": "Real World Assets (RWA): Top Tokenized Assets by Market Cap",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ydkViTHdfSkhRYkJuWEJqcXlzdjl2MjNoZ0M3WnF0WU9WRGZrVENuY2FkSU5fZERvbGVoNVpvQ183RWE1aFdR?oc=5",
    "source": "Coingecko",
    "type": "news",
-   "published": "2026-12-07T01:08:09+00:00",
-   "first_seen": "2026-11-30T12:00:05.546261+00:00",
+   "published": "2026-12-07T01:01:20+00:00",
+   "first_seen": "2026-11-30T17:07:08.765722+00:00",
    "topics": [
     "RWA"
-   ]
-  },
-  {
-   "title": "Bitcoin Rebounds After 30.5% Slide in Less Than Three Days",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONWJmQjdHOHpqNHVUZ0RYOWk5ZlcwOTRMOGQzX0l1NmRrbDBXaVRNWlNtaWxfbG9RRXhkQ25NcjNoOVExdUYwZHl4dDRsZUREWl9ZY1JIa3lQZ3h2bkpwRVJEQU1lc2pDM0RsZmllX09IVnZJaTctRHVMM2hacllNM3FYWlBEZngxR3hOdGptRDJkbS1tVHk0?oc=5",
-   "source": "The Defiant",
-   "type": "news",
-   "published": "2026-12-07T01:07:02+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Bitcoin"
    ]
   },
   {
@@ -1031,6 +1953,18 @@
    ]
   },
   {
+   "title": "Amazon Tokenized Stock (Robinhood) price today, AMZN to USD live price, marketcap and chart",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vS3FtS2UtSGswallqVzJYOWY1TXBlY2hFSGFVdUF3X09LTW9TeXdQN3pGQ1BjM2JSaURCNnVyU2VZX19qM2cwYVhyRDNUTlNzYTgtUmIzZnlDdkNvNWRZdHR6SDV2amdWUVlsd0t3UGlEbk1hVUc0ZUlB?oc=5",
+   "source": "CoinMarketCap",
+   "type": "news",
+   "published": "2026-12-07T00:49:22+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "RWA",
+    "USD"
+   ]
+  },
+  {
    "title": "Vitalik Buterin pushes faster Ethereum shift to post-quantum validator signatures, timeline still unclear",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOU0ZSX0tSakJEWXRidGxFRjM4SU5peXU1ampmQ2syeG82MGZhMVExcjhXQ3hlLXo2MndtQXVvVk9PNFpVWmJSMWlQV2s4MFl3X0JqMkI5VjVMTzVwUWVPRm13WVhNRUk1ZHJ2eGR4dlM0Q3dYd21hY3FrelNEZTNrOW54cGNSVEQzNl9WczcxYWlhcm9rZDN5LXJZeTB4czJDZUJMUnF2QjZUU1NuSkVNeUZVLUVDX0NfcU1lNEJhLXR0WmNua2dMaWFtNlRGXzljZjRGS2ZpX0pHZVlKUGJLSExuUnI?oc=5",
    "source": "\ub514\uc9c0\ud138\ud22c\ub370\uc774",
@@ -1040,18 +1974,6 @@
    "topics": [
     "Ethereum",
     "Buterin"
-   ]
-  },
-  {
-   "title": "Ethereum Foundation urges Tornado Cash users to withdraw funds, says conventional computers can break it",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOVdxUUptYThoV1JINUlCRXNuSHJJZDFsMmxGamxnYlBiS1psM1VQWk9yQllQWDUzYkpnaEV5LWNPdWtoenZQYXVEUVN1c3RuWVRLcEs0TzFYLTYzWXZHSjNGMVEtUlJMd2NiNi1SaW01cGpFXzVVMWZ3NkNVSlVpa2Y0WHNNMkFlYlBDQWFuaWVabHMzdGRNTjQwTUx2VEVIUldZRVJEc0I1Y1lnTlZzLTU1ZDZXZGRkN1B0LWtWZVhaUkNqaS1BX3dhRi1pTjZERVV6b3R6UnQ0TlJpNnFjdnNWQQ?oc=5",
-   "source": "\ub514\uc9c0\ud138\ud22c\ub370\uc774",
-   "type": "news",
-   "published": "2026-12-07T00:25:22+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Ethereum",
-    "Cash"
    ]
   },
   {
@@ -1067,13 +1989,24 @@
   },
   {
    "title": "Ethereum Foundation flags BN254 cryptography security risk",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT0doWUI5R0RvY1JuZmlzZnRXWDZJV3pvWmpRYzduSGEyWW1PdHZ0ODUzZENELVUzUnE4ZmdYWm13T21oLVVlcEpRalNrODZKUkI3LURJSHZXZTFxdjRrOG1GVk1Dc3ZQdmRReGtaaG5NcGc5Mm5mN1BFQ0xMWmExMUVLSDFMdGlJOXU4UjM3N1N2dw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcHh6WWcyM1VGTzBiM29RZGlqME1JNFMyVExlQWwxeU5Ta1hES0RoaG43VXhKMnJ0a0c2ME04OG9UZHNWbDBkT1V1bEtndy1sUTJ3am14TUVEanZ0MkdmR3RHN0owaGowY3U5R0ZCUUVZSjc3dDNPczJrVlgzZGFHbVNRYm9ZUkxYZU5WODA5c2psbUFtMnc?oc=5",
    "source": "grafa.com",
    "type": "news",
    "published": "2026-12-07T00:20:05+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
    "topics": [
     "Ethereum"
+   ]
+  },
+  {
+   "title": "Teller price today, DEBIT to USD live price, marketcap and chart",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aTGxrUm5hR0RHMWxwcWJzMFJhLVJ5OU00aHZIdDU1bjFZbmc4YjFQVTBzRGxVdmJhOUNDMzV3TnV0WW84ZnVGblZ5OV9kZ0RfcjZmUkhTYw?oc=5",
+   "source": "CoinMarketCap",
+   "type": "news",
+   "published": "2026-12-07T00:11:39+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "USD"
    ]
   },
   {
@@ -1100,11 +2033,11 @@
   },
   {
    "title": "Bitcoin\u2019s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdnlzT29PNFVqaVEyZmZpczVUbUM2OFFPdDJ1WUJUeUxNelJWSWZtdDVzZHY3TTNuM2VJUGFSdGFSXzExZE1taU9TWE4yRENnN3BpMG5CTTRqRXVfbHdCS0gxc0R5STZxaHBWbGg0amwwLUhLNmZHUkZycVJrUXZDMHotQ0Z0VlBkRFBIbGVLS0J1VjRWYmZTc1JGcXY1dlQxRnpUNkNBdTRaSFd5d2ctSGxyMENSQnY1cWRwZ1dsOA?oc=5",
-   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZVRuMzNEbkd2dmlyVzhxaG0ta191aFJXbGFLSWJiN1JXN0dIQWFsamxjVGF3clVtekRqdzBOVjU0M3RHTlh6NHlpQjZXUHlYX0tnS0xJamZMNDY0cVRSUVhuOTQ4MDdmUWNSOW1Ibnc2bjlUUWNNbmN5V3NCWFdCOFJOZEJrRU4zaFN4Tzk4YjZHOWlHMDBjamhvdWMwNEdpNjRaZEFsa00wT09qclVHWUdLU05Xa3F3?oc=5",
+   "source": "Financial News London",
    "type": "news",
    "published": "2026-12-07T00:00:00+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
    "topics": [
     "Bitcoin"
    ]
@@ -1121,36 +2054,36 @@
    ]
   },
   {
-   "title": "What Could $1,000 Each in Solana and Ethereum Be Worth by 2035?",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMnE5NTFVa0s1cEhpckdPSE5mSVV5Q3JXVnJKdVRid2ZQeVRqTGo0b1p4MEU3UXRmTzNxRFdaQ01LNTJwaGkzbm9qbTNUam0tZFhsM0R1TEpKUWw5RUxLeTd6bXJQbk5kN1RnR1VZZE8weXR2WFRjM0hyd1FSQW1oREgza3g4VXliSEVNVjNBbm1RdGFaRlYtU0VvRXhJVl9jRWlGbk8xM1ppcXI5dFk3LXBqeTdzRnpIOEpz?oc=5",
-   "source": "24/7 Wall St.",
+   "title": "Atoshi USD (ATOS-USD) Cryptocurrency Forum & Discussion - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tZUxIUTgxS1NoNDlDMTA1Q2c4dXJzeWJvdWEzanVaUGFlc21WMEFFcHA1dHJGQWIxLUVLMlktWnRNNEFlazFQSGZFbGpfUXBCbjMwWTBuWms2YUw2RzNaakpGaVU?oc=5",
+   "source": "Yahoo! Finance Canada",
    "type": "news",
-   "published": "2026-12-06T23:47:00+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "published": "2026-12-06T23:35:41+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
    "topics": [
-    "Ethereum"
+    "USD"
    ]
   },
   {
-   "title": "OpenAI Revenue Hasn't Grown in 2 Months: Why US Chip Stocks Are Falling Again",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ieC1jNmY1aDhvTFh0UDEwSkdmTTRtR2pJekFnX0xqR29KS01rQkZmOEw1V0lBd2F3ZWlJVHZaYy11ZTZXV09BNEZGUFdNM3NReWRJY2did0p4VGxKZTdmaW5ILUJOdXVLOURoQUpUUQ?oc=5",
-   "source": "BeInCrypto",
+   "title": "Saylor Says Bitcoin's Cryptography Remains Secure Against Quantum Threats, Hints at Another Strategy Purchase",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa3lKTDh3RnJ2TmJ1eWJXcHNKUkpHcGNHYm9GN0JhNzhXa3YwNFB6YXA5SzlaZlE4TDRJUS1WWHczT0J1V2NGWGdUWklwOWV6VTRWOWNmVEluQW9XelFWckN2cnlSeGhndTkzUzJZSmJCcDdmWVRhYWVLSjh2aW8xSkhCME1ZRDdDdHdQdDZfV0RPU1V6VW1Lbk96Y1g4V0FpdmlvaDlwR3VxdjQ?oc=5",
+   "source": "PrimeXBT",
    "type": "news",
-   "published": "2026-12-06T23:37:00+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "published": "2026-12-06T23:01:59+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
    "topics": [
-    "OpenAI"
+    "Bitcoin"
    ]
   },
   {
-   "title": "Crypto Market Today, Dec. 6: Crypto Rally as OpenAI and Anthropic Calm Crypto Security Fears",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObGxWS3FUajVxOGpILV9Ob1hlck9CNjZ1b05oU1dNTFpTTFVJTnRJanVha005dG1CeEx4M3FxTFhVMkdkN2x4bGNXRFh3Vlg1ZzZMY1Z2LTFqbzZESG9oTGpFNzdiTW4xOVNyWklRX2pzM2F1ZmxfbFNuWklWYVVHWV9mWlFCdjhrakwxWkplTmtESlBSSGdFM24ycGpRSmRtWjZyUlduWjEyMnZWTUdoMjQ5R2JyN2F1ZGc?oc=5",
-   "source": "Nasdaq",
+   "title": "Quotient USD (XQN-USD) Seasonal returns chart",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NVTdWWTAyOV9xckJOdlBmT3R5bWhtaWE1Y3MzcGdNQmUzaGg5VlVtdW01Sl9wM2xpWHQwbjRubkRXaHZ0VEhIbkdLTDhLVlc5MFZLQ28xUkFrZTFIWlg4Q3RiU2dLUQ?oc=5",
+   "source": "Yahoo Finance UK",
    "type": "news",
-   "published": "2026-12-06T22:57:00+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "published": "2026-12-06T23:01:19+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
    "topics": [
-    "OpenAI"
+    "USD"
    ]
   },
   {
@@ -1176,12 +2109,12 @@
    ]
   },
   {
-   "title": "OpenAI, Anthropic to speed up cryptography efforts",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUjRLTGQ4aVAzTEloeDVKUmlzQ0ZPQjE4bXBLQ2ZpQXJrR01tNnlmR0pfcFI4OHpqU252ZTBmQW0tUUdGT1pscHQtb2pKRzFqbXkxeXlfQmdVd25CeXNMbkhkTk5GMVhZM0FvT3JpcG1KZk1VekIyQVF4bHZUbEhFN3dBVWZhVUVQeVZvR0pzU3RiZFlwa19n?oc=5",
-   "source": "Semafor",
+   "title": "Crypto Market Today, Dec. 6: Crypto Rally as OpenAI and Anthropic Calm Crypto Security Fears",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQM01CdHhiVE1nSENTQnVMMmdHYjFzVmwwX2FLck1WMGVkRDNuNEdjdnFxY19iZ0dVNEFCWUlnV1pRYWV4di1IQnloek0wcWxVUGpXc1k5MXc2bFF3TUxBb2w0SFpyQU1uOXA4RDBXUDlHajZ5dUkybGhjcXpXYXRXT1pTSy1kLS1uYkhKdDJjTGVKREVCb0lEVG5QeE9HYmhVSUMtcXNjcVBuUnNjUS1WYzNOeXVNUmRlVmZtdHVtTy1zXzBhdk1xWmRYRWx6V2tHVFR1VHh1d09OVnZqMGNFOU0tR3Y?oc=5",
+   "source": "The Motley Fool",
    "type": "news",
-   "published": "2026-12-06T22:34:00+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "published": "2026-12-06T22:37:45+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
    "topics": [
     "OpenAI"
    ]
@@ -1222,6 +2155,17 @@
    ]
   },
   {
+   "title": "Bitcoin Rebounds After 30.5% Slide in Less Than Three Days",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONWJmQjdHOHpqNHVUZ0RYOWk5ZlcwOTRMOGQzX0l1NmRrbDBXaVRNWlNtaWxfbG9RRXhkQ25NcjNoOVExdUYwZHl4dDRsZUREWl9ZY1JIa3lQZ3h2bkpwRVJEQU1lc2pDM0RsZmllX09IVnZJaTctRHVMM2hacllNM3FYWlBEZngxR3hOdGptRDJkbS1tVHk0?oc=5",
+   "source": "The Defiant",
+   "type": "news",
+   "published": "2026-12-06T22:07:02+00:00",
+   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
    "title": "OpenAI and Anthropic Confirm Secret Encryption Flaws. Bitcoin at Risk?",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45dnRXYUdQdlp1NXVnRlg4UE1EM3JKc0ZOVUFVSXYwcXEzTkpiRUx1WGV2TU5nSjNyaTNQNzVLNEFCTXJVRldSeFdvUF80RXZSWkZvN2h5d1hlTmpfNFpDYzlkLVNnOG9MRUdxdFUycnd5dFpvQXNKeV9jNUZFUQ?oc=5",
    "source": "BeInCrypto",
@@ -1243,28 +2187,6 @@
    "topics": [
     "Ethereum",
     "Buterin"
-   ]
-  },
-  {
-   "title": "NSA Weighs Security Clearances for AI Code-Breaking Research as Google, OpenAI, Anthropic Halt Work",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfR1hkMFpaY3o2UzhNczRjOUluRVZBdTMxNVUxenltajhRSnN1a2ZEX3FwSkFub3lmbEJzbkZGRzdGU0xyWmdqbHJQaElyWmM5ZGp0eE9yVUhjTzRSSkNIbm1xYjFiaW9iTGYzUDBEdUMzd0pxaUE?oc=5",
-   "source": "BigGo Finance",
-   "type": "news",
-   "published": "2026-12-06T21:55:00+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "OpenAI"
-   ]
-  },
-  {
-   "title": "USD1 Supply Falls About 61% Since February as World Liberty Financial Stablecoin Shrinks to $2.1B",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12MXgtMjN3cjk0QmltMkY5NnlOdXhDWGRJMi1IaHdkVkRLTDNQaU83VFV1TmZGcnBybExsbWdkWFkzRzFiLWlGbmJscjIxazVJZi1BUDRRc3hHdw?oc=5",
-   "source": "Cryptonews.net",
-   "type": "news",
-   "published": "2026-12-06T21:54:12+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Stablecoin"
    ]
   },
   {
@@ -1291,11 +2213,11 @@
   },
   {
    "title": "Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors.",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbk91Q1R6T0g1Q0NpLWdXY0l5aXIwLW85WTNJR0dpcU5TQTkwMXZJWGVaTGttSU9PLWo0WWhIYThKaUYxZXNYU3RSZnAxc0pBS2ZGS1dJUlF1V2NQYk9RdWVlOXF0emlhZFBNRjVMRWp1MzdvakFVcWJkWV9QRVZHWlVURXlwOFhWenZvMTZJYV9jRzVOUDNZWmFnN0Z4UQ?oc=5",
-   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM1ozWTRRaG5jZ1hRN2lHRU1CQXg2aVJqLVlIQjhuc083dkhMaWJNWXRncG84YUt4ZGJWYTVCNzRiYV96OFVRelVQUjJZRjIyd2pmazEyaE1xQmlPTTFQUnRmWTMxSVpwMG5VTDhld3Yzd2hFN2Q0cUpGSHdvdjRLbWw2cWRmb3h3ZWxqSFdnbVNxcEs4OVF2ekRsLS0wVGs3cDNyMlFWT21zQlAyNUE?oc=5",
+   "source": "Nasdaq",
    "type": "news",
-   "published": "2026-12-06T21:28:26+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "published": "2026-12-06T21:28:00+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
    "topics": [
     "Bitcoin"
    ]
@@ -1323,17 +2245,6 @@
    ]
   },
   {
-   "title": "Coinbase Global (COIN) Issued A $250 Million Bitcoin Backed Loan That Draws Scrutiny",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeGUySE5PX0RIRkVUV0lSMU1JcGlrX0w5bC1MYXRZalJIQ2h5WGZ4X2JVY1c4eE5ka2E5UHVlY2ZoRFhoYVdhSWdBUll0SG5sX0NaX1Q0dGdWeUFWNUd6MFRPdHJaUXNweUJJcC1ZNV9VZ09CckZwYm9GTTY3LXU5OE9TeS1sR2doekdTbmVpeEt2engxaDhmNkJaU2c?oc=5",
-   "source": "Yahoo Finance",
-   "type": "news",
-   "published": "2026-12-06T21:09:53+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
    "title": "Hyperliquid Revenue Surpasses Ethereum, Solana and BNB Chain Combined",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMTNaM1Rxa3BacVhPTEdjenBFWV9kSGFJN2xnbzQ5MDJCblo3dnVuSFVHdkxwSkdzZzh3R3JnQXRmZnA4b0ppVEpJWkMyTE1pVURzUndpY3BMM0gyRUpTNm5RMU56blJSaXJ4dm5zNEkxTkZneU9ldzFMcVd5di1Ya2I0SVBHeUpBejZPNll4UUdWWnNDRmxwMGV2VGF1VkZkZXNHSmE2ZU9LQQ?oc=5",
    "source": "CryptoRank",
@@ -1345,14 +2256,14 @@
    ]
   },
   {
-   "title": "Trump Media\u2019s $200 million Blockchain.com bitco...",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSjcxSURNeUxmR2hsck95akl0ZEdDVnNqYzRJc1JXcnlBNGZzNVhZZG5rNWVxWHFQNUpxUjFmUFU2YmtIQmloZGU2RGxzQzhJTWZXQmw5aTExMVFKd0xqak1pWmhGSURwaE5OcFR6elM2ZVAzTlo3bFoybTFMOHhZXzMtWFhuQS1iQXZCZlAzZVhWQ3c?oc=5",
-   "source": "Pluang",
+   "title": "PJN USD (PJN-USD) Seasonal Returns Chart - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nTkNmeHNObVFvbFRncHhILXUtNGdURTdmNF9qVzZtcVF0YWpCdG4xa2VXR2REaEhHRXRKZTBoTkpYWGZBTXBMNGhxd1Nyay1ZWk9QV0FmbGxDWnU4UFRRRDZ3ejlKQQ?oc=5",
+   "source": "Yahoo! Finance Canada",
    "type": "news",
-   "published": "2026-12-06T20:44:30+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "published": "2026-12-06T20:30:48+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
    "topics": [
-    "Trump Media"
+    "USD"
    ]
   },
   {
@@ -1364,30 +2275,6 @@
    "first_seen": "2026-12-07T07:14:05.317119+00:00",
    "topics": [
     "Bitcoin"
-   ]
-  },
-  {
-   "title": "Trump Media's $200M Bitcoin Loan Can Be Sold Off at 87% LTV",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aR0NEZl84QnFQYmdjbDBZZHJpa0hDaWhaRFZ5bi1tclFOZG1tNmZQNU53RmRHWi03dzBleEhvbXJVZ0NKT3QyeHRLUkVpaGVpcGdUcXlkZXdneVhjdEh2aGczUnVKNkpyVWJ0d1ZzaDJNcVBaaFE?oc=5",
-   "source": "Altcoin Buzz",
-   "type": "news",
-   "published": "2026-12-06T20:27:23+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Bitcoin",
-    "Trump Media"
-   ]
-  },
-  {
-   "title": "Vitalik Buterin Says Ethereum\u2019s BLS12-381 May Be Within Nation-State Attack Range",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXUUM2Tmw3dWpxdFF2MXlGclZDT1pINkI1MURTY3lhVFUzSDY3TmNNMXFkeEFZZ3FWejFiRUhDdlZTd3VJbHZGU0Z3QzBYSktZUFhvQldrQ2wxWW8?oc=5",
-   "source": "TOKENPOST",
-   "type": "news",
-   "published": "2026-12-06T20:24:38+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Ethereum",
-    "Buterin"
    ]
   },
   {
@@ -1411,7 +2298,7 @@
    "first_seen": "2026-12-06T17:06:04.983211+00:00",
    "topics": [
     "Bitcoin",
-    "Trump Media"
+    "Margin Call"
    ]
   },
   {
@@ -1438,29 +2325,6 @@
    ]
   },
   {
-   "title": "Bitcoin Down 66%, Ethereum Down 74%: Four Charts Reveal the Core of the Market Downturn",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcTlnanVMNGFoaDd4LUgzbUF2QzlWTXJFN0tDa0xrS1RuV2R5V29GaU9STXVpTlBRZWNwMF92cjlrQjFCNUdfZFpZZk96VUVtUHNIRWd5STh1d2RNLWxIS2J4ODBPWDVfeGtVU1VQVkpWdmd5ZTJzalJOM2dTWGU5V2wyRWJOWjZZR2Q5dTQzbHhKeFU5M3lRZEdSSkRUSGNrZXUxbzNHSnlZb1hvLTNCM20zbHNlaHJzUTVHZFBkR21SUUoxVl8zZTNvNGRraXBHUURkWHdyM29LSlRQSmJMNUFR?oc=5",
-   "source": "CryptoQuant",
-   "type": "news",
-   "published": "2026-12-06T20:00:50+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Ethereum",
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Bitcoin Climbs 8% as Trump Calls for a \u201cGiant\u201d Rate Cut: Will the Fed Comply?",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSkE4ODdNWlZTaGNSUVk2TGtlb2lQdHJFUHRDV1ZaNDBoWExtd1NSdGY4OWZseWs1VW1aVk5tT1NCZVpnZ1AtejlGTG1xOVNjQXJVOFhWeGEzMkpZZnNrU2psX2xCejFKTmNoRkNiMnFWcmxMZE5JbTdEOVI0N3VYWHBnVDVJdG51b2VFQWlWcTVKeWZxQ0Zhcw?oc=5",
-   "source": "Yahoo Finance",
-   "type": "news",
-   "published": "2026-12-06T20:00:00+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
    "title": "The Digital Asset Market CLARITY Act: Bringing Regulatory Structure to Crypto",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45aWpSTUl1clF0OFJHTWIxZ21samdmY3pWUjd4YUVZVFF3aTZPSjRxQzFaWjNWdlB4Ui1qd3llZ0VBNWxnaG9mc0ozaGpBRFFiTzM1Yko2QXJSd1VkSkVJcWdOUmU?oc=5",
    "source": "Binance",
@@ -1483,17 +2347,6 @@
    ]
   },
   {
-   "title": "Anthropic, OpenAI and Google reportedly pause cryptography work under NSA pressure",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xTjBfUEducXladzh5T3JTY0J2R3c4a21ZUm5xSm01eDcxMllDcl9xOW5ESWlhdldlODFOUGdHdXhZTFRZSzY4U2pqLUVBa2pWVk1fYjFDdWwzLW94MkgyUlItallWQ1lLcklaRmNMekM?oc=5",
-   "source": "Crypto Briefing",
-   "type": "news",
-   "published": "2026-12-06T19:56:32+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "OpenAI"
-   ]
-  },
-  {
    "title": "Bitcoin Cash Seasonality",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VaWNKTnluS1U3c01nb05tejBSRHljSGJ6Z3BsV2VoXzN5VzIzR3FEOTh5XzhLNnBZOTY5UEVTb2dqLTVfcFlyY2dEZlJJajd5b0EyaTBwOWo0Rnd6U0hvOUN3?oc=5",
    "source": "CoinGlass",
@@ -1506,6 +2359,17 @@
    ]
   },
   {
+   "title": "Could Bitcoin Go to Zero? Gemini Neon Responds to Peter Schiff",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVVVyWGJZVXl5WU1EeWVvbXpRSnZ3eHBEUkp5bHZIeXZhSlBVcmxtZWpsQjJiREpaSHFMR0hRcWQ2ZFpUOUVfV2k4Q2l4emRiaURhRE15bUtYN1duQjVKWGtOUmNPUTlCS3ZhcmF1Y0o3MXlkYUxjOEhGTDV3bERXYWhXckdUdUV5ZVQ1WlZZSkV4aURYMHFPLXA1cw?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-12-06T19:37:20+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
    "title": "Nexo Responds to Quantum Fears With New Bitcoin \u2018Bunker Mode\u2019",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU0tQ1YxWDZsaXE1RUlCLXZ4MEpHUXhCbFJGYlpURmZSMFF3Uk5FUEs2YXN6RjZMLXFlWnJVNFN2R2Z0TXVYeDZnQjRCM2Rud0N1dEZFd3JvWmhBQWZzRm44QjVObVNjRWZYVG9VSi1DOE5aQXJ2Y1laaVZyN0JnaTV5YzVnMjVQWE5WczNFakw4T1Nqd3hSeVZKVjhyQQ?oc=5",
    "source": "CryptoRank",
@@ -1514,17 +2378,6 @@
    "first_seen": "2026-12-07T07:14:05.317119+00:00",
    "topics": [
     "Bitcoin"
-   ]
-  },
-  {
-   "title": "OpenAI, Anthropic Rush to Post-Quantum Crypto",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUHFQR2lWcnIyN0dmbkVYWGhzQTBlU2NQT2RybVhnR3ZxWFNoVTNTYnZ4czBwckZiSjh2UzFLdmUzRnF3bTI3SzBjTzNtd2xSSnpFUUJhMlRycXRJU185VDJXZDFBbEVqcTJjZEt5UUFFalBKc1M1SUxWVVFwN2ZLdndfeTNKOVpJb18tM2p1MDZZdw?oc=5",
-   "source": "Briefs Finance",
-   "type": "news",
-   "published": "2026-12-06T19:15:00+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "OpenAI"
    ]
   },
   {
@@ -1569,8 +2422,7 @@
    "published": "2026-12-06T18:39:04+00:00",
    "first_seen": "2026-12-05T17:00:05.783033+00:00",
    "topics": [
-    "Bitcoin",
-    "Trump Media"
+    "Bitcoin"
    ]
   },
   {
@@ -1620,17 +2472,6 @@
    ]
   },
   {
-   "title": "Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZFR0VDNKeHM5cldXRWlPY2VqZGxSVFM0WmJXcEFhd18wQmlJdlRrYkRXY1RnbXktNTV5ODA3VndVNmp0OFprSk0wM2NybW1xUjZLUkVZTUFERzd0bWk3RVlvYldhbzJTOXRFdE90eGx1aUxwaUVYT2J5VEk3RVA5ZXYzNC1BWC13QlJmU3hEUEIweHkxeEoyelJvcnNzLTRtV0E?oc=5",
-   "source": "Bitcoin News",
-   "type": "news",
-   "published": "2026-12-06T18:30:19+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
    "title": "Ledger CTO Challenges Ethereum\u2019s BN254 Security Warning",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQanRadmZaRE0xRGtMNE8xV000aWNTdWx1YlJWVjlDMFVwRFRrU2dYRTJCSVZXTm1raGRSSXZBRmVBWGh5eWNWRGcyUXEwMHdDZENSc05zaHBNdmRBVlJqclFDR21RRDRtMnZrVDg5c045cWNhYXJjVEtacEVhV2RTZDA1WDVXZzdCNWpZai1iaVhBa0hJWmc?oc=5",
    "source": "The Defiant",
@@ -1676,18 +2517,6 @@
    ]
   },
   {
-   "title": "Anchorage Says It Never Held Bitcoin for Trump Media",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTXl0eEZRWGJFd3VvbHVucGVFY1drUVQyTk4waTVKcHhRYkxUX21CUnJLN0VMSmcxc2tJTTJxaE05YXp4M1R5ajZ6bzVpbVpIOGxSdFFNd2hOVGZreTY3Y3pTcTFzeGE3Mm45d3VERmc5SWsyaXVjZ3JjdFpVdEl2SWRYN0VUOVNIbEFPLVJydHg1cmtLZkR3WjRmRnBZS3pMYlUycA?oc=5",
-   "source": "The Defiant",
-   "type": "news",
-   "published": "2026-12-06T18:08:54+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Bitcoin",
-    "Trump Media"
-   ]
-  },
-  {
    "title": "Trump Media Got Margin Call on Bitcoin-Backed Loan: Reuters",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM3cwVnBoRi1UNlRIak1VTzZhaXNYN2dGbzlYNzNKZ3YxMmp0cTBSZDA0R1ZUMG9zWGJvS0YtZHZhV3JSY1ZCU2FQZi1hcGluS29ILUtDVDFmbURNc2lrcjdDVm1qamhOa3NQNHlidUZ4bEJ3RTR3S3lodTBsN2kycHJWd0ZuRG1VVWdNbFIwa0lMMEN6ZF85ajNSMjhWVFc5QW9YYkY4SQ?oc=5",
    "source": "The Defiant",
@@ -1696,7 +2525,7 @@
    "first_seen": "2026-12-07T07:14:05.317119+00:00",
    "topics": [
     "Bitcoin",
-    "Trump Media"
+    "Margin Call"
    ]
   },
   {
@@ -1722,6 +2551,17 @@
    ]
   },
   {
+   "title": "Saylor says bitcoin's 'existing cryptography remains secure'",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVl9IYzM1RmRxVUlGQWk4dHVneE8xejhlVzkyZDZVSWtKNjNCd3JNSWc0dmtuazVRVE9wSmdsRXhFVllzak01RHZucGx2N1hHUzlvNkNWaEYwM19ZaEEtaDlvWGVKSzh3NFFNTXZFVWZ2dGlIZFFVc3RnT1ZOUUNoUVkwQ3BvNVZ5RU5pME5aSG1HMEt5Q3g3LUtyU0dod3pJeHlRMFRVd2VRblpZNmUtWEl3bE9FZF9GZG5rTmZB?oc=5",
+   "source": "TradingView",
+   "type": "news",
+   "published": "2026-12-06T17:40:31+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
    "title": "How Low Could XRP Go Before Institutional Loans Face a Margin Call?",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeGdCTVQ4NDdzWGFOUjRERzZuMXgwdzIxd2hVV2V4ZVRJUFc4bFJXNkV4cnNEMi1qU2l3eFN6ODIwWVlNQlVBQWRPZDh4bGk1SUxabThKN0xfbjUzbUJfWEhaWmExTGVvYk1DWFE1X3lUa3dCb1FuMFhGSEJlbTRtQ1hsS0hsaVU2UlpZUzBLM3ZDdXJ2dUdrQktUYTlFREVvVFZ2OVJPcFZWVHVnb2Q0R0tEb2RRRFduR0FMZUNyZVlVUGM?oc=5",
    "source": "24/7 Wall St.",
@@ -1729,7 +2569,7 @@
    "published": "2026-12-06T17:31:00+00:00",
    "first_seen": "2026-12-07T07:14:05.317119+00:00",
    "topics": [
-    "Trump Media"
+    "Margin Call"
    ]
   },
   {
@@ -1741,18 +2581,19 @@
    "first_seen": "2026-12-07T07:14:05.317119+00:00",
    "topics": [
     "Bitcoin",
-    "Trump Media"
+    "Margin Call"
    ]
   },
   {
-   "title": "Anchorage says it never held Trump Media\u2019s Bitc...",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOU5UT1VRNU5kcF9YOTR2THZxU29uUk5PS3paZWNzd1BMdGZhUXNtVXA5eVBmQzhUQU9RWjBnMFVldlNGMkxwYkJjN200NHlzZjhpdjhPaEtHTTVBSE1oUFdRck1zS2JDd01oU1dGdGdyTGNXSVVlaGRzb01TVEpfN2FlelFCMFFEWnIxNEpkNVFFb2dV?oc=5",
-   "source": "Pluang",
+   "title": "Ethereum Foundation Urges Tornado Cash Withdrawals",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc21BbnEyQWJBUlViWXNDcFVSZHZrSnRRRFhLQy1Scmg3R0trSWRuMXZMNHI3NUZjWS1tLVhpVmplX2dsMTZWZHA3aE9OSnBIdFlkSkdJV2pTWVlyTkdUZ0dzTW9zNDEtSXAzYjhkTE1EbXBHallYaGZpeDZTeDIxQzBNTnNmSHBMaU1aRFhqZw?oc=5",
+   "source": "The Defiant",
    "type": "news",
-   "published": "2026-12-06T17:25:51+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "published": "2026-12-06T17:23:44+00:00",
+   "first_seen": "2026-12-06T17:06:04.983211+00:00",
    "topics": [
-    "Trump Media"
+    "Ethereum",
+    "Cash"
    ]
   },
   {
@@ -1776,19 +2617,7 @@
    "first_seen": "2026-12-07T07:14:05.317119+00:00",
    "topics": [
     "Bitcoin",
-    "Trump Media"
-   ]
-  },
-  {
-   "title": "Buterin Says Faster Ethereum Post-Quantum Plan Is in Works",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtQ3J6b0UxcEIzR0RMMzUtd1Y4bjRkZ0ZjNmpBWFNWR0c0UDRGNzB2Y1FRMzNYeWNZbzdsMGxXSDVyQjVvNlJ4RjdyUDUwQlc4NU1fM3B6M0J5eHM?oc=5",
-   "source": "www.tokenpost.com",
-   "type": "news",
-   "published": "2026-12-06T17:04:31+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Ethereum",
-    "Buterin"
+    "Margin Call"
    ]
   },
   {
@@ -1815,17 +2644,6 @@
    ]
   },
   {
-   "title": "Trump Media\u2019s week-old loans from the president\u2019s crypto allies are already under strain",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51ZHBGWk1PQWJEUW5CdTUtclRzdTZWRHpwcXpjZl9udFZvazZBRXdYY1pJWjkxMXJQdXJmWXhwVVgzR1RxVmI0QnIzcHRuLV9ldU13MzRMc18tV1puT1dORHBILVA0T2cxUU1hMHp6cDEwZzdlMVh4NXNQZw?oc=5",
-   "source": "Citation Needed by Molly White",
-   "type": "news",
-   "published": "2026-12-06T16:30:53+00:00",
-   "first_seen": "2026-12-06T17:06:04.983211+00:00",
-   "topics": [
-    "Trump Media"
-   ]
-  },
-  {
    "title": "Cryptography Fears Mount, but OpenAI and Anthropic See No Immediate Threat",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPXzUzSVBuNmROSWVpSzZqWVJTZ1NKZGtoTkFNN0JPWU94cjk3UEFVR2c2OWRwUkMzd1BoOEdnbXRIcXY4WDRZMDlGNWVzV3h3Yjd0V0FLQTFMLTZnNy1ZUERKbkhMZ2NmaEIyY2MxREhDVm1QbVhJY0tpNUp0cUZoVHYzcTZRZklCNlVqaU9jclhUeWNOS2l1ZUVXUndyMXVHQ21STERqNF9WQQ?oc=5",
    "source": "Yahoo Finance",
@@ -1845,7 +2663,7 @@
    "first_seen": "2026-12-06T17:06:04.983211+00:00",
    "topics": [
     "Bitcoin",
-    "Trump Media"
+    "Margin Call"
    ]
   },
   {
@@ -1879,30 +2697,6 @@
    "first_seen": "2026-12-06T17:06:04.983211+00:00",
    "topics": [
     "Act"
-   ]
-  },
-  {
-   "title": "Ethereum Foundation Cryptography Warning Puts Tornado Cash and RAILGUN in Focus",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQVp2bkY1WktoeHhqYjF1WUVYQVFxOUVGME9WdVhuNjRjVDdVM1FVS1djVk4ydHhUXy1QRUk4ZHF5NFZLSkRYWGxWVXhNSDNaeFVjUTFSWXgxcTNSUDNrcklKRE5Mc0Jydy1yZGxFcWhIeXRmYnRNdGRlMjJ2YXpjZQ?oc=5",
-   "source": "Kriptofoni",
-   "type": "news",
-   "published": "2026-12-06T15:36:00+00:00",
-   "first_seen": "2026-12-06T17:06:04.983211+00:00",
-   "topics": [
-    "Ethereum",
-    "Cash"
-   ]
-  },
-  {
-   "title": "Ethereum Foundation Urges Tornado Cash Withdrawals",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc21BbnEyQWJBUlViWXNDcFVSZHZrSnRRRFhLQy1Scmg3R0trSWRuMXZMNHI3NUZjWS1tLVhpVmplX2dsMTZWZHA3aE9OSnBIdFlkSkdJV2pTWVlyTkdUZ0dzTW9zNDEtSXAzYjhkTE1EbXBHallYaGZpeDZTeDIxQzBNTnNmSHBMaU1aRFhqZw?oc=5",
-   "source": "The Defiant",
-   "type": "news",
-   "published": "2026-12-06T15:23:44+00:00",
-   "first_seen": "2026-12-06T17:06:04.983211+00:00",
-   "topics": [
-    "Ethereum",
-    "Cash"
    ]
   },
   {
@@ -1953,39 +2747,14 @@
    ]
   },
   {
-   "title": "Ethereum Foundation says BN254 curve is insecure, urges Tornado Cash exits",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOXZpZTBQV3ZiZGpIckNib29yUGhGVDFDdERlQVItTVprTkluRlp2V0MwUUc1bklXSzU2UXBZblZ2NGQxVkFyX2J1eUZOcUdQeXE0ZEJRc3FCQU9Cc3VpaWVRR3JPYUxjaGJKSTJBbVNwTzItRHh3Rm5JamhZYkF2YmxtMTk5TGZSTm5nODRYX29VS0dSZjFyRGlR?oc=5",
-   "source": "MLQ.ai",
+   "title": "\u201cWe Might See Smoke, but We Don\u2019t See Fire\u201d: Erik Cason on AI and Bitcoin\u2019s Cryptography",
+   "url": "https://bitcoinmagazine.com/videos/we-might-see-smoke-but-we-dont-see-fire-erik-cason-on-ai-and-bitcoins-cryptography",
+   "source": "Bitcoin Magazine",
    "type": "news",
-   "published": "2026-12-06T15:17:06+00:00",
-   "first_seen": "2026-12-06T17:06:04.983211+00:00",
+   "published": "2026-12-06T15:00:11+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
    "topics": [
-    "Ethereum",
-    "Cash"
-   ]
-  },
-  {
-   "title": "An Aave proposal would restore stablecoin borro...",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oNElkMjY5ckI4VGVhNkt1bVRLdGdjbXMxcUZYenJyYWV3UzdMX3dkSlVuQmlNcjBKWFcxajNJVjNDUXJTQWRfOE9lcE9zT0cySjJQOWcySnIxaHdOd2o3ckZnWmI1ajZuaWlONEhkZ19RRzY3c1owbE44WVRqLUk?oc=5",
-   "source": "Pluang",
-   "type": "news",
-   "published": "2026-12-06T15:05:22+00:00",
-   "first_seen": "2026-12-06T17:06:04.983211+00:00",
-   "topics": [
-    "Stablecoin",
-    "DEFI"
-   ]
-  },
-  {
-   "title": "Bitcoin Cash rises over 14% as crypto markets rebound after recent selling pressure",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2pER1hYaVpKclNtNUhIQ3M4cU1CWXg2YzJWN0JMVzM1eEQtQmFvQnFMTk9hY3NmUjBPS0RlZlZ0UFV4OFFkUWRBYXN3bVI0bFFEODdKeFdfaXY3Y3p1NGgyQUtMQU03ckl6eUtDUXJpeEJQeWF4aFVSNXZNSTVFTVFXTFVESElKRXNNcnBoeF9scmN1RmVLQzZZYVpPcVQ4Zng3bQ?oc=5",
-   "source": "Traders Union",
-   "type": "news",
-   "published": "2026-12-06T14:49:27+00:00",
-   "first_seen": "2026-12-06T17:06:04.983211+00:00",
-   "topics": [
-    "Bitcoin",
-    "Cash"
+    "Bitcoin"
    ]
   },
   {
@@ -2068,6 +2837,41 @@
    ]
   },
   {
+   "title": "Bitcoin Falls Below $75,000, Crypto Stocks Plunge as Clarity Act Vote Fails",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLTlMOFdMQ3U3TVBxVzZkWElVWEpNUHRWaXdYcXloUlEwSF9fVElUbmhGSXRFeWFRTXBMNGxlOXJqSjdBMmRWb1JuTnlsT0h5a1R4bFdHdDgxMDdVUWloM3pnWDRRcmlXdU92eDFlUnltTHpEVllZODVUVlhpQlc4TGJCbGR5OUd0bnJmUHhqTF9VVVpVRGZieGpMUEF4Und4bHI5WnpGNERIU2ZWVElzU3hvcWlmMHBOdHRYcFB3b0RxdU1NSHhMVFFmZlNqeXhIYXNKbnkyMU0?oc=5",
+   "source": "TradingKey",
+   "type": "news",
+   "published": "2026-12-06T13:29:13+00:00",
+   "first_seen": "2026-12-06T12:00:05.858027+00:00",
+   "topics": [
+    "Bitcoin",
+    "Act"
+   ]
+  },
+  {
+   "title": "8,600 BTC Untouched Since 2011 Moves in Five Days, Most Since July 2025",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObHZDRktUQWtWX2tnT3N2eTZCdGlkcXFqaHNZMGtNNmJiajliVE9mQ1o3UEVlb19XQWgyR2JMdlJ5b3R4YjVTajRYS3VYS0lHUmlrTVdoUm9DQ3JrN2ZiQU5CbkdHTTAybXRjWmpoX2cyeElWcnI2RkxEM3ZOaExyS2xwUVZaWUVFdzZWa2dwTkU4ODlrekw2VWhmbGZmSm9UWVJubEgtVEJCLVU?oc=5",
+   "source": "CryptoRank",
+   "type": "news",
+   "published": "2026-12-06T13:27:06+00:00",
+   "first_seen": "2026-12-07T12:14:32.522919+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin rebounds after testing $40K (BTC-USD:Cryptocurrency)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9idWpMeUhqbTQwbnJ2b0FiQm5SbEJuZ1RxSHNwS1NwcmJZZzBZUjdvN0FkT3draWkycmFzREZFMTNDNWY2c1g1NGVZNkgyRE5HQUluZU00YTYwYVhNNVZRVVBwZ013QmZ5SDI1d19SZ0VWeDBrUUlISUJ2a1g?oc=5",
+   "source": "Seeking Alpha",
+   "type": "news",
+   "published": "2026-12-06T13:15:28+00:00",
+   "first_seen": "2026-12-06T17:06:04.983211+00:00",
+   "topics": [
+    "Bitcoin",
+    "USD"
+   ]
+  },
+  {
    "title": "Raydium led DeFi and AI-linked token gains, ris...",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVlRLU3BKR1RYdHZmOUh0Ti05OVlDY2EzaXlvY1RsTTJpY2RVSTdqRVFWSndfbmJsYTBaaDlnenFZSDB6bGpzRHMtb0pYa0FiSUZXUUJ2UHIwd1F3NTliQWVQeUZ5QTg3Vlo0cVlwMzV4TnBLLURrNjRlMUpQaVUwOThXemxvZU1PWGc?oc=5",
    "source": "Pluang",
@@ -2077,383 +2881,31 @@
    "topics": [
     "DEFI"
    ]
-  },
-  {
-   "title": "Bitcoin\u2019s Loss Could Be Gold\u2019s Gain: Peter Schiff Predicts Crypto Collapse Will Send Gold Higher",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWjJOZ2c2OVFNQTgzT3JVVEJ2N2pHSXZtdjk3OGZpM2JRandBUTdaYm4yUEt3YnVsWW4wTnlINnBuYUloNnV4UzJhTVhiX25SQ3MtaC1PR1lTUGhJbDZLSGo1WnlVX3AzYkNkTDlHVDlTVjE4RjhWZ2JDb0hlOU5UUHo4X0ljMGIxRDUyV2ItSmZjbFotWUR6YzdyaEpVNjJ4ZEhMRlRuTHpFWTU5R0dfOXNGUDFGdldGOEVIQ0ZvTjcyY285SXpiZGd4SVpob1JKZlRrTGZGMWZyYmlzWWxKSHhMaEtTcVJhYWVqcw?oc=5",
-   "source": "TradingView",
-   "type": "news",
-   "published": "2026-12-06T13:00:05+00:00",
-   "first_seen": "2026-12-06T17:06:04.983211+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Key facts: ETF Outflows Hit BTC; Arkham Claim Retracted; Forecast Cut",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTk9SajQ4dXI2cVhXX0VTaENUdndoUjdzeVVCaEFZeGU5enlBUVhUNFEwSHc4eU4xb01ZZ1J2dXpwV3U5SXJMUjM3UzNsZ1NheTJSaERjV29jdzR5andacFpoZngxc1RiU29uT3BZRjBBWGNKRVRQcE5CS3JCTzl4dy1NUmthSnNRc0lwaHN5Z1hIMTRRODdSZnVqRVNEdVd5TW9xeEVEUmhNb0lXS2QxVFRwOVBzX3kwTzVZMGdvZVpldndEZWpr?oc=5",
-   "source": "TradingView",
-   "type": "news",
-   "published": "2026-12-06T12:00:00+00:00",
-   "first_seen": "2026-12-06T17:06:04.983211+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Apple (Coinbase Tokenized Stock) Price: AAPLC/USD Live Price Chart, Market Cap & News Today",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WM2xFMlliZk1DczJXZmgtMzdXcVV3Y0RlS04xamZNSEM5ZkdUT3NZdV9qQ2lXa18xSXhNN3VLU1pNaGF4SUtOb3B5LXdDbnpJZDJzcGFnM2ZwNWplRUdobnJ6T2I3cmxYSG14SlpSWl9tQjg?oc=5",
-   "source": "Coingecko",
-   "type": "news",
-   "published": "2026-12-06T11:59:12+00:00",
-   "first_seen": "2026-12-06T17:06:04.983211+00:00",
-   "topics": [
-    "RWA"
-   ]
-  },
-  {
-   "title": "Russia\u2019s A7 highlights UAE\u2019s role in stablecoin-based cross-border payments",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbDBMaXpiaTBDUGNxam5PbEhEeW1vYXpEbm53d0g1NktzZGVyZDZBbUVRcjJQVDRFQ09EVEw5Tm5xMzdtRmd1TkxET1JZMFNwdjBNaXluTFpqV0lCclB1RkxnbUlna09uUVRJa3d3Z3VKS19kamcxcmFfM3NvNFU1aWJaaTRVdThZcmVIMGtZVlNOZ18yUnFGNFIyQzFZOEh4?oc=5",
-   "source": "Gulf Business",
-   "type": "news",
-   "published": "2026-12-06T11:45:50+00:00",
-   "first_seen": "2026-12-06T17:06:04.983211+00:00",
-   "topics": [
-    "Stablecoin"
-   ]
-  },
-  {
-   "title": "Two Bitcoin OG Wallets Move 3,955 BTC, Report $159.4 Million Profit and 10x Return",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPS0JGWC1Sb2dUZVJKcnhwMDNxZVZlaEdzMkVTQ2c2WUc3YVRJenVPa0xyZ2NDSzEtYTZlb2NvdFFMMm1maFlQOXR5OGgydl9ZS0NLRVhGYW0xUGR2cHdtSG9OVjZ0RlpfNDZJOW0xM2xIZW1VU20xdl96Q3BNV1B2OHRnQzVjSHNwSHNVSzh6aWsxeEZvYW85dWEzSEh3OTQ4dWYzZlVwME5tcFpnek9lZmpPNVNXb2ZZYy1CME5Fdzgzd0wtTUdSOWR3WVRwWVFkOTdlX3Zfa1RFOVU?oc=5",
-   "source": "TradingView",
-   "type": "news",
-   "published": "2026-12-06T11:39:00+00:00",
-   "first_seen": "2026-12-06T17:06:04.983211+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-   "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-   "source": "Decrypt",
-   "type": "news",
-   "published": "2026-12-06T11:37:58+00:00",
-   "first_seen": "2026-12-06T12:00:05.858027+00:00",
-   "topics": [
-    "OpenAI"
-   ]
-  },
-  {
-   "title": "OpenPayd Triple-A Stablecoin Fiat Settlement Targets 1000 Enterprise Clients",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ19VMTJ6WGk3RGRwYld2UkRwc2ZlWjNtM05nLVI1UzlqSnpVS0FwSWdKN1dDM0t1bVNmNTllMkRXeUJLNk1GZ2tXMk1GMlM2R2JnRW1qZ2owT2JFMk1PSFVjTV9DWDlRZWwyTnBsSnNkeF9MSU1tNWZvSlREbHJiSnZQNkhhd2UtX3FUTHFvMURxZUU1bjg0dmE0eHoxRkdTMk4xcFRqVk85cmk4cjQ1MGJCY1RSRTA?oc=5",
-   "source": "OneBullEx",
-   "type": "news",
-   "published": "2026-12-06T11:34:02+00:00",
-   "first_seen": "2026-12-06T17:06:04.983211+00:00",
-   "topics": [
-    "Stablecoin"
-   ]
-  },
-  {
-   "title": "Bitcoin\u2019s drop below $44,000 triggered widespre...",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMlBTNVBQOE9sRUN0M2xBdVlQQXVRbEpKV0JtN0FvREk5UllqbUtqb0Y3dGRfUHp1bW5IclhWZlJUMVlHSHpmcHh6VDlKbjAxUkhFdVZ3aFM5TG1xODQ4Vk5Vb0UtcjVjRmppbnNlckZoM3MxSHd2QlpicEJBZU5Mcw?oc=5",
-   "source": "Pluang",
-   "type": "news",
-   "published": "2026-12-06T11:32:58+00:00",
-   "first_seen": "2026-12-06T12:00:05.858027+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Trump Media Transfers $25 Million to Cover Blockchain.com Margin Call on $200 Million Bitcoin Loan",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcVpCa2JwRXRtNERHSThwUkxtejNBUGZtWklZWTZ1NXp3d2FWWkd3Z3ZWcE1ZQ1JfTG9IaGM2SmZPMVVPb2RyQVpjQlVfU0FJZ29KckswcWlZY2lWZTc4WjRPVHNKZmVCYjRrd3Y0S1BWUU9LVHdrRThaRTNMaVNnOFlrWWVKOTdaN2czSFl0dWZXVFUydmtqTDRiREl6d0RobjMtTHg3cUFYcHZ2cXk1ak5YZzJJZW9qeDhvT0dxN3ZWdFdRcHVpb0MtWG9KMHR3ajQyQm1VSjRvVHhNV245TTBlZ3hPX3gtcGc?oc=5",
-   "source": "NewsCord",
-   "type": "news",
-   "published": "2026-12-06T11:21:41+00:00",
-   "first_seen": "2026-12-06T17:06:04.983211+00:00",
-   "topics": [
-    "Bitcoin",
-    "Trump Media"
-   ]
-  },
-  {
-   "title": "Why Would Banks Choose XRP Over USDT or USDC?",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5td3hMQTdDWXFkeWN5VlFoZDlxbFlQc2JNeG9NSUJtTzdYSWYyelBwRE5jQUhkcFVsTjd0LWREUXROSmVtYktqMUYyYjU4TENDVXFFVHdzRW1yTDJuX3BUZzdNWHNrSlBJT1UxYkxUaWRXd0RrM2cwQUdKeUo?oc=5",
-   "source": "Coinpaper",
-   "type": "news",
-   "published": "2026-12-06T11:21:17+00:00",
-   "first_seen": "2026-12-06T17:06:04.983211+00:00",
-   "topics": [
-    "Stablecoin"
-   ]
-  },
-  {
-   "title": "New Address 0x5d28...caca Holds 1,479.6 BTC in 20x Leveraged Long With $3.31 Million in Unrealized Profit",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNHpXT2xSX1FydGZlSTVxenM4eXFNZzlxWEtxSzYwM2FKcG01TUo5NElVSlI5aE9yYkRqSG1teUdpZW4tdXRUSlpFSG43eUVOVVVaVXpzZ3F6OHdrYnpYdTFkcUY2UHUtbDFsU251NW5VTnJMdjFoc3J3SDYxb2E4MjRpYnJTOGExeDlPU19CUEdSZHNqX0VlVUFZRmR3UkthNk51bjlhSVZnTEgzNDFLd01QMnpuZUpXU0dlajlOOC1UUmVTTVMzWTJZUE4xb2RNcVp3T2RoTjJyZ1gxalI5WHdpX2YyclA0MExvNnFuSTRaendNLUp1Nw?oc=5",
-   "source": "TradingView",
-   "type": "news",
-   "published": "2026-12-06T11:14:45+00:00",
-   "first_seen": "2026-12-06T17:06:04.983211+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Asia's weekly TOP10 crypto news: South Korea FX Act Takes Effect, SBI Plans Crypto-Backed Loans in 2027 and Top10 News",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yZG9ZSlhvdDhMQWdiaWZPbE5lVTZXQjc2S0VfazhjZlpVcklYaWRnVmJwS1FuZHJYb1JzdVREMFFoYzlyN1dpUzJOV0dDWGF1eWRlTzdOZXNPUDBnd1hDWG5QNE9FeVlfX09tX0hLVFY0MlZ3QVk2U0hpZw?oc=5",
-   "source": "Substack",
-   "type": "news",
-   "published": "2026-12-06T11:05:57+00:00",
-   "first_seen": "2026-12-06T12:00:05.858027+00:00",
-   "topics": [
-    "Act"
-   ]
-  },
-  {
-   "title": "USD1 supply fell by $565m in six days after the stablecoin slipped to 94 cents",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PVF93YUV3cGpHYTg4bUM4WU1tM18xeW0teWFaREFYZEM0OHJDTklnSXVNRklhcTA1TGFjVHhKaDFRR3NyampEUEgybk1hVXM3c2NPeWVDeDhoaWPSAVtBVV95cUxPT1Rfd2FFd3BqR2E4OG1DOFlNbTNfMXltLXlhWkRBWGRDNDhyQ05JZ0l1TUZJYXEwNUxhY1R4SmgxUUdzcmpqRFBIMm5NYVVzN3NjT3llQ3g4aGlj?oc=5",
-   "source": "Ventureburn",
-   "type": "news",
-   "published": "2026-12-06T10:46:35+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Stablecoin"
-   ]
-  },
-  {
-   "title": "Kevin Hassett Floats Capital-Gains Tax Cut for Investors. White House Says No Active Proposals",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaHRiNTJoVmdqS3lMa2hILWxreGpSTjNIVjU5TS1fUkl3WUhqLVBvR0JsaW0yMnVXMU5KMkZfUVJsLUdxbTBON0NlUXZKTlFmRURTSWIza1U1YlNSRHlMXzQ0ZXpMYU00eGJDMGV1N1pJbVJ3TEtzbFdQZkp3TmNDcmxKaDZpemZRWGtJOFFtaGxsajBpcEFkVF8xa2lYWkcy?oc=5",
-   "source": "Yahoo Finance",
-   "type": "news",
-   "published": "2026-12-06T10:45:05+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Act"
-   ]
-  },
-  {
-   "title": "Stablecoins hit $270B but are under 4% of the $7T T-bill market \u2014 analysts say crypto's selloff won't rattle Treasuries",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSjZQYml1eEZJNTZ1c1NyNUh2Wl9xeGNFMmJhZ2dDTjFJdXN1VTNNaXJHT0V2dV9FcmpqTGxCa0dfRXlNYnlUVFQzUFZYenJGUHJlV0NIeFcxOU9DdnQwMHJ6SlJUQl9UcTJMYlVTNDdicTl0OFRZNlpMeWdlejVfX1VYb2hxdEZXTC1qRUw0QUNEQ2MwYVItTQ?oc=5",
-   "source": "Yahoo Finance",
-   "type": "news",
-   "published": "2026-12-06T10:45:00+00:00",
-   "first_seen": "2026-12-06T12:00:05.858027+00:00",
-   "topics": [
-    "Stablecoin"
-   ]
-  },
-  {
-   "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYVZWb2JLWFRGY2xOZEZTMTNYak0tdHFyVWllcnljb0UwbnkxNmVldTNGSEc1WXJEbEk3WHV6LXBWalZRLW5yMnoyVlN0alF3ejFVQXM3ckxnY3VLLXA2NFhWWFhvYjh4MU9LNnFtS2ZPbzZyWWZUZzdCbmxoSlRyeGpobU1aMWZqTkNiU1EtakdYUmViUVFLNm5tbTBkclc1ZmE5M1pHQ2U2QdIBrwFBVV95cUxQOHZDdC00eWhCY2VFb0dIM2JpdWwwQkpxTUVocV8zSkVQTTRieHRHQVVRLTc2RlBWV3RnUmxmUHRtS0ljandnRnNqY3BiUGJIRVlNX1dSYXk2YjlfSXRiOFdHT2RmV1FsWmFrcHc3Q1cwcWUtYlNnZTVwck8yVWMwdmZZaTEzS0x5a0wyR3RlMjlGcWk1Qm9qV0pOSXplUWgtaG5XdU0xOEhRS0dCd0F3?oc=5",
-   "source": "CNBC",
-   "type": "news",
-   "published": "2026-12-06T10:24:14+00:00",
-   "first_seen": "2026-12-06T12:00:05.858027+00:00",
-   "topics": [
-    "OpenAI"
-   ]
-  },
-  {
-   "title": "OpenPayd crosses $107m ARR as stablecoin rails lift H1 revenue",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNWI3eEZIcG5WeGQ0Z1d5ODRkVkZ0SWZmUE03dFQ2ZGJBc2JKTTVMdTF5VUpuQjFTVjdEclc1WElQXzJWdnl6VjBwQ1N3aEQtN0JnTlB4LXdOXzJ6Nmtqa1dXMGJXTEdBTy1tNU9jck95cDNNXzNRRGMyU2N2WmEzS2Y4VlZSWUVyZHlVb3I5RXN1eWk5cXNuTklDaw?oc=5",
-   "source": "The Fintech Times",
-   "type": "news",
-   "published": "2026-12-06T10:17:02+00:00",
-   "first_seen": "2026-12-06T12:00:05.858027+00:00",
-   "topics": [
-    "Stablecoin"
-   ]
-  },
-  {
-   "title": "Cryptocalypse \u2014 Bitcoin Plunges as AI Spurs Urgent PQC Shift",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeE5Bdjc3ZkUyOXJsMVRUeDNCY042YmpvWnFLVUI0c3h5aDAzVGFZYTlkTUhLTXg2S2FBQkQ3bXI0dy01TmJtNVAyR01QMk9BTjVFaEJab1pIc1M3R211Q0FJX25EZENPUFBLT29tY0pwMUFlQWRlM3M4X1RmQVlvSzM2SXZGcWJKRnYzcHpR?oc=5",
-   "source": "The Korea Daily",
-   "type": "news",
-   "published": "2026-12-06T10:09:19+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Circle Internet Group (bStocks Tokenized Stock) Price: CRCLB/USD Live Price Chart, Market Cap & News Today",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTXNiaWltRHNDYlV6ZHo2TFBac1pIalpkY1A0MG4tVjY4U2JXcEJxUEQyRVp6YlpXcVVpZlltczRraWpCVmd0Q1JfY2J2eWttZTZVZjNvUVpKTmMweE9CLWFxR01TdjFhRUJaaGVFOHoyZ2k5SkozYnJWc1ZLWHBSdzlCYlUxcW8?oc=5",
-   "source": "Coingecko",
-   "type": "news",
-   "published": "2026-12-06T10:07:36+00:00",
-   "first_seen": "2026-12-06T12:00:05.858027+00:00",
-   "topics": [
-    "RWA"
-   ]
-  },
-  {
-   "title": "Binance Market Update | Fed Decision and US CPI Anchor a Dense Central Bank Week as Bitcoin Swings on AI Labs' Encryption Statement",
-   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPSkNVN3RyT1hwekV2RHE5UDdhc0NseF83MkQ1QkNudnA0eFpHbXVlcDV2YWotMVJFSFZ2QXRrclg0aF9YM1BhZHVGLW0wX3l1Z3JVUnNUbEtZaDNKdjRyLURhTlhuV0taMmJkVEFHTmxpOTVmQmFJSWlLaUhjdTZub2tfZHRySmZqbDc2U0tha0U3bmpjX3dLUGVpVkROWGFlVHVfMTRrTkZTcHpubWlaVHBJVHJRQ0VYbENDVWhCUDA4S1BhVUlGUmJzbmxVTXRnWS0xT2pLcUVJVjZrVkt1ZlpncHBpNi1CWTBoSGo1UHM4OEM3VkhLSEVaX0dCZVU1cUh5U0VIaVhzcWh1WlIxamRLNjlzMm11S1FV?oc=5",
-   "source": "TradingView",
-   "type": "news",
-   "published": "2026-12-06T09:55:00+00:00",
-   "first_seen": "2026-12-06T17:06:04.983211+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Blobs explained: the Ethereum design BlackRock says is draining ETH of value",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQamZGbjJVTDlsRGs0RkloX21DM3VKc0s2YVBObWlqTW5rb3hYN1RXMkZDR1JUSmstVHUzTk8wTFZQMkNYdUQxMkhFb3RZRm4wUE9YVkF0cWpsUzF5LThLYTE4QVY3ZGl1bU9kdlhscW11ZnFqelhkcTFPLVBQTDhIU0lHVQ?oc=5",
-   "source": "CryptoDnes.bg",
-   "type": "news",
-   "published": "2026-12-06T08:48:34+00:00",
-   "first_seen": "2026-12-06T17:06:04.983211+00:00",
-   "topics": [
-    "Ethereum"
-   ]
-  },
-  {
-   "title": "Bitcoin (BTC) Calms at $44K, This Altcoin Explodes 55%: Weekend Watch",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeHNvM3VSbWVSYzhqUEZtTTU1Z0lvOVpheEFaVFo3bEJZRG1zTVpSVGRqbkVmTVI3blFQc2NpbnF0eDlHT1B5bzBZelNEMW9raFB6ajl1ZVJNR3BOODZtVkZRZnFOMDgydFZ3WVFXTnBTMUtFR2UtdTNuTlhnV0haa0NPbmZrVU5aQzAzeDFUR0c0T29BZ2FscGFrR1EySFVZRG1N?oc=5",
-   "source": "CryptoRank",
-   "type": "news",
-   "published": "2026-12-06T08:45:51+00:00",
-   "first_seen": "2026-12-06T12:00:05.858027+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Ethereum Price Analysis: Can ETH Defend $1.4K or Is Another Crash Imminent?",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZjRaZm1pa2t4VjZNa2E3NUdFVmk0dFd5Z1p5dWh3NFdfSS1STVJFWkd4SURFdEh6Z2Rab2NqZ3lEM01LVEFISVctc3VCSkZYSE5LWGhlejhiZXJQUEhWM01IcFA5VEttY1Z2ZE9ScFNBX2tTejdySGo1dDQzWWlTYUJuTlNrV2lLcTRsUHZnSW12WDB2UEl1eEstWHFfd0NLTWU5al8wZWtoOXYyV1pJ?oc=5",
-   "source": "CryptoRank",
-   "type": "news",
-   "published": "2026-12-06T08:45:51+00:00",
-   "first_seen": "2026-12-06T12:00:05.858027+00:00",
-   "topics": [
-    "Ethereum"
-   ]
-  },
-  {
-   "title": "BOLD Stablecoin Price Today, Historical Data & Market Cap",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jTDdRcE1yV3VYNGlqZHlVblZ5OVdHTm1YYTByaWRPRVpLSkVOcngzMlZLVVUwUGdzUjc2UF9nRUdPRlBuY1pzTUZlcFp3WWludmtFRm50VEJWZVRLbFE?oc=5",
-   "source": "Bleap",
-   "type": "news",
-   "published": "2026-12-06T08:17:00+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Stablecoin"
-   ]
-  },
-  {
-   "title": "Nine Bitcoin Core Devs Pledge Post-Quantum Proposals by End of January 2027",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdnJXbG9kWDQzTzNJbVpwTnRfSjNkUlQ5dVZlM3RYLUJScW5OdEhYTWtjQVV3czh2SjRaVEZZTXdmRkxvSlhRZU1tdUFNMDU4Nk9kNEZUUDdLYmwtNkg0YVl6QmF4Sm5jdXBEVzlxdGZBQXdzYnF2S3dlaExySWh4MjdHNjA1c0pFTlJncEJJN3hKUkl4LWtPOGk5U2RyYzc2RFhnVnNZYXd2RDB5UTQtM2dSYndtX2UyQnFpWUVqbXV4TU9jOTduTm0zekxUdndtMVE?oc=5",
-   "source": "TradingView",
-   "type": "news",
-   "published": "2026-12-06T08:13:54+00:00",
-   "first_seen": "2026-12-06T12:00:05.858027+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Receiver Redirect stablecoin remittance",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ydkFZS2pZVW5KTHJOWDUydWdGd2hQVTViaUs4QmZsVXp3ZHVmZHhMeHIwNTc3R3Q0NW41R2hZOThqUnpRdkFIdVVSbENRdl9RTW81anZPcG1tenRuR19YSktvN2RVWklfYm13aDZudUJLWU5VYW1WdEZhMA?oc=5",
-   "source": "Startup Fortune",
-   "type": "news",
-   "published": "2026-12-06T08:08:18+00:00",
-   "first_seen": "2026-12-07T07:14:05.317119+00:00",
-   "topics": [
-    "Stablecoin"
-   ]
-  },
-  {
-   "title": "Bitcoin Crashes Below $44,000; Fears of Cascade Liquidations, Margin Calls for Corporate Holders",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WbGMxMzUybjVBbHlLZGR4eU41cUNKOF9qSXNOOEJzTklCYTRNSEJSMzk2eWoxVW8yVWdNWVRUdnRlbzV6eTdtNk1SUlFUbTlMYWpvVWZhbmd3bmZlSGNoUWdZRE9paVVOQVRuQl8zNlBZcmJjd2c?oc=5",
-   "source": "BigGo Finance",
-   "type": "news",
-   "published": "2026-12-06T07:55:00+00:00",
-   "first_seen": "2026-12-06T12:00:05.858027+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "GENIUS Act Stablecoin Rules for Credit Unions Reach White House",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM0dKNkZXOXVrY2xsN3oyN1B1YVAtZzRDNFQwSVZHVndULTZkaHdEcXhVLVBMaXRxcFpWek42RDE1ZVU4UlVmcV9DeXNxem1DOFpLZGdMWm41ZmlSeUNXZWVCb3BsbkZyZEdVU1pvc0NBN0JwWWRBWHRLWklfaV96bjc2Yw?oc=5",
-   "source": "CryptoRank",
-   "type": "news",
-   "published": "2026-12-06T07:47:34+00:00",
-   "first_seen": "2026-12-06T12:00:05.858027+00:00",
-   "topics": [
-    "Stablecoin",
-    "Act"
-   ]
-  },
-  {
-   "title": "Bitcoin crash \u2014 Crypto Drop Deepens as ETF Outflows and Margin Calls Spark Fresh Fears",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vSzFJZHBkUXU0WGJhYS14bExFdGdPTVpKX3pNdFdYbXhOeUdjSkZ6OXdwME5LekZSSnplSlFIVUhyWlZyZldCcEhZaEc3RjBIQS1hVG91REltRkkwcWdwcDN3cGEyVE0xaFB2NA?oc=5",
-   "source": "The Korea Daily",
-   "type": "news",
-   "published": "2026-12-06T07:41:44+00:00",
-   "first_seen": "2026-12-06T12:00:05.858027+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-   "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "type": "news",
-   "published": "2026-12-06T07:40:00+00:00",
-   "first_seen": "2026-12-06T12:00:05.858027+00:00",
-   "topics": [
-    "OpenAI"
-   ]
-  },
-  {
-   "title": "Trump Media sent $25 million to cover a margin call on its Bitcoin-backed loan, Reuters reports",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYlE4N0ZUQzdITUQ3Z1NlZnpIaGZMSnIyWHluUlZRVlVRbzkxZ1RMS1VPOFUwZ0txRS1wSVRFWVVENTF2Mjgxd0w4bDM5ZFMxRDA1UjRTamJKZmpYQk9HVTZsM3lOdWVzd0lwT0hNV1E2VFU2azdnRzJNNll6MEZkN0Z0b2lNWHEyM0lZaTd3S3dGd2xFNzFUcFVGTkdjZl9xYlJQcWFHZ0tnWHI5MGR2Uy1wNzZCd1ViSHc?oc=5",
-   "source": "CryptoSlate",
-   "type": "news",
-   "published": "2026-12-06T07:30:00+00:00",
-   "first_seen": "2026-12-06T12:00:05.858027+00:00",
-   "topics": [
-    "Bitcoin",
-    "Trump Media"
-   ]
-  },
-  {
-   "title": "Polymarket Buys DeFi Startup Brahma To Deepen Liquidity",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT0cwcUxiVTRTR0NpUXQ3VDlvMElULTFWNWZ5b1FUcFpZcTloZUItS1lKQWtnSktPVWZSZEFYMGVVVjVCZG5naHM2bGEtTmd5emtKZlQwMjZjeExYczlTTzdoRXVIVjV0THNTZGtnR251M0M5RnpZLVJDZFBpZGQxenNEb1NsUjVCRm9nRG5Hb09kYmh0RnR3czI2b3d3UQ?oc=5",
-   "source": "CoinMarketCap",
-   "type": "news",
-   "published": "2026-12-06T07:25:18+00:00",
-   "first_seen": "2026-12-06T17:06:04.983211+00:00",
-   "topics": [
-    "DEFI"
-   ]
-  },
-  {
-   "title": "OpenPayd, Triple-A Partnership Links Stablecoin Cross-Border Payments to UK Faster Payments and European SEPA Rails",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxON1V1MHBNelNELTdadjB6ZnJIaURNT1hVU0FjaTNfeGplN0M0eU9SdlBsSkgzZkxDUE1TS0NQczN4TXl2ejVlb0xUVncweEpGTVBMdThaLUFjZk1KNUxlcGQ5SVdKay1MVDh0Sks0bjBJWnJpdmdxZFNFQUF5MnpOREVZVHdnQ1BKeWxuNmFOTHNIeWZJNTRSd2xQOG1icmV4M0VtQWJVeU1GZjhYVTFJbENCZ3BuRlByVjFFaFRXenJlTUpSRGd6al9TTlc1M3Nha3NwNkdIX3B5cXJLZFF0dFctUi1zOUJWNnMxZXFKamhSbUJBUGc?oc=5",
-   "source": "Crowdfund Insider",
-   "type": "news",
-   "published": "2026-12-06T07:24:09+00:00",
-   "first_seen": "2026-12-06T12:00:05.858027+00:00",
-   "topics": [
-    "Stablecoin"
-   ]
   }
  ],
  "stories": [
   {
-   "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+   "title": "Ethereum Foundation Says BN254 Is Insecure; Tornado Cash Users Told to Withdraw",
    "outlets": 16,
    "topics": [
     "Cash",
     "Ethereum"
    ],
    "items": [
+    {
+     "title": "Ethereum Foundation Warns Crypto Curve BN254 Is Insecure",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwbHpoeGNCa1NlcGtBV0x0VG1aY2g4NlZwZXUzX3dxWmIwWEVjU201MWRWVDlsT29mcXJKbnZtVmlkdGQwcXF2UXRyRlVFYkc4UlRXM3JKc0VPNzJ6a0R4YVExSGRSOXNfd2k4MnB1TDkyVjg?oc=5",
+     "source": "www.trendingtopics.eu",
+     "type": "news",
+     "published": "2026-12-07T09:27:03+00:00"
+    },
+    {
+     "title": "A Security Breach on Ethereum Invites these Crypto Users to Withdraw their Funds",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeTVUNU5oVzVMbk5JYTZnZ0hDZm9ULTdqRTFhUjdVMEg0OVdKUm1Ta0NWcU5ybzFkTGhNVlFvR1hid1R1MUgtbE83MXpmN05SUDh1UXZwUzhpdFdGNWx5MWtSeVcybmlvSm1tTDdUNzFVTG9qVUtPMUZZZjlScEt2NzhGUEZHTWhTVTJmbzl3b0gtNzRFb0xZMkE3MHhFOE90YmhRaTVGUHd4bDA2b0dzOGl3?oc=5",
+     "source": "Cointribune",
+     "type": "news",
+     "published": "2026-12-07T07:05:00+00:00"
+    },
     {
      "title": "Ethereum Foundation Warns BN254 Insecure, Urges Tornado Cash Users to Withdraw Funds: 14 outlets compared",
      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQkIyLTN5dmpBTVd2Um5mbmFvREV0aWUzdzRveWdmWVN3QU1MRkpudDdZNkF6OXktQWVpYy1lemdwdjBDSGhXWnN4U014X2VXWFVwekZTbWtiaGtpNzVoUXRvXzZiTlNDcjlhekxrRmhuVWd1NlJtenRFYkxkVG1wdHNWRFA1MU93M2tDZi1hTFFXM2VoSHhHemFVelB0Nm5Td1dEaGVhTzZzRmpzb0E5c3FsQzFXLWNZOWFuT195SE1GSklsejFkeVAtRG9yd2YwTTFIY2NkOXZFWjY3RFB0SzUyMG9mVVZrTFE?oc=5",
@@ -2462,7 +2914,14 @@
      "published": "2026-12-07T05:23:04+00:00"
     },
     {
-     "title": "REALITY CHECK | Ethereum FoundationUrges Tornado Cash Users to Withdraw Funds",
+     "title": "Ethereum Foundation Says BN254 Is Insecure; Tornado Cash Users Told to Withdraw",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUmp4M202bjZ0ald2UnFCTGhyZEFRNWhyM0F5dXpLVTlTczZCdTdzRUxPR1lFZzQ0Z0ZVZWVNMXVrc3ZsRzloQlVBdFVLbmE0QlJCM0pUZ1AtR19abnNyaWZ4N3lScFJDR0Zoei0yVThNSDA1TkUwTUV5OTZBbjd6TDBlMXMzM2pTRHZUVHB2T043QQ?oc=5",
+     "source": "Briefs Finance",
+     "type": "news",
+     "published": "2026-12-07T04:15:00+00:00"
+    },
+    {
+     "title": "REALITY CHECK | Ethereum Foundation Warns Tornado Cash Users to Withdraw Funds",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3OHhoeVBCbFZsMkgwbHdTTUJsOXE1d0tRbmZnR1NzNWJYaGhTZTBuV00zcUFjbVozaDE3N1A0djFlVmNqMk9RYVNPWWZnb2ZnUTlSdlhYSnJlSi16QkxVY1RPYXNLWUNhTTF6TEF2VHNpT3lySEg4RDd2Y2Qwdw?oc=5",
      "source": "BitKE",
      "type": "news",
@@ -2474,13 +2933,6 @@
      "source": "BeInCrypto",
      "type": "news",
      "published": "2026-12-07T03:29:04+00:00"
-    },
-    {
-     "title": "Ethereum Foundation urges Tornado Cash users to withdraw funds, says conventional computers can break it",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOVdxUUptYThoV1JINUlCRXNuSHJJZDFsMmxGamxnYlBiS1psM1VQWk9yQllQWDUzYkpnaEV5LWNPdWtoenZQYXVEUVN1c3RuWVRLcEs0TzFYLTYzWXZHSjNGMVEtUlJMd2NiNi1SaW01cGpFXzVVMWZ3NkNVSlVpa2Y0WHNNMkFlYlBDQWFuaWVabHMzdGRNTjQwTUx2VEVIUldZRVJEc0I1Y1lnTlZzLTU1ZDZXZGRkN1B0LWtWZVhaUkNqaS1BX3dhRi1pTjZERVV6b3R6UnQ0TlJpNnFjdnNWQQ?oc=5",
-     "source": "\ub514\uc9c0\ud138\ud22c\ub370\uc774",
-     "type": "news",
-     "published": "2026-12-07T00:25:22+00:00"
     },
     {
      "title": "Ethereum Foundation sends urgent warning to Tornado Cash users",
@@ -2504,6 +2956,13 @@
      "published": "2026-12-06T18:17:56+00:00"
     },
     {
+     "title": "Ethereum Foundation Urges Tornado Cash Withdrawals",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc21BbnEyQWJBUlViWXNDcFVSZHZrSnRRRFhLQy1Scmg3R0trSWRuMXZMNHI3NUZjWS1tLVhpVmplX2dsMTZWZHA3aE9OSnBIdFlkSkdJV2pTWVlyTkdUZ0dzTW9zNDEtSXAzYjhkTE1EbXBHallYaGZpeDZTeDIxQzBNTnNmSHBMaU1aRFhqZw?oc=5",
+     "source": "The Defiant",
+     "type": "news",
+     "published": "2026-12-06T17:23:44+00:00"
+    },
+    {
      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
      "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
      "source": "The Block",
@@ -2518,20 +2977,6 @@
      "published": "2026-12-06T16:56:19+00:00"
     },
     {
-     "title": "Ethereum Foundation Cryptography Warning Puts Tornado Cash and RAILGUN in Focus",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQVp2bkY1WktoeHhqYjF1WUVYQVFxOUVGME9WdVhuNjRjVDdVM1FVS1djVk4ydHhUXy1QRUk4ZHF5NFZLSkRYWGxWVXhNSDNaeFVjUTFSWXgxcTNSUDNrcklKRE5Mc0Jydy1yZGxFcWhIeXRmYnRNdGRlMjJ2YXpjZQ?oc=5",
-     "source": "Kriptofoni",
-     "type": "news",
-     "published": "2026-12-06T15:36:00+00:00"
-    },
-    {
-     "title": "Ethereum Foundation Urges Tornado Cash Withdrawals",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc21BbnEyQWJBUlViWXNDcFVSZHZrSnRRRFhLQy1Scmg3R0trSWRuMXZMNHI3NUZjWS1tLVhpVmplX2dsMTZWZHA3aE9OSnBIdFlkSkdJV2pTWVlyTkdUZ0dzTW9zNDEtSXAzYjhkTE1EbXBHallYaGZpeDZTeDIxQzBNTnNmSHBMaU1aRFhqZw?oc=5",
-     "source": "The Defiant",
-     "type": "news",
-     "published": "2026-12-06T15:23:44+00:00"
-    },
-    {
      "title": "After AI alert, Ethereum asks users to withdraw funds from Tornado Cash",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWmtsckZ2dzlmbWJSNGJ2c0Rsb1JCWnJBYmoza21oNG1tYnNTdVZlZ3dlZGRXZVI4dGJlazNGdXNlTElWOXpzbUt3WjdxWFpBYmNRck9ZQ2hUVWp5VFJDZTlOeDQ5SGdjcTFiMVpkUFowVjEyQUNOSHE0Q1Z0eUJvcURxbDZLZlpveURGdnlVOGhObTVmd0NWMXBYY2JrZ2dtemFwWkJWN2U2SnY2Rk1vQm53cw?oc=5",
      "source": "Observatorio Blockchain",
@@ -2544,13 +2989,6 @@
      "source": "Decrypt",
      "type": "news",
      "published": "2026-12-06T15:18:20+00:00"
-    },
-    {
-     "title": "Ethereum Foundation says BN254 curve is insecure, urges Tornado Cash exits",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOXZpZTBQV3ZiZGpIckNib29yUGhGVDFDdERlQVItTVprTkluRlp2V0MwUUc1bklXSzU2UXBZblZ2NGQxVkFyX2J1eUZOcUdQeXE0ZEJRc3FCQU9Cc3VpaWVRR3JPYUxjaGJKSTJBbVNwTzItRHh3Rm5JamhZYkF2YmxtMTk5TGZSTm5nODRYX29VS0dSZjFyRGlR?oc=5",
-     "source": "MLQ.ai",
-     "type": "news",
-     "published": "2026-12-06T15:17:06+00:00"
     },
     {
      "title": "Ethereum Foundation declares BN254 insecure, urges Tornado Cash withdrawals",
@@ -2569,33 +3007,135 @@
    ]
   },
   {
-   "title": "Trump Media Moves $25 Million to Cover Bitcoin Loan Margin Call",
-   "outlets": 10,
+   "title": "Vitalik Buterin says Ethereum validator cryptography is no longer comfortably safe",
+   "outlets": 9,
    "topics": [
-    "Bitcoin",
-    "Trump Media"
+    "Buterin",
+    "Cash",
+    "Ethereum"
    ],
    "items": [
+    {
+     "title": "Buterin says Ethereum validator signatures are \u201cno longer comfortably safe\u201d as ether trades below key averages.",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa05hRlduZGdTT2dOSzRBYTFYOHdYQlpsTFhOWFBtVUY3SjM5RXZlLTFidW9iNjlYMXRYVlc1QnoyTlk2YjAzNkZKU2dLWUw4ZkdoWnpVMXZnWmpTeGNHWlJJaXhVOUZPWndrNVNJMXg1S1BHZUNjMW9hWkhTTERLODR3NjNZUDNYVjdERXZZZHF0WWsxdkpCZg?oc=5",
+     "source": "Pluang",
+     "type": "news",
+     "published": "2026-12-07T07:56:13+00:00"
+    },
+    {
+     "title": "Buterin warns Ethereum\u2019s validator cryptography is no longer comfortably safe, raising a long-term security concern.",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPam52OVJqUnlHMTI3dE5tS25PemR1TGpxSlRuQU1sbFI5TjlXSFlLZWFtaXdOY3NvVFo5dmo1M0ZseE5JMnBzdF84ekY1U3JSQmdnbzdzOEZlR25RemRTem5nUDRwYlc3Q2tfcUszQnNSZG1mQUZTRDZCTjVOUWZfUXMwZjdTQ2Z2MzlQN2dxVHpzdzZoeFNkRnJn?oc=5",
+     "source": "Pluang",
+     "type": "news",
+     "published": "2026-12-07T07:56:13+00:00"
+    },
+    {
+     "title": "Vitalik Buterin Warns Ethereum Validator Cryptography Lacks Safety Margin",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91NWpmc3A5NndPZ1lsNV82V0NQZWotN0diRUNTY2lSRU1BdENmSUhNQmQtMnpuMEdQTlRRcVppM3hiZ3Q5NnBMUkNlNnFpUHBDdjFVUXVhMl9zcWM?oc=5",
+     "source": "www.tokenpost.com",
+     "type": "news",
+     "published": "2026-12-07T07:06:12+00:00"
+    },
+    {
+     "title": "Buterin Says Ethereum Validator Crypto May No Longer Be Safe, Speeds Quantum-Resistant Shift",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnY1d1NTlxM3g0R0hPbHF5RWVTYy1Gd0V2VUlnV1g4cmFKbjJxUzNEV1Rjdmgydkh1MUVfeHBTQTZoZ0lRRTBSejFBYVRNMGZwQU91SQ?oc=5",
+     "source": "bloomingbit",
+     "type": "news",
+     "published": "2026-12-07T07:04:32+00:00"
+    },
+    {
+     "title": "Vitalik Buterin Warns AI Could Erode Cryptographic Safety Margins In 2026",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMU5yaEZYcUh4cUFWcC01RFBncjBZUlJjamNBQXF6WVUzZ0daak0tSnUzRno2dURxZHRWV1dkNmhIbGo2U2hkZlZ6ZkxEbGN1eFVMNjVrWU1rdFhSYm5YZVRuZ1dUMGRYeHdRSVI1Q0cxd205cENNWnZ1eGxKYUdDQzJwTzNCMklOU2V1YTZvMnJSZ3h2NXBBZGlNZThJTkJIUWJJMFRla1RFenY3XzBYS1lNMA?oc=5",
+     "source": "OneBullEx",
+     "type": "news",
+     "published": "2026-12-07T06:33:09+00:00"
+    },
+    {
+     "title": "Ethereum accelerates shift to quantum-resistant security, Vitalik Buterin says",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOamx1R0N2VmtadWJVbm5lSkhaVUlCMERkT01heXhmdm1adHRRd2NPRGNmYWNhZWw5eUpuUWdnUFdYT2FVRzZMR01ENThrUXk1VlJ2ZXdDWnhJaUktRjROVWk4eHJMUEEyaHlIN0IzN0d4eFFRMVdsV1gzNmhsV0cwdEZNd1BrU2UtbWxF?oc=5",
+     "source": "Crypto Briefing",
+     "type": "news",
+     "published": "2026-12-07T05:33:45+00:00"
+    },
+    {
+     "title": "Vitalik Buterin Says Ethereum (ETH) Validator Cryptography BLS12-381 Is No Longer Comfortably Safe",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ETEpVRFZiWHFlZ3M5TXdrT2Q1d2FCN3hXYWYyQ0xXRFhYUk1sendWTkV2WlRCcFJ1R1NYbzZmVnl0LTJnWmN3LVpfa0UxQ3lvb2NUdG44ZlBqQQ?oc=5",
+     "source": "Cryptonews.net",
+     "type": "news",
+     "published": "2026-12-07T04:30:00+00:00"
+    },
+    {
+     "title": "Cryptography behind Tornado Cash can \u2018no longer be trusted,\u2019 EF says",
+     "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "type": "news",
+     "published": "2026-12-06T23:49:31+00:00"
+    },
+    {
+     "title": "Buterin Says Ethereum's Cryptography Is No Longer Safe, Overhauls Quantum-Resistance Roadmap",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tdTIyazBsQ0FNWDlIQW1UODlMT295N0VlUnBkUVFCLXZwQTdGNFJFSnpVQUZ6T1RDdEV1R3ZONWgxZnE3ZzRHeng5TTA1WmpZTFBIZnBBUi1OOWRFazNWNWhoa3E3SWZGTkpFNUNIV2U2dktfZlE?oc=5",
+     "source": "BigGo Finance",
+     "type": "news",
+     "published": "2026-12-06T22:25:00+00:00"
+    },
+    {
+     "title": "Vitalik Buterin Says Ethereum Cryptography No Longer Safe Enough, Speeds Quantum-Resistant Shift",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JVlF2LTNxVnZPamxRdm9yUUVmaTVOMzNlcFhIZ3lNY1BCUmhzUktiQUVsNWozN2x1aHh3N3FQNGRzdTR1Snl0ZVVIb0VFZW45U1lVdw?oc=5",
+     "source": "bloomingbit",
+     "type": "news",
+     "published": "2026-12-06T21:56:31+00:00"
+    },
+    {
+     "title": "Vitalik Buterin says Ethereum validator cryptography is no longer comfortably safe",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOak5URGF4TVBxUE9qQm14SFRsSlBMczFjWDhwSHlyeVhjc1h2S0J5Vm5CRTFSUGY1MjZCdUo1U0dzSmxMaWRaTDdqczZHUUZKZzM5VFdBUGZHb2JiczFYamc5cTg2Z1FHT2J5dEdQaVdKRHdueVJ0RlhtM3laYUhJaU5yMHIwNDRiNzdiV0Fn?oc=5",
+     "source": "Crypto Briefing",
+     "type": "news",
+     "published": "2026-12-06T20:21:39+00:00"
+    },
+    {
+     "title": "Vitalik Buterin says cryptography behind Ethereum\u2019s validators is \u2018no longer comfortably safe\u2019",
+     "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+     "source": "The Block",
+     "type": "news",
+     "published": "2026-12-06T20:13:40+00:00"
+    }
+   ]
+  },
+  {
+   "title": "Trump Media Moves $25 Million to Cover Bitcoin Loan Margin Call",
+   "outlets": 9,
+   "topics": [
+    "Bitcoin",
+    "Margin Call"
+   ],
+   "items": [
+    {
+     "title": "Margin Call Bitcoin Loan Impact on Trump Media Finance",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92S2ZIX3pYZTBVMVAxYm1ReGU3b1B5UzgwQjExN0J5U2ZxcVZPSEc2al9IaEpGaVVMQlVFbFNaV0FvU2VEVWRrWHg0UnNvTGs0dVBGRzhQenVUa2lVeXVvVW8xcm8zMGtpLTMzbjg0a0I?oc=5",
+     "source": "The Cryptonomist",
+     "type": "news",
+     "published": "2026-12-07T10:30:08+00:00"
+    },
+    {
+     "title": "Trump Media Transfers $25 Million After Bitcoin-Backed Loan Margin Call",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORGRrdHp1Q19zR0VaLUJjdnk3WHBVTzdwZklHZ1NNTHBXUVJYa05EdFUwdmtpREF0MXJoNExmeXA1MFcxUFlLZzlxZXIwQW00bnhlbEdMN3hwSDBUbkZaN2owc0JwbXFLaTFycVd1RTlRd2VpZlMwVTFEZmRjcjBaR19ZWHZSQ2lRMnR3R002V0NSM09QNGxIc2VmZ1J3Tko1bm5jWl9RUXI5NDRGXzdoR0Y2ZG85RnlGZ2UyMFM0azM?oc=5",
+     "source": "marketscreener.com",
+     "type": "news",
+     "published": "2026-12-07T09:29:17+00:00"
+    },
+    {
+     "title": "Trump Media reportedly faces margin call on bitcoin debt",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNTY5SGlkQXhJVDE0MDdvV3p0aEVDV2dWLURhTlZmNk1GdTZBRGtJa3k3T3NuVkJ3UExvd2VmMU9rWVYzcV90b1ZFZHE1ZnRZRjVzc1hIWkpJVDN6VERvZF80OEdCeG1sSEx6d095TDVDQklvenRmcE94RWRMcTJRNGVoTWxWWGJvY080TjhvRUo4NlhSZWpnblVfdkRUN09fTTVBMWVQb1RxRG8wRmc?oc=5",
+     "source": "marketscreener.com",
+     "type": "news",
+     "published": "2026-12-07T07:45:02+00:00"
+    },
     {
      "title": "Trump Media Hit With Crypto Loan Margin Call, Sends Additional $25 Million as Bitcoin Plunges",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QbU9oTXdQaDhXeXFQd1lGUVdfWTI4MXQxeFRmamV4Z1BJMU9oclNEd1BIeXZ0cHNKTTBydlNGWDJUTFNvdUVodF9jYjNNOE1zaXJYeUlackViV2xrMTNzT3d0aUx3M3dXWHdBUWt3am5MVjhCcHc?oc=5",
      "source": "BigGo Finance",
      "type": "news",
      "published": "2026-12-07T02:06:00+00:00"
-    },
-    {
-     "title": "Trump Media\u2019s $200 million Blockchain.com bitco...",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSjcxSURNeUxmR2hsck95akl0ZEdDVnNqYzRJc1JXcnlBNGZzNVhZZG5rNWVxWHFQNUpxUjFmUFU2YmtIQmloZGU2RGxzQzhJTWZXQmw5aTExMVFKd0xqak1pWmhGSURwaE5OcFR6elM2ZVAzTlo3bFoybTFMOHhZXzMtWFhuQS1iQXZCZlAzZVhWQ3c?oc=5",
-     "source": "Pluang",
-     "type": "news",
-     "published": "2026-12-06T20:44:30+00:00"
-    },
-    {
-     "title": "Trump Media's $200M Bitcoin Loan Can Be Sold Off at 87% LTV",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aR0NEZl84QnFQYmdjbDBZZHJpa0hDaWhaRFZ5bi1tclFOZG1tNmZQNU53RmRHWi03dzBleEhvbXJVZ0NKT3QyeHRLUkVpaGVpcGdUcXlkZXdneVhjdEh2aGczUnVKNkpyVWJ0d1ZzaDJNcVBaaFE?oc=5",
-     "source": "Altcoin Buzz",
-     "type": "news",
-     "published": "2026-12-06T20:27:23+00:00"
     },
     {
      "title": "Trump Media faces $25 million margin call after Bitcoin drop, report says",
@@ -2638,184 +3178,44 @@
      "source": "99Bitcoins",
      "type": "news",
      "published": "2026-12-06T16:14:20+00:00"
-    },
-    {
-     "title": "Trump Media Transfers $25 Million to Cover Blockchain.com Margin Call on $200 Million Bitcoin Loan",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcVpCa2JwRXRtNERHSThwUkxtejNBUGZtWklZWTZ1NXp3d2FWWkd3Z3ZWcE1ZQ1JfTG9IaGM2SmZPMVVPb2RyQVpjQlVfU0FJZ29KckswcWlZY2lWZTc4WjRPVHNKZmVCYjRrd3Y0S1BWUU9LVHdrRThaRTNMaVNnOFlrWWVKOTdaN2czSFl0dWZXVFUydmtqTDRiREl6d0RobjMtTHg3cUFYcHZ2cXk1ak5YZzJJZW9qeDhvT0dxN3ZWdFdRcHVpb0MtWG9KMHR3ajQyQm1VSjRvVHhNV245TTBlZ3hPX3gtcGc?oc=5",
-     "source": "NewsCord",
-     "type": "news",
-     "published": "2026-12-06T11:21:41+00:00"
-    },
-    {
-     "title": "Trump Media sent $25 million to cover a margin call on its Bitcoin-backed loan, Reuters reports",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYlE4N0ZUQzdITUQ3Z1NlZnpIaGZMSnIyWHluUlZRVlVRbzkxZ1RMS1VPOFUwZ0txRS1wSVRFWVVENTF2Mjgxd0w4bDM5ZFMxRDA1UjRTamJKZmpYQk9HVTZsM3lOdWVzd0lwT0hNV1E2VFU2azdnRzJNNll6MEZkN0Z0b2lNWHEyM0lZaTd3S3dGd2xFNzFUcFVGTkdjZl9xYlJQcWFHZ0tnWHI5MGR2Uy1wNzZCd1ViSHc?oc=5",
-     "source": "CryptoSlate",
-     "type": "news",
-     "published": "2026-12-06T07:30:00+00:00"
-    }
-   ]
-  },
-  {
-   "title": "Vitalik Buterin says Ethereum validator cryptography is no longer comfortably safe",
-   "outlets": 9,
-   "topics": [
-    "Buterin",
-    "Cash",
-    "Ethereum"
-   ],
-   "items": [
-    {
-     "title": "Vitalik Buterin Warns Ethereum Validator Cryptography Lacks Safety Margin",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91NWpmc3A5NndPZ1lsNV82V0NQZWotN0diRUNTY2lSRU1BdENmSUhNQmQtMnpuMEdQTlRRcVppM3hiZ3Q5NnBMUkNlNnFpUHBDdjFVUXVhMl9zcWM?oc=5",
-     "source": "www.tokenpost.com",
-     "type": "news",
-     "published": "2026-12-07T07:06:12+00:00"
-    },
-    {
-     "title": "Buterin Says Ethereum Validator Crypto May No Longer Be Safe, Speeds Quantum-Resistant Shift",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnY1d1NTlxM3g0R0hPbHF5RWVTYy1Gd0V2VUlnV1g4cmFKbjJxUzNEV1Rjdmgydkh1MUVfeHBTQTZoZ0lRRTBSejFBYVRNMGZwQU91SQ?oc=5",
-     "source": "bloomingbit",
-     "type": "news",
-     "published": "2026-12-07T07:04:32+00:00"
-    },
-    {
-     "title": "Vitalik Buterin Says ETH's Validator Cryptography Is No Longer Comfortably Safe",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWDFoaDRlajZIdDQ3UFhLZUFrSHFIN0NxMHNzRlpOZVVaNUlFLUVPMTFic1VOQ19HaHZ0cWZKR3FzUG43UHR4SWJSczFHWjRJdVp5bXdzRFBZTHp4LUhfVGdmaWhieGRUZkZyZXM0UkRaZXJOeklYbnRiWGZOWk1RMDVqSkkyT3JPX2JFRkdpZkp1eW9oMGJabG83Wi1wMG1hVC1ZckxsUkpFV3E0MU5ESHlB?oc=5",
-     "source": "CryptoDaily",
-     "type": "news",
-     "published": "2026-12-07T07:00:00+00:00"
-    },
-    {
-     "title": "Ethereum accelerates shift to quantum-resistant security, Vitalik Buterin says",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOamx1R0N2VmtadWJVbm5lSkhaVUlCMERkT01heXhmdm1adHRRd2NPRGNmYWNhZWw5eUpuUWdnUFdYT2FVRzZMR01ENThrUXk1VlJ2ZXdDWnhJaUktRjROVWk4eHJMUEEyaHlIN0IzN0d4eFFRMVdsV1gzNmhsV0cwdEZNd1BrU2UtbWxF?oc=5",
-     "source": "Crypto Briefing",
-     "type": "news",
-     "published": "2026-12-07T05:33:45+00:00"
-    },
-    {
-     "title": "Vitalik Buterin Says Ethereum (ETH) Validator Cryptography BLS12-381 Is No Longer Comfortably Safe",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ETEpVRFZiWHFlZ3M5TXdrT2Q1d2FCN3hXYWYyQ0xXRFhYUk1sendWTkV2WlRCcFJ1R1NYbzZmVnl0LTJnWmN3LVpfa0UxQ3lvb2NUdG44ZlBqQQ?oc=5",
-     "source": "Cryptonews.net",
-     "type": "news",
-     "published": "2026-12-07T04:44:13+00:00"
-    },
-    {
-     "title": "Cryptography behind Tornado Cash can \u2018no longer be trusted,\u2019 EF says",
-     "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "type": "news",
-     "published": "2026-12-06T23:49:31+00:00"
-    },
-    {
-     "title": "Buterin Says Ethereum's Cryptography Is No Longer Safe, Overhauls Quantum-Resistance Roadmap",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tdTIyazBsQ0FNWDlIQW1UODlMT295N0VlUnBkUVFCLXZwQTdGNFJFSnpVQUZ6T1RDdEV1R3ZONWgxZnE3ZzRHeng5TTA1WmpZTFBIZnBBUi1OOWRFazNWNWhoa3E3SWZGTkpFNUNIV2U2dktfZlE?oc=5",
-     "source": "BigGo Finance",
-     "type": "news",
-     "published": "2026-12-06T22:25:00+00:00"
-    },
-    {
-     "title": "Vitalik Buterin Says Ethereum Cryptography No Longer Safe Enough, Speeds Quantum-Resistant Shift",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JVlF2LTNxVnZPamxRdm9yUUVmaTVOMzNlcFhIZ3lNY1BCUmhzUktiQUVsNWozN2x1aHh3N3FQNGRzdTR1Snl0ZVVIb0VFZW45U1lVdw?oc=5",
-     "source": "bloomingbit",
-     "type": "news",
-     "published": "2026-12-06T21:56:31+00:00"
-    },
-    {
-     "title": "Vitalik Buterin Says Ethereum\u2019s BLS12-381 May Be Within Nation-State Attack Range",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXUUM2Tmw3dWpxdFF2MXlGclZDT1pINkI1MURTY3lhVFUzSDY3TmNNMXFkeEFZZ3FWejFiRUhDdlZTd3VJbHZGU0Z3QzBYSktZUFhvQldrQ2wxWW8?oc=5",
-     "source": "TOKENPOST",
-     "type": "news",
-     "published": "2026-12-06T20:24:38+00:00"
-    },
-    {
-     "title": "Vitalik Buterin says Ethereum validator cryptography is no longer comfortably safe",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOak5URGF4TVBxUE9qQm14SFRsSlBMczFjWDhwSHlyeVhjc1h2S0J5Vm5CRTFSUGY1MjZCdUo1U0dzSmxMaWRaTDdqczZHUUZKZzM5VFdBUGZHb2JiczFYamc5cTg2Z1FHT2J5dEdQaVdKRHdueVJ0RlhtM3laYUhJaU5yMHIwNDRiNzdiV0Fn?oc=5",
-     "source": "Crypto Briefing",
-     "type": "news",
-     "published": "2026-12-06T20:21:39+00:00"
-    },
-    {
-     "title": "Vitalik Buterin says cryptography behind Ethereum\u2019s validators is \u2018no longer comfortably safe\u2019",
-     "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
-     "source": "The Block",
-     "type": "news",
-     "published": "2026-12-06T20:13:40+00:00"
-    }
-   ]
-  },
-  {
-   "title": "Bitcoin Rebounds Above $46,000 as Encryption Fears Ease",
-   "outlets": 7,
-   "topics": [
-    "Bitcoin",
-    "OpenAI"
-   ],
-   "items": [
-    {
-     "title": "Bitcoin rebounds 9% to $47,900 as quantum computing fears ease",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ1ZyYTY4M21DV0F3Zm13MENFcC1GZ2RMVUVDR0Q1QTNpdnQtc1AxX28yeWJOT3RyQU0tZHk4MkFjbDVXemI4VnJIVEYtd0NBclZlSVh5dG4zMWN5TkN3cTU2TlpjWG5ySUlFeFpJdmp2T0IzdTB4dmwwQ3J1Z09NWHU5a1U1b1FWTGQ5cTIyTUJtU0wwTXdDNEo0RkcxQQ?oc=5",
-     "source": "Anadolu Ajans\u0131",
-     "type": "news",
-     "published": "2026-12-07T06:43:06+00:00"
-    },
-    {
-     "title": "Bitcoin Rebounds Above $46,000 as Encryption Fears Ease",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMGxRU0c5eVZHczFSNTlhX3ZoYVJCN2JUZkc3ZlJ3X3VRRjJRUHYtV1Q2VnQzNGFmUGt4dmcwbC1rU2hLMS0xVWEybzM5YjAtYmY4U1FiVENRaWNRYlFHck9hUW1wZXluWG9lcTM2ZWFoWGtQeERwRnBYODdQQXNJaHNSbVZpVFBTWjVteTlrSkY4Ums?oc=5",
-     "source": "Dawan Africa",
-     "type": "news",
-     "published": "2026-12-07T06:10:55+00:00"
-    },
-    {
-     "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wYjZ1d1FtZzg4UGtMb1VUT2dNVERQM0QyeE1JMUlFdW5CY3VBZjBONkg0LVpudHNXN21zTDlROTJmZ0h0TmF2akhBVXp2MHdEY0ZCanY3RzBSN1plUXJxbkFGRXFQcGoyUzFvRHFDX21RVFIwTkHSAXtBVV95cUxPSVhyeFNKZUZ5a19Fbm90RWFkTS1CT04zcDBvTjh5YzZYZmdNNF81MHRnLWlic1M5NHpHVDdyV2JGRHJWSC1BOVFVYlpPQ1FuN0thaXVmSUhnX2ZvQkp2bGhfUDZ4MWtVOFZhbXJjXzRXeGpFLVhIdlQ3OWs?oc=5",
-     "source": "CNBC",
-     "type": "news",
-     "published": "2026-12-07T02:30:00+00:00"
-    },
-    {
-     "title": "Bitcoin rises to $46.5k after encryption fears spark crypto crash",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd2RFNC04bTVqdUtPMEpkcmh5dFF5dVJlR3IzZWI2dk1lV0o2XzV6T1kyWUNhY0xwZG1EQW12UjR2TlhSNkNYODFKeEt1anU3VGZsSjhHRTNFeHRySkdoSjE3clJ2OTBEREFHckdmQUg0amZtMlg3cUVMRlpQZEtlVTNiQUpQbUROYWg0OXBVUTdnVHRJU3l1MDh2RQ?oc=5",
-     "source": "Yahoo Finance",
-     "type": "news",
-     "published": "2026-12-07T00:56:00+00:00"
-    },
-    {
-     "title": "Crypto Market Today, Dec. 6: Crypto Rally as OpenAI and Anthropic Calm Crypto Security Fears",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObGxWS3FUajVxOGpILV9Ob1hlck9CNjZ1b05oU1dNTFpTTFVJTnRJanVha005dG1CeEx4M3FxTFhVMkdkN2x4bGNXRFh3Vlg1ZzZMY1Z2LTFqbzZESG9oTGpFNzdiTW4xOVNyWklRX2pzM2F1ZmxfbFNuWklWYVVHWV9mWlFCdjhrakwxWkplTmtESlBSSGdFM24ycGpRSmRtWjZyUlduWjEyMnZWTUdoMjQ5R2JyN2F1ZGc?oc=5",
-     "source": "Nasdaq",
-     "type": "news",
-     "published": "2026-12-06T22:57:00+00:00"
-    },
-    {
-     "title": "Crypto market rebounds as OpenAI and Anthropic ease quantum security fears",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYkFKTFVtUHFwU09xczh3cUl6LV9xUDFLeG1haHU5d1hGLV91eHpSRVZUYlZZSFZ6Qllzazc4RGFHMmFkZXprZXFjS2R3TkotODBYR19nbjFBNFdpZ29DOGVpWGJyTVVMNDJ2cEswOG9LR0xfSGtOYjhrNGFiVG41bE1WdzhHY2VLdTA5WmEzaWlnREtmN3o1LTVzZXRvdmR1WUc2T3pzOXdEWFZ3WEFaMG5ZMC1HZUgzYUhncFhXdDNSc1kxOFh2WnBiV1p5SVR5MENJaHpn?oc=5",
-     "source": "TradingView",
-     "type": "news",
-     "published": "2026-12-06T22:43:38+00:00"
-    },
-    {
-     "title": "Bitcoin Crash \u2014 Crypto Plunges Amid AI Encryption Vulnerability Fears",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tZC1LdEdJekluZC05WnpnVnNVMndkTmlKeE9zMTd3ZmlVMTFieGZWZjI2RDdWaFYtN3c4VlZkTlRPT0JWbWh6YmdTd2hDWFFjSDRMU3BSSUNGajVNdGVrMkItM1dPSU9UaTVXQmMwMER0cE52ekhB?oc=5",
-     "source": "The Korea Daily",
-     "type": "news",
-     "published": "2026-12-06T15:19:00+00:00"
-    },
-    {
-     "title": "Bitcoin crash \u2014 Crypto Drop Deepens as ETF Outflows and Margin Calls Spark Fresh Fears",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vSzFJZHBkUXU0WGJhYS14bExFdGdPTVpKX3pNdFdYbXhOeUdjSkZ6OXdwME5LekZSSnplSlFIVUhyWlZyZldCcEhZaEc3RjBIQS1hVG91REltRkkwcWdwcDN3cGEyVE0xaFB2NA?oc=5",
-     "source": "The Korea Daily",
-     "type": "news",
-     "published": "2026-12-06T07:41:44+00:00"
     }
    ]
   },
   {
    "title": "Google, OpenAI, and Anthropic Halt Cryptography Research at NSA\u2019s Request",
-   "outlets": 5,
+   "outlets": 7,
    "topics": [
     "OpenAI"
    ],
    "items": [
+    {
+     "title": "Tech Giants Google, OpenAI, and Anthropic Pause Cryptographic Research (Report)",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNldnOVdBU0ZIc2dnYWFSX2hhTDlhNVdnSGE2QXpiNXhsSTBYa3lidERHTTh4Y1lIYTltQkpfR2FVZ1dfbERkX1E3S1VLYjBxVVpEMGZPZ2ZfRG5kSV83VmNTaUN4QzQ5R1pZeHhkNjRUdHVQTEFTbG1SYzBrU1Y5ajRGUmhwNTBPRXNYenlrMlVVVGl5VzJ1ZFItLVBnckhFYVUw?oc=5",
+     "source": "CryptoPotato",
+     "type": "news",
+     "published": "2026-12-07T11:55:00+00:00"
+    },
+    {
+     "title": "NSA weighs unprecedented restrictions on AI encryption research after OpenAI and Anthropic discoveries",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hZW9YMGxTMlQyVDhSc3R4RkFSQWdfYVNJVXFqQmxCR3lFUXloSF9ZeDV2MTBQc2hBemV2ZEJPemY3MWhHalF0cFJqR2g3TmhnS3k0NGZ1clYydnJSNUdOd0NGOWE0RFNWcV9XRg?oc=5",
+     "source": "Ynetnews",
+     "type": "news",
+     "published": "2026-12-07T11:51:24+00:00"
+    },
+    {
+     "title": "Google, OpenAI, Anthropic Halt Sensitive AI Cryptography Work at NSA's Request",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWkFkakx3cXhXZDRac1Job3dBcENvTVBKa1JRWC1MbFNhNndGX2dLR3RvTlhWZ3FxYlVSN1RHS05VZTR3WlFKYjEyZ29JaWVTZmlnTWdwZG5HbXFWcldFNnRLZUdSdzktTEVRSndTMFFGSjVXY1JSNjRBbWJZME5zTVZVR3pldGNscmVBQThJbnVWdlZpekpPamhCUXVPaUpjM0Y1cno2Q1k5OGJWcHF3WUZBTkRyUTI3M1N5dDIzVFljNzNwNXpGYg?oc=5",
+     "source": "marketscreener.com",
+     "type": "news",
+     "published": "2026-12-07T09:24:40+00:00"
+    },
+    {
+     "title": "REALITY CHECK | Google, OpenAI, and Anthropic Reportedly Halt AI-Powered Cryptography Research Amid Further Breakthrough Fears",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORF9XNjlvYUlZWGhkZ2JOWmVxUjBDWFhCemJvcERQTml1RFB0LWVUNENNMHJpZEY1YW9PYTdaelJQQkFEUTFIUEVnRHpVeFRUVXlVbmN6d3picXlueVNRSGhHWTloSHF6MlJJdzVjRTRjWHVlLVNIbHZJOHdhMWpPbnIxN2ZDOFU?oc=5",
+     "source": "BitKE",
+     "type": "news",
+     "published": "2026-12-07T09:00:11+00:00"
+    },
     {
      "title": "Google, OpenAI, and Anthropic Halt Cryptography Research at NSA\u2019s Request",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZTNSdy03UU5ZYlUzUWItTEt1cV96WGtQWDhHRDRmaFgxRkEyUmVselFlNFBZXzd3bFdGZ19FUC1CdkZrbklzNjlxNzlRdF80NGFZdFk3a0Yyd3g2ajNGb0ZYZ1RzbFBQRThscFZReWhGeDhoYkV2YzladjlXdkgtaUJXclZjRTU0MHR1T2cwb1VUaFhrRUNDWjRB?oc=5",
@@ -2831,66 +3231,28 @@
      "published": "2026-12-07T04:54:00+00:00"
     },
     {
-     "title": "NSA Weighs Security Clearances for AI Code-Breaking Research as Google, OpenAI, Anthropic Halt Work",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfR1hkMFpaY3o2UzhNczRjOUluRVZBdTMxNVUxenltajhRSnN1a2ZEX3FwSkFub3lmbEJzbkZGRzdGU0xyWmdqbHJQaElyWmM5ZGp0eE9yVUhjTzRSSkNIbm1xYjFiaW9iTGYzUDBEdUMzd0pxaUE?oc=5",
-     "source": "BigGo Finance",
-     "type": "news",
-     "published": "2026-12-06T21:55:00+00:00"
-    },
-    {
      "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
      "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
      "source": "The Block",
      "type": "news",
      "published": "2026-12-06T21:53:21+00:00"
-    },
-    {
-     "title": "Anthropic, OpenAI and Google reportedly pause cryptography work under NSA pressure",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xTjBfUEducXladzh5T3JTY0J2R3c4a21ZUm5xSm01eDcxMllDcl9xOW5ESWlhdldlODFOUGdHdXhZTFRZSzY4U2pqLUVBa2pWVk1fYjFDdWwzLW94MkgyUlItallWQ1lLcklaRmNMekM?oc=5",
-     "source": "Crypto Briefing",
-     "type": "news",
-     "published": "2026-12-06T19:56:32+00:00"
-    }
-   ]
-  },
-  {
-   "title": "NCUA Sends Stablecoin Rule To White House As GENIUS Act Deadline Nears",
-   "outlets": 3,
-   "topics": [
-    "Act",
-    "Stablecoin"
-   ],
-   "items": [
-    {
-     "title": "NCUA GENIUS Act Final Rule Hits White House Review",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PUmZjb0tKblhhVW1taElzNUIzcWhCVGFaUGlXYjVWTTdBWnhLN21CR0Rkb3RJS0RaX1VUdWlGamk3RW9ZNTdHdWlYUV9wY3FUdWJaM1h1RDVJTklWNUwyT3NSSnBSaDUzcFZFcm95bGZIWmg3N1ctelJR?oc=5",
-     "source": "OneSafe",
-     "type": "news",
-     "published": "2026-12-07T05:50:51+00:00"
-    },
-    {
-     "title": "NCUA Sends Stablecoin Rule To White House As GENIUS Act Deadline Nears",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPXzF4eWQ3Nk50c3NxWGktOF9qLXIxX3J3aDdCR2hBYlAtd0lQVjFqUHhtTUpnX2Z6RW0yTk9rQ2pCYWxuODBvTW1WaDZUOTJNZW9vcmxaRlgzT1FyV3Y2TGhtZUZuU1pmOUZ1REVRNS1UTEM5aTh5U0p0T0pJbHJBMmdCVnhzajdXdUFfZG1kbXFLaUtWU2RYTlNZWDR3OUZvMUFHNG5vcjVrZDQ?oc=5",
-     "source": "CU Today",
-     "type": "news",
-     "published": "2026-12-06T18:36:18+00:00"
-    },
-    {
-     "title": "GENIUS Act Stablecoin Rules for Credit Unions Reach White House",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM0dKNkZXOXVrY2xsN3oyN1B1YVAtZzRDNFQwSVZHVndULTZkaHdEcXhVLVBMaXRxcFpWek42RDE1ZVU4UlVmcV9DeXNxem1DOFpLZGdMWm41ZmlSeUNXZWVCb3BsbkZyZEdVU1pvc0NBN0JwWWRBWHRLWklfaV96bjc2Yw?oc=5",
-     "source": "CryptoRank",
-     "type": "news",
-     "published": "2026-12-06T07:47:34+00:00"
     }
    ]
   },
   {
    "title": "France Pushes MiCA Liability Rule That Could Make Crypto Platforms Pay for DeFi Failures",
-   "outlets": 3,
+   "outlets": 4,
    "topics": [
     "DEFI"
    ],
    "items": [
+    {
+     "title": "DeFi : France wants to make platforms pay in case of hacking",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZGFucEczc2hYQVJTWFhyaTFQRUNqYlRxdTNyRW9rLTFRalVCQ0xOTFhGaFpSdmZYXzlhbk1icjFPTkVnOU9NUGVscWstNEZSYWFhNkptdkRaN3djd0ZNMWRsUGpvMW9pa29jQTBFYU1vQVhKNEU4eGF6TEJjUE9BdnJfRjQwT2JoaUlkUUZiSF8?oc=5",
+     "source": "Cointribune",
+     "type": "news",
+     "published": "2026-12-07T07:43:38+00:00"
+    },
     {
      "title": "France Proposes DeFi Platform Liability in MiCA Response",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMVJFS0MzRmhCMjN2b2RLOU9qRVI2TEtwanhSUWVpaE90NnN5VEViS2gwbnpoY2JiR0dkNGY4bVJUS3NReTFlVzAzTEE4bkY5NVRENVhWYTZuZWo2N1prbHlIYTNpbnEzZmVaUngyR2ZWX1dXRThPV0duQm1xdVhaWjBNank2a1pqbkp3ajF1M210bVdG?oc=5",
@@ -2915,56 +3277,176 @@
    ]
   },
   {
-   "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+   "title": "OpenAI and Anthropic set 2027 deadline for post-quantum cryptography shift",
    "outlets": 3,
    "topics": [
     "OpenAI"
    ],
    "items": [
     {
-     "title": "Cryptography Fears Mount, but OpenAI and Anthropic See No Immediate Threat",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPXzUzSVBuNmROSWVpSzZqWVJTZ1NKZGtoTkFNN0JPWU94cjk3UEFVR2c2OWRwUkMzd1BoOEdnbXRIcXY4WDRZMDlGNWVzV3h3Yjd0V0FLQTFMLTZnNy1ZUERKbkhMZ2NmaEIyY2MxREhDVm1QbVhJY0tpNUp0cUZoVHYzcTZRZklCNlVqaU9jclhUeWNOS2l1ZUVXUndyMXVHQ21STERqNF9WQQ?oc=5",
+     "title": "Anthropic and OpenAI advance post-quantum cryptography plans",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaG1zY05oaXh3Z1FTN1BaaURKVEZmaXlQWWxkYTN3VGtVSGxJRm1YREpBWUhIQ2JoRXBVZ2RON3Z5YXBqcVNhSGNJSnA1NnhyV1VIOWN3a1JHMGdQVTJ6eHNpVk5VYWFWaDB1SlJoc2pMbUpLSG1Oejd5YjNuejB2WldXTGRYZ2FFaEpn?oc=5",
      "source": "Yahoo Finance",
      "type": "news",
-     "published": "2026-12-06T16:26:00+00:00"
+     "published": "2026-12-07T11:58:41+00:00"
     },
     {
-     "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-     "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+     "title": "OpenAI and Anthropic Move up Post-quantum Cryptography Timetable to 2027",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc3FBMjVFWnRfdER6d0FBY2ZHZDdQRFBGWU80X1EwLTR1Y3dyUFM3aXhiZmlPaVdiT0VXVUNkaVJ1T2ZrZmtJWnpKclhHSzV5SFEybmV5dFR6MmJSSGVwU0I0akNhQlBwbTI4a3lqRTVDd2F3dXZTZGo1ejE3ajFRMmlnVHVQYnBBSXZ5QUpnR2pBQQ?oc=5",
+     "source": "Briefs Finance",
+     "type": "news",
+     "published": "2026-12-07T03:45:00+00:00"
+    },
+    {
+     "title": "OpenAI and Anthropic set 2027 deadline for post-quantum cryptography shift",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU0I5T1Q0SmxBMlV3ajBEZ2JkX1lVemhoMXNrcFdiMFhqTUNvWFVSdEp1UmVqdzFhakZOclRpZ01yMXNxNU56T0JYbU93c1FENldFc3lycFUxR0phcENQVEZCMWswV0NGbkYxaHBuNmFnUE1RQ2ZJMHhQdXdydksxcw?oc=5",
+     "source": "Crypto Briefing",
+     "type": "news",
+     "published": "2026-12-07T02:07:35+00:00"
+    }
+   ]
+  },
+  {
+   "title": "UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears",
+   "outlets": 3,
+   "topics": [
+    "RWA"
+   ],
+   "items": [
+    {
+     "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
+     "url": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
      "source": "Decrypt",
      "type": "news",
-     "published": "2026-12-06T11:37:58+00:00"
+     "published": "2026-12-07T11:40:49+00:00"
     },
     {
-     "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-     "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZHpaSzFwTUswVXRLY0M1cFNRa240MDU1ZzlSUXA2aGtGQlIxM2FrNXJLYUl2cHpab2Z3OXJPc0ZfU1dvdmRRUHowY0tTSUxMLUoxMGhvNGt0bXFsZi1nenFCb2lKUUtmZ2J3YjdLTzU0QWxYTVZVRW1ydlZSb0k2dlhscnVyM2l3YzluU3FYVy1hNElpSVFoWmhfMWRHeG56NlI1YUV4MzRmVTdrbWpDdFFiWWpWYWVzR0V5aHUzSHBhSFpPUkNHSA?oc=5",
+     "source": "CoinDesk",
+     "type": "news",
+     "published": "2026-12-07T10:09:20+00:00"
+    },
+    {
+     "title": "UK targets near-final tokenized securities framework by mid-2028",
+     "url": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "type": "news",
-     "published": "2026-12-06T07:40:00+00:00"
+     "published": "2026-12-07T10:08:30+00:00"
+    }
+   ]
+  },
+  {
+   "title": "OpenAI, Anthropic confirm cryptographic flaws; browsers shift from P-256 standard",
+   "outlets": 3,
+   "topics": [
+    "Bitcoin",
+    "OpenAI"
+   ],
+   "items": [
+    {
+     "title": "OpenAI, Anthropic confirm cryptographic flaws; browsers shift from P-256 standard",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbTA0SkpNS003czZiSjg5M3JTOGVya0F0Zy1rNDgwRUEzOVpoM3ppVTBRcHR6cTZWb1ZQUTRIMklFbzdqNzE5RmJIVmlHbE1uVU1Qekk0ZVc1UXNiVVJkNEtnamstU3FVNlRJS3RkMDYzVXB1eGxKYmRnVklWZ1R6bTYydkhhenFVazNoSy1FQjlCZGJwWUM4UkpSS2Vkc3E0U1ctMVpDVGV5ODg?oc=5",
+     "source": "Crypto Briefing",
+     "type": "news",
+     "published": "2026-12-07T11:28:24+00:00"
+    },
+    {
+     "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZHJkS2k4YmlQZDhZUDRfZnItYjJxNk1nNEduTEtxTnB4ekJaTER5Z2dhVmdQVGtTb09Ja0ZfZVZ2dGVKTXpZREV1cVUtY2JOZHpnaGp4NFVlZHJIaVFJa3RHOWlTX2JkdHRPdnFJV2Z3NWh3VTZXSnhDbGxqaHJ4QmRfSHE5cU02MHhuRkVHOGNBYmotTUMzd0xkb1NLLWw4SkJJeDIxSzZ2Y0HSAbABQVVfeXFMTVpMNDhKV1hCOWNLdnZyQ3EzVU16UG9HRi1VSGVSblotY3llY3ptOEN5NWJIcy0wQjBuU0hIMS1OU0hXSllQR2JBXzZXVXpBWHpFdnhNbXRjRVlyQ2p6b0MxcTcwdGUtaTNMaXRwRlNSQ09ZMk1rNjhIZzhrZHRfZ0VxR3FRdmhScmdobUtOdnJVSVJ3anROMF9JTnpxOHE1ajBFZDVGQlN2YlozOUZXOVY?oc=5",
+     "source": "SecurityWeek",
+     "type": "news",
+     "published": "2026-12-07T09:35:00+00:00"
+    },
+    {
+     "title": "OpenAI and Anthropic Confirm Secret Encryption Flaws. Bitcoin at Risk?",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45dnRXYUdQdlp1NXVnRlg4UE1EM3JKc0ZOVUFVSXYwcXEzTkpiRUx1WGV2TU5nSjNyaTNQNzVLNEFCTXJVRldSeFdvUF80RXZSWkZvN2h5d1hlTmpfNFpDYzlkLVNnOG9MRUdxdFUycnd5dFpvQXNKeV9jNUZFUQ?oc=5",
+     "source": "BeInCrypto",
+     "type": "news",
+     "published": "2026-12-06T22:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "title": "NCUA sends final GENIUS Act stablecoin rule to White House for review",
+   "outlets": 3,
+   "topics": [
+    "Act",
+    "Stablecoin"
+   ],
+   "items": [
+    {
+     "title": "NCUA GENIUS Act Final Rule Hits White House Review",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PUmZjb0tKblhhVW1taElzNUIzcWhCVGFaUGlXYjVWTTdBWnhLN21CR0Rkb3RJS0RaX1VUdWlGamk3RW9ZNTdHdWlYUV9wY3FUdWJaM1h1RDVJTklWNUwyT3NSSnBSaDUzcFZFcm95bGZIWmg3N1ctelJR?oc=5",
+     "source": "OneSafe",
+     "type": "news",
+     "published": "2026-12-07T05:50:51+00:00"
+    },
+    {
+     "title": "NCUA sends final GENIUS Act stablecoin rule to White House for review",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ0FLNS1vMlhBbUx0aXVxVk9aY3hoeXlQS1htNGdyV1VNNWNVc0lSblNQbDZBa1ZvTWVzd1R5RzZzYTBMMFNWLXEtR3k4ZlMxR1BQUjRGTlVfV0N0UjZ5dmxBQzJpazd2a3gxRnBLc1gtN1dfYUYxaW5ycWQwb1FCUHR3?oc=5",
+     "source": "Forex Crunch",
+     "type": "news",
+     "published": "2026-12-07T02:46:15+00:00"
+    },
+    {
+     "title": "NCUA Sends Stablecoin Rule To White House As GENIUS Act Deadline Nears",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPXzF4eWQ3Nk50c3NxWGktOF9qLXIxX3J3aDdCR2hBYlAtd0lQVjFqUHhtTUpnX2Z6RW0yTk9rQ2pCYWxuODBvTW1WaDZUOTJNZW9vcmxaRlgzT1FyV3Y2TGhtZUZuU1pmOUZ1REVRNS1UTEM5aTh5U0p0T0pJbHJBMmdCVnhzajdXdUFfZG1kbXFLaUtWU2RYTlNZWDR3OUZvMUFHNG5vcjVrZDQ?oc=5",
+     "source": "CU Today",
+     "type": "news",
+     "published": "2026-12-06T18:36:18+00:00"
+    }
+   ]
+  },
+  {
+   "title": "Saylor Says Bitcoin's Cryptography Remains Secure Against Quantum Threats, Hints at Another Strategy Purchase",
+   "outlets": 3,
+   "topics": [
+    "Bitcoin"
+   ],
+   "items": [
+    {
+     "title": "Saylor Says Bitcoin's Cryptography Remains Secure Against Quantum Threats, Hints at Another Strategy Purchase",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa3lKTDh3RnJ2TmJ1eWJXcHNKUkpHcGNHYm9GN0JhNzhXa3YwNFB6YXA5SzlaZlE4TDRJUS1WWHczT0J1V2NGWGdUWklwOWV6VTRWOWNmVEluQW9XelFWckN2cnlSeGhndTkzUzJZSmJCcDdmWVRhYWVLSjh2aW8xSkhCME1ZRDdDdHdQdDZfV0RPU1V6VW1Lbk96Y1g4V0FpdmlvaDlwR3VxdjQ?oc=5",
+     "source": "PrimeXBT",
+     "type": "news",
+     "published": "2026-12-06T23:01:59+00:00"
+    },
+    {
+     "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+     "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+     "source": "The Block",
+     "type": "news",
+     "published": "2026-12-06T22:39:01+00:00"
+    },
+    {
+     "title": "Saylor says bitcoin's 'existing cryptography remains secure'",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVl9IYzM1RmRxVUlGQWk4dHVneE8xejhlVzkyZDZVSWtKNjNCd3JNSWc0dmtuazVRVE9wSmdsRXhFVllzak01RHZucGx2N1hHUzlvNkNWaEYwM19ZaEEtaDlvWGVKSzh3NFFNTXZFVWZ2dGlIZFFVc3RnT1ZOUUNoUVkwQ3BvNVZ5RU5pME5aSG1HMEt5Q3g3LUtyU0dod3pJeHlRMFRVd2VRblpZNmUtWEl3bE9FZF9GZG5rTmZB?oc=5",
+     "source": "TradingView",
+     "type": "news",
+     "published": "2026-12-06T17:40:31+00:00"
     }
    ]
   }
  ],
  "events": [],
- "headlines_served": 20547,
+ "headlines_served": 20664,
  "trend_candidates": [
   {
-   "key": "buterin",
-   "term": "Buterin",
-   "count": 7,
+   "key": "usd",
+   "term": "USD",
+   "count": 8,
    "sources": [
-    "Crypto Briefing",
-    "Crypto News",
-    "LCX Exchange",
-    "The Block",
-    "TradingView",
-    "bloomingbit"
+    "Bleap",
+    "CoinMarketCap",
+    "Coingecko",
+    "CryptoRank"
    ],
-   "baseline": 0.84,
-   "ratio": 3.81
+   "baseline": 1.64,
+   "ratio": 3.03
   }
  ],
- "baseline_days": 8,
+ "baseline_days": 7,
  "sources": {
   "CoinDesk": "error: HTTP Error 429: Too Many Requests",
   "Cointelegraph": "ok",
