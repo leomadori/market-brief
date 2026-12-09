@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T07:13:00.299205+00:00",
+ "generated_at": "2026-12-09T12:02:30.115783+00:00",
  "first_run": false,
  "topics": [
   {
@@ -14,7 +14,7 @@
     "Tether",
     "GENIUS Act"
    ],
-   "item_count": 72
+   "item_count": 66
   },
   {
    "name": "RWA",
@@ -31,7 +31,7 @@
     "tokenised",
     "tokenisation"
    ],
-   "item_count": 27
+   "item_count": 18
   },
   {
    "name": "Ethereum",
@@ -42,7 +42,7 @@
     "Ether",
     "Vitalik"
    ],
-   "item_count": 27
+   "item_count": 38
   },
   {
    "name": "Bitcoin",
@@ -52,7 +52,7 @@
     "BTC",
     "Satoshi"
    ],
-   "item_count": 43
+   "item_count": 65
   },
   {
    "name": "DEFI",
@@ -81,9 +81,20 @@
     "Ethena Labs"
    ],
    "first_seen": "2026-12-09",
-   "count": 11,
-   "ratio": 4.84,
+   "count": 10,
+   "ratio": 3.85,
    "item_count": 21
+  },
+  {
+   "name": "Labs",
+   "kind": "trend",
+   "aliases": [
+    "Labs"
+   ],
+   "first_seen": "2026-12-09",
+   "count": 9,
+   "ratio": 3.67,
+   "item_count": 19
   },
   {
    "name": "SEC",
@@ -93,8 +104,19 @@
    ],
    "first_seen": "2026-12-09",
    "count": 6,
-   "ratio": 3.33,
-   "item_count": 30
+   "ratio": 2.99,
+   "item_count": 31
+  },
+  {
+   "name": "Quantum Security",
+   "kind": "trend",
+   "aliases": [
+    "Quantum Security"
+   ],
+   "first_seen": "2026-12-09",
+   "count": 5,
+   "ratio": 2.76,
+   "item_count": 15
   },
   {
    "name": "Qivalis",
@@ -105,7 +127,7 @@
    "first_seen": "2026-12-08",
    "count": 6,
    "ratio": 6.0,
-   "item_count": 17
+   "item_count": 20
   },
   {
    "name": "ICE",
@@ -116,7 +138,7 @@
    "first_seen": "2026-12-07",
    "count": 9,
    "ratio": 5.04,
-   "item_count": 18
+   "item_count": 13
   },
   {
    "name": "CFTC",
@@ -127,32 +149,598 @@
    "first_seen": "2026-12-08",
    "count": 5,
    "ratio": 4.13,
-   "item_count": 9
-  },
-  {
-   "name": "NYSE",
-   "kind": "trend",
-   "aliases": [
-    "NYSE"
-   ],
-   "first_seen": "2026-12-08",
-   "count": 5,
-   "ratio": 3.81,
-   "item_count": 5
-  },
-  {
-   "name": "France",
-   "kind": "trend",
-   "aliases": [
-    "France"
-   ],
-   "first_seen": "2026-12-07",
-   "count": 6,
-   "ratio": 4.42,
-   "item_count": 8
+   "item_count": 11
   }
  ],
  "items": [
+  {
+   "title": "$Bitcoin (BTC.CC)$",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oQWp5a043OVRtT2lkNVh5QmYxUnBxYzlqbFQ5RXBlNFMxRldOclp1RFZseWE4MnF3RTd3ZUxOcm9wUzFXRWxVTXI4Sk1hTGthb28xbkl6Rm5NcmUwQlptNl9ad1hnUHdIbTVMTjM0X1cyZ1RzNkQ0?oc=5",
+   "source": "Moomoo",
+   "type": "news",
+   "published": "2026-12-09T11:51:51+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "GameStop Bitcoin Holdings Fall to Zero in Q3",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQTlfSTVzeFlTc0RXS2FkNXNoQ2p4cTctaVBJcUJzYlM5LWpvbUhPbjlPZjZkR1VOVDhuZHU0TW1EM0taWUJFeE1oN2l4dmh6VW51MXpmcDNkZTduenpoMmx2bklWc1U4NkkzWExxSG0xZEhJS2xlUHFHYzBkQnowVFZuNlVCSU5NWVhqd1puS3FyMExCVkZIZVRRaWtxZHJ5dmdBMGZpTWFGYVphbk5EY3hES2x4cm9ZQ0xCblozSjhqQnFwNGZNV0lR?oc=5",
+   "source": "Bitcoin Foundation",
+   "type": "news",
+   "published": "2026-12-09T11:46:51+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Ethereum Hegot\u00e1 Upgrade Targets Q1 2027 for Quantum Security",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTWpFenBObFpPWTdWa1JZX0VFU1lXOTQxZzI1N2pRYUZIZGp5NXRYN2ZJeU9LUUE3VWZMZ3BUcTBIYmtuZ2NrZVRQUm1WNmlPZnkyNUplVjA5STlDQXU5T0JYSXg3SjV1akxYZWJoQ0VNZ2pVbl9kOGlyVUNoVTBVZ3M1RDZTNmJUQXlRRDFUZUJSRF8xUjgyNGNBREwtalE1blNIQ243aW4?oc=5",
+   "source": "Bitcoin Foundation",
+   "type": "news",
+   "published": "2026-12-09T11:46:49+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Ethereum",
+    "Quantum Security"
+   ]
+  },
+  {
+   "title": "BlindPay adds Visa and Mastercard card funding for stablecoin payments",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPemhEVnNpT0QzN05rcm0temJTWXMxcXd1T3hFTUpTcXhRcjVDQ1ZwNFVoc2JibG9ZR0pYYW1fMmhOYW5DLXAxRXd5MFNJT1E3LWlvVllEdHk4bWlZWktJemhKM3dPOEdtQk5nRk1fUUh5RVpyaGI4VDJrY1FxYlFhT3VnbVI4d0paNEk1LWVZbW1oNHJMWmc5MHozdTVwRFR2QXdVc3JEQkFxM0xtSUtNMElBZnVDUXpYdDdj?oc=5",
+   "source": "The Paypers",
+   "type": "news",
+   "published": "2026-12-09T11:43:33+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Stablecoin"
+   ]
+  },
+  {
+   "title": "Ethereum Foundation Enters \u201cWar Mode\u201d to Accelerate Hegot\u00e1 Post-Quantum Upgrade in Q1 2027: 8 outlets compared",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcXhFM1lGTVpQbS1vclh0eUpVNTNmR3RrMjJ2bkVTb1RSaFBmLWZxUy1vTFQ2N2Y3VE5UUENJVF9NMjBtY0dtaXJGZFd5aTZOSDk5MVgxWGVmcU1vVkV6dUZVMU15RklQZHc4R0Yta3YwLXg4ZWF0S2N0a0ZuZDlKVjdoaFp4aGNLd29kRlVOazFURjRHeVRmR0hJWGtwd0dSQWVoOVRraWh0VVJvV0pmZ0NORUxTVm5sQVpCaWVZSlhLdlQ3N0FrZldjd2pBcGp0ZnB6RHNSUjZhWWp0dlFYbDFyQmhBWFdG?oc=5",
+   "source": "NewsCord",
+   "type": "news",
+   "published": "2026-12-09T11:31:04+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "Bitcoin Reclaims $48K Before Fed Rate Call as Ethena Jumps 15%",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FWWNLTHBqZU52aGNEYkhIV2Y3OVBGdHR4SEpqbVJJSnp4OWZ5WXQwWHM3ZFJ5djJzbmpOUnVEbnIzSnBtbEZ0MnRTNW5VX1N2bVZoNkhxTFdSUFM2c3QyZjV3ZmFSM1BGOHlVTjhZYkFRX0h1UXc?oc=5",
+   "source": "BigGo Finance",
+   "type": "news",
+   "published": "2026-12-09T11:25:00+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin",
+    "Ethena"
+   ]
+  },
+  {
+   "title": "Ethereum Foundation makes quantum and AI security every staffer's top priority, favors Q1 2027 for Hegot\u00e1",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VQkw3WHZtZC1JV2xaNXU3ZGo0MGZiUG8tNGlHSkxFSUxVUXRDajRHQlZUZHNmckxCU1czaDZiZHI4SUswVzdMVmRWQ09EQTN4bEFuTGxYYTFRX2t4cThyN3YzZ1QyLWN4YXZINWp6TXp3OUw2ZHg3OUxNY09jS28?oc=5",
+   "source": "Crypto Briefing",
+   "type": "news",
+   "published": "2026-12-09T11:23:24+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "Analysis-Corporate resistance tests SEC\u2019s vision for blockchain-based stock trading By Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWXVDSHJYTmlvSTdadVBvLXBlVWotemtBRmI2ZlAzODZRS1VqODBzcFRkRGdzcWtaWnhjdEdSTzRicnJ6QWgtal9WMEs5Xzd5bVo4TFdpNl82MXRwRFRZdm1MdkdWVGxSY0VlX1RjRS1TVXZNb3pKb1pqU1N1TzR3Qk1HWGpRVWI0NE8yN0ZEbF9wNHV2YlJib3VSYXRaTTdnbFp3NlY3NmlSMjZGelhpYTZXZklYandRblp5d2NWcDBvWEVNVXYwZ1d4UktJZVF6Rmtj?oc=5",
+   "source": "Investing.com",
+   "type": "news",
+   "published": "2026-12-09T11:18:58+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "SEC"
+   ]
+  },
+  {
+   "title": "Surge Digital Outlines Netcoins Post-Quantum Readiness Plan and Backs Upgrade of Bitcoin's Cryptography",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMm5fUHpTZlNXMEZuY2JuZEJGNFNUN2FKYzVNREx2N1FwUUk3NGtic3FlZWxmOHkyRks2MTR4ZkpSZ0NxNS00cy1paXE2eWNpOHNjd21NRjh1cklscGh4UGNPaVV2MUdGNkhQMWpOWldaZVRST3hHUXpGdldxVTdnME5DSnZJUzB5SXpManAyY1gxLVBZMDcwaW1VMVZmNzNHWTladEkyV1pEVUhEQng5Vjl1ZFhmbTgzdmJmU3d6ZnJuR01ZWGdOZ083eS1fcUNIUmJCYzgyNFhlM19obXRsRjhfOEJQTkQ4bm1qaGNjVmpRbWVaT0RlTmVn?oc=5",
+   "source": "TradingView",
+   "type": "news",
+   "published": "2026-12-09T11:10:00+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin quantum threat reignites debate over freezing vulnerable coins",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeU8yeVlRd08wSTlreWl1ZHY4ZTZkdHdYYmpjbl9JbWJEQnFoRVR0ZGxSZldkU2xhRHpCaWNJQldhQWdtMm80cFlZdzdNOUtnRTI3dnB5TXBTWWtfYW5RbHRrT3VJbWNmM0l2MFFIcUZQQWE4MHRSY2QtZG5pTS1FdUJmaXhYOGpkZW9DX0lobTZ4ekpaSjlHUWhwMlVvMHhkb0hGak55VFQ3ZW1yTEVtQkxDNUlnNU1OdU9mdURaVDZyNzdwRXhmNw?oc=5",
+   "source": "CoinDesk",
+   "type": "news",
+   "published": "2026-12-09T11:09:22+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Microsoft runs 1 million AI agents against 200,000 employees. Its security chief says frontier AI labs won\u2019t win the cybersecurity battle.",
+   "url": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "type": "news",
+   "published": "2026-12-09T11:08:00+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Labs"
+   ]
+  },
+  {
+   "title": "Bitcoin\u2019s realized price fell for a month before crash to $40.8K",
+   "url": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "type": "news",
+   "published": "2026-12-09T11:05:16+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Ethereum flashes first weekly buy signal since June 2025 as ETF outflows persist",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZUtpSkNJVHZIRjBlbk9qSXZtSmdxZ3dHb1psRm9PVEJzRFAxMWpCU0NOTGdEY3VjSElsV0pfQkp1d0NXZ1hBN0xzMWZlSjh1SkZlNFNJTHZZR05wbloxZEtVemRGZ2N5U1VpVENodWhral93S0RCVzlaeU44V3lGUXpNb3ItMFoyakg1d2gyTUhuWE4tR1VrX2tzQmtjbUdiazREMzdIVjFkLUk?oc=5",
+   "source": "PrimeXBT",
+   "type": "news",
+   "published": "2026-12-09T11:02:07+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "Bastion Partners with Capgemini to Scale Compliant Stablecoin Infrastructure for Global Enterprises",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY01kNXBNdUtKQTdfdTF3OEN4RDBjVjkwMGstRjNWMzdGZklySEV1TXhlM3F0MXNBNjgtRHZaQ1podENpcW5TbmNvODN3VG9odUFfbU5XQl82dFhKS3pSbjNsa1hWMEpIc09yVmYtdEVqdjZYLVhxQV9LeVVZTnhOcnZkSWhGWWJDVXNv?oc=5",
+   "source": "FF News",
+   "type": "news",
+   "published": "2026-12-09T11:01:36+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Stablecoin"
+   ]
+  },
+  {
+   "title": "Texas lost half of its $10 million Bitcoin investment",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWi1VNXhySlJVaWZUanJfQ3RxcGI2WVJTZlhOdTItWElqU2h4SDVTT3FObENOWGJxcE9IOUdZdkNBYkkybXNKRjcyQi1YVlU0OElwTWk1clpaWWc3V0xyME9nX1VNSmpLazJaZWpXcDQ3TlB0SnhwS0tkVEtpX0U0ekxuN0Y4eml5UXc0cXRaYmcyVXVZYmg5aThxR2c?oc=5",
+   "source": "The Texas Tribune",
+   "type": "news",
+   "published": "2026-12-09T11:00:00+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Ethereum price eyes $2,800 as rare weekly buy signal returns amid quantum fears",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94ZC1zanhNUVNJdlF2bWZwZUxRZV8zNy1Hb2JLbGk1N3hqQTA3Ym5kMWsxVmo3OXlJZ0JIdXpCQ3I3Z3pocFNhUGZEeFh3QzE5SE4tdl9kZm9uR2tadlBHelE0NDlMVWZxYjRhdGQ0VkYyVmFIX2c?oc=5",
+   "source": "Crypto News",
+   "type": "news",
+   "published": "2026-12-09T10:47:37+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "Qivalis Launches EURqi Euro Stablecoin on Ethereum for Selected Institutional Partners",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ1l1VDAwQmlSS2lUOFZBOVprTXZkLTVERkJGODZ3SmxwVWZrWmIwbmpCQXAxVmVWMzQxVjZSdEVENTRTcklTcFVkdFFZY0x1eWtEWGNXUFlxVHJiU1YzbnZoMUV4TjNYNkMxNTQ3dTJMSnJIemVER04zU1RmNGZIUkFDWQ?oc=5",
+   "source": "Wisevoter",
+   "type": "news",
+   "published": "2026-12-09T10:31:00+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Stablecoin",
+    "Ethereum",
+    "Qivalis"
+   ]
+  },
+  {
+   "title": "Wall Street Takes a Major Step Toward Ondo Finance as Cboe Signs Tokenization Agreement",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mQkE3dENfSno4RXZuZVFwRktzZWRZenRBMlJEcFl1WVAtQkQ1VjFoQTR2QnpILXhaY0xrbmJvaGw0UkNhVllEVXRVNl9JMnAxUlFRQU5xTmtfbENPWVgwRzB4MFFYVGlhb2lkRVptSlBQd3R3NGFSY19ibw?oc=5",
+   "source": "Kriptofoni",
+   "type": "news",
+   "published": "2026-12-09T10:30:00+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "RWA"
+   ]
+  },
+  {
+   "title": "Bitcoin (BTC) Reclaims $48K Ahead of FOMC Meeting, Ethena (ENA) Soars 15% Daily: Market Watch",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaEU1b21MUFlub1MtUExTaF9mYS1oYW5Fc0xDMzlSVWh0WDhMQkJ1em9UVnktTVZVSWVGazRzSnhiQ29IS2pmM3FMVXQ2dWR6UlY1OGx2V3RiUkQ2cUpLSHhWOXg0alY0UUVMVXJSUkRxekFlaTc2ekJUWWNGMzFUTVZra3ZoSmdqTlV1Z2dXS21LY0QxZW9rNHRvdFJ1QjdoRGlDdFY3ZVM4OUd6WG1GQw?oc=5",
+   "source": "CryptoPotato",
+   "type": "news",
+   "published": "2026-12-09T10:27:00+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin",
+    "Ethena"
+   ]
+  },
+  {
+   "title": "Ethereum Foundation Has Made Post-Quantum Security Its Top Priority",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSDF3RHhiYTNKWlJWSXpjY2c1VUJQNUltWHl3WlAzb0pyYTJwT1gtRXB0a2RiOE9vZzNrSWJUeTlpdDc0SVNwMWFNY1NlMktQczRsTW5OQnAyQ3VUWnNHa1pvbkh4MmQ2SV9qcWFxRnJVNFI5ZDE4RDh1X0hQQk1EUWJlZHdKZWYtRWd1ZGVBd3pVNjNacjdXaA?oc=5",
+   "source": "Incrypted",
+   "type": "news",
+   "published": "2026-12-09T10:25:20+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Ethereum",
+    "Quantum Security"
+   ]
+  },
+  {
+   "title": "GameStop Dumps All Bitcoin Holdings\u2014Sells $329 Million Worth At Nearly 20% Loss",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQVE3S3FCMXVibnNvU0E1ZGw3VGFqZmg3TXFwRkZfYTliZEZrdVFaWmZMRjgzczVBUWQwUFV2allVSFdtV3UyaEZqQm1VeEQ4Z1J4UXdBajFKNWFZNThRRWZtRFZHRlluZUtSRjctZEIxQ1pJMWZLVGotYjFhMHlWVGY3UGhSYkFSdlQyb3k2YU1EYWZxU19zRUFaT2s2T2lvQkVpQVBYV1JnUlU1M1lEZnp1VFJrS1Y2bERvOVJfVFZOR0ZzdFVrQkU1VQ?oc=5",
+   "source": "Forbes",
+   "type": "news",
+   "published": "2026-12-09T10:21:38+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin options market shows signs of easing downside fears",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaVFaQ2Y5NmJIMkEyOEYzamh0NVBzdko0TVZEZXNRVTR5b0l2MWRHTWpnUGVmeHRGc1YwNmVpLUxpdnozcEY5REJuU3lMZzF2aGdRV0JTdXYtTURiay1zNzBDWUREWV9pU3ltUFozOGV5azlBc0VhVjJiV1UtY2Uxa1NEeWZxaUlBUi1UMmpYV2tvd2ppQTFjaGpTejhRYjR3S2N4dGlKbE8?oc=5",
+   "source": "CoinDesk",
+   "type": "news",
+   "published": "2026-12-09T10:21:15+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Buoyant bitcoin tops $48,000 as analysts call Fed rate increase a big mistake",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcmxOelBnTVlrV1o4eXFZY0szWDNXNWpITlR6dUFFVkZnVmsya3paNDlqbDJFWU9McUVWM3N4b1A1dDRZclVqZlRTVHBsSTI1OVQ3cGl5dnRfMXl0cTdFNDYtbnlLQ19CYmZ2Q3FGa1pGclFPYzJoYzNPZTI3elZQdmRKVnh1Ym1vanQtbzRlUWVpbTdzNlRTMkhGZUM1WnpnRmdsQTg1V1FXN1JjRkJiSFBmTQ?oc=5",
+   "source": "CoinDesk",
+   "type": "news",
+   "published": "2026-12-09T10:19:09+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Lido says over half of its Curated Module ETH has moved to 0x02 validators",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZX21yMk9kVjNmYkN2YWd4V3FCNjVDZW1yckxEaExoQy1KTUtwaEwwcklnWUljUnJUT2pya0N3cmNObTFMQ0RzUkxkdFFMQ2FrU0RGZWFPZHYwRnBSVUdZSm83UXVhY1lxQW8xUERzNVBBelhz?oc=5",
+   "source": "Crypto Briefing",
+   "type": "news",
+   "published": "2026-12-09T10:10:39+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Ethereum",
+    "DEFI"
+   ]
+  },
+  {
+   "title": "US SEC proposes amendments to broker\u2011dealer financial responsibility requirements for crypto assets",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CZ29qUUxfR2ZTM2VobE1pYXBfNENtSklDMDFhdmZXcW9mM0dQcGxZeWpySHZ5WDZDUldDTkJRTUJaWWVKWFI1bkJtOUxQMi1URGFqZl91S1BYb2Z6WHB6dXVnMlJZN2FsUlZTV2hzdHpqeGNjbTBCbHpsQ1c?oc=5",
+   "source": "Digital Watch Observatory",
+   "type": "news",
+   "published": "2026-12-09T10:02:35+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "SEC"
+   ]
+  },
+  {
+   "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
+   "url": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "type": "news",
+   "published": "2026-12-09T10:01:29+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "RWA"
+   ]
+  },
+  {
+   "title": "SEC ditched World Liberty probe after Trump\u2019s White House return",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbnVsU0xvMURaQXBVZEV0R0RnMEROa3MxWlRQcW5UOGF2cFFqUVBxY01qeXhfdjBjVnc1ZFZnMnJqWlNhTmhkUW9HY3dxNGNUUWFwLXQ4Yk5udmJQY293WkNHWklFZ2RuTGxGRGRIaXZoMkFRel9nMFVjek9CbXhQYWNoOE5qRlhSVWJ4dQ?oc=5",
+   "source": "CoinGeek",
+   "type": "news",
+   "published": "2026-12-09T10:00:00+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "SEC"
+   ]
+  },
+  {
+   "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+   "url": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
+   "source": "Decrypt",
+   "type": "news",
+   "published": "2026-12-09T09:49:02+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Without the CLARITY Act, how far can the SEC go on crypto custody?",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRnlLa0RiM0NHaEFRcE1HMU1iYVg4SGFNNDdMS2tSNmI2Tkl5UlpQS2dzcndMWnBhbFpFc1ZnbGNmcEE3UE5mWXhzejRmMjdKampnbzhkbEZWbkN0YWZ1azdoUVlWM1JHWmJqSGtYR0NyeGdrdWRBUFhwS2pjbFlUN1V3cnh5QkZxdzVSZl9B?oc=5",
+   "source": "Crypto News",
+   "type": "news",
+   "published": "2026-12-09T09:47:58+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "SEC"
+   ]
+  },
+  {
+   "title": "Bitcoin Miner Sweep Moves $930M to New Wallets With No Exchange Flows",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZHRKYWxua3hITm13NEI3ZWdKNGFaZ3N5dzJlcHRxUHd2SGJPczByX1N1QURXMWd0TmZLWURLem13ZXlkV3ZjU1p1T0F3QUdTMDhjLVRlLUZvcGk0MTVkU2FTTlpNMVNSV0RaOWlqVER6U29Id0NOSXNITzBmTWRuZkkxX1JINlhGeTJyaDdwbHBUdFlucUVubnJhR2pKNGkwYjliNWxEd241MDFZek0teEl3?oc=5",
+   "source": "Bitcoin Foundation",
+   "type": "news",
+   "published": "2026-12-09T09:36:39+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Ethereum Post-Quantum Testnet Launches With 65K Validators",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeFQxY3dFZW1peldYckxvTnlqMUxYLURNSFNWQTBFMkl0aHpfM1YtdF9nbFhLOUU2S2t2X0JESzk5WVRGdmFTUVlBc2RUbnJ5SHpfN0tYNWRpLTRCdVdpMUNhSDZhdEpqZmVCZmlFUC1KZGctcGZnWXpRdVNzRDhNUkNrcG5FSkx5Tks1NkxDUzBtbDN2bjYyNXE3UHYtRUIxT2tZRVhZem81RlM3bmJMTXZJbzdpTW1QSk1MODI0VldfZFl6TkZDREpn?oc=5",
+   "source": "Bitcoin Foundation",
+   "type": "news",
+   "published": "2026-12-09T09:33:45+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "Ethereum Foundation Enters \u2018War Mode,\u2019 Backs Q1 2027 Quantum Security Upgrade",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbndrVXVJb0ItUzdfa1FBS2lGbXN2Nm5BNmlaaEhHTDJkVmJqaUhUbVc5ZkRrZ3NhSUpPd2RkQTFRMm9wU1pycHlqMnRLcHVSM240ang0VVdmaXhOVWpMdTF2aHZsOElPclMyNFhOX2ljU1Q3M1dtLUNaWm9wbnFoa190NG1ZUWZHSDFJLV9BckFzckZqRFQxRnRvRXJFTDNGQUs2STlkVnRRdlpVUGExNHJ5VnJnQ3M?oc=5",
+   "source": "The Quantum Insider",
+   "type": "news",
+   "published": "2026-12-09T09:33:36+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Ethereum",
+    "Quantum Security"
+   ]
+  },
+  {
+   "title": "Ethereum Foundation eyes Q1 2027 for quantum security upgrade",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmthTDJkMnBJWW55Z29qMWpCaHcxcFJBdlZDeHZtMXFTXzJLWUlhNk5POFJMaWlyOHVNY3pQdjVvRlBQMUpHN1ZqY0dpVlhIamlHNlJKazgyR0VfbmhueTJNbUV6MUtHNTJndVhhRy1ULWJWU0wxMXlhWmc0UlZvV09NR0NuWGlmN0tNTHEyUnluOTB5YlJkV0JtMFBhZXQwc0gw?oc=5",
+   "source": "Tech in Asia",
+   "type": "news",
+   "published": "2026-12-09T09:27:00+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Ethereum",
+    "Quantum Security"
+   ]
+  },
+  {
+   "title": "TRM Labs and Wolfsberg Group Lead Multi-Bank Sprint to Disrupt UK Money Mule Networks",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWWlacC11dFNtM21pOTA4blg2TFR6VVYtay1LQjBJWDk1bFJNZnhYZXlDbjVJd2xXYmNueTZ3LWFnaGVUTDNSVERSckxBaVFseWUxVnNkaWhvVzJ1ZVlVWXhBWDFBRm1mRDZHbmJJSFFEUW9JRGJXN3NnalFnbUppU0xXRVhlN3pOR01XMEtfNC1tWk11b2xkZWY3ajlBZTl4NnVPRDRtTmhSWDNlQm1zUE1rQQ?oc=5",
+   "source": "FF News",
+   "type": "news",
+   "published": "2026-12-09T09:21:36+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Labs"
+   ]
+  },
+  {
+   "title": "Arthur Hayes Says Bitcoin May Have Bottomed at $41,000 as Quantum Security Fears Ease",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRGRKVy1iNGd6XzF0a3I2Ty0ybHBfSDRyVU9qT1FzckxpVU03eU1XM1RxbzdYdWNGa0ZqQTVhU3U5NUlKY1BTOWxoc1VzTENnRlB5RFRzeDFoQVFHb3NmZTNvMjh2NlZZZERNN1U2Rk95cUFIUjF6UzFoM1Rtb3FxeXFrdjA1MkpTNF9tdlJOYy11T181UVBaYVdjYmNERHBhV01FcnNGQ0w5dGV2UUE?oc=5",
+   "source": "FinanceFeeds",
+   "type": "news",
+   "published": "2026-12-09T09:19:36+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin",
+    "Quantum Security"
+   ]
+  },
+  {
+   "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+   "url": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+   "source": "The Block",
+   "type": "news",
+   "published": "2026-12-09T09:16:31+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "6 Cryptos With the Biggest 2026 Gains as Bitcoin Struggles",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUUZtOExrUUZhMHhTUkdwdnExMTNsN1RBZHpncDRKXzVURDd5cmR6aEw3VTFpRlRHbnUxOHVEY3RvX0tFZmRyMi0tZXpKS3ZSb05JWFd0OGNxU2h0T0QtU1BLNnhFTURCaFJEbWY3QW1PY3Y3dFRLbVZJSi1FZWpzWg?oc=5",
+   "source": "shattered.io",
+   "type": "news",
+   "published": "2026-12-09T09:10:19+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "CFTC Crypto Developer Rules Outline Wallet Protection Framework",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5Vk16S0lfc1o1ZnlVV1JmaFZLbk54VnROV1hiUElvMGx3b1hxOER5X3RKYldEQUlRR0JSNVdfaU1XUEE3bDIwNGk4dlVLZzN1dHBKYUpJZTJ6SG9sV2ZYZllaVHcwblhSNlZWX2lheDJwUnJh?oc=5",
+   "source": "The Cryptonomist",
+   "type": "news",
+   "published": "2026-12-09T09:05:36+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "CFTC"
+   ]
+  },
+  {
+   "title": "Stanford\u2019s David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558",
+   "source": "The Block",
+   "type": "news",
+   "published": "2026-12-09T09:01:05+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Ethereum Foundation declares \u2018war mode\u2019 to fast-track quantum security",
+   "url": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "type": "news",
+   "published": "2026-12-09T08:56:39+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Ethereum",
+    "Quantum Security"
+   ]
+  },
+  {
+   "title": "Strategy Expects Bitcoin Quantum-Security Upgrade Consensus Within Weeks - Strategy (NASDAQ:MSTR)",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbEhzdHlWNmxuaTlFamNyV2dCNWxZSDJfSFAxRXA1Y25vVVNlM0xZT0dFeFJLcHhIeDF1TTBHUnhkTC1mVFhVekpHV3FOX0pkdlJkVEhsaDE3LWNuVml5ek41ZG9pbUVGek10ZFVIVEVCOEVBY1l6aEYwOFplRlZ3aFBaaVZvYlBNSmsxZ2lZcVd1REJlMjAyOF83aXdIWEtvVFlJTkZn?oc=5",
+   "source": "Benzinga",
+   "type": "news",
+   "published": "2026-12-09T08:42:18+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin",
+    "Quantum Security"
+   ]
+  },
+  {
+   "title": "Strategy Expects Bitcoin Developers to Agree on Quantum-Security Upgrade Within Weeks, But Full Migration Could Take Until Mid-2027: Report",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNR0FLMldVQnRmYnNDWEhSZDhTc3RDd3RjTFBSRno4TWlhajZ4RTJOTFQxYzd1X3lULVFkcXJMZkRpbGVmWXg4UFF5OEVqNlFxelQzMk1fSGtDWFQwNWlBaEUxQzdoWlp2dUtzbnlGSVNrQW5mb0xuYmxmOFRtN2VPMWgwRG15Y0pNOWphNDdtbi1kQjVSaGxYSGh5RTk4N0pvNF91TE4zN3c4bDlZM1paRVZCUEdZZ1FoZ1U5QTlnU1dxc2xTY3RpdGJXZDFMZHE0VEZLT3M3eWNHcTVPZWFUeV91dDZIcmVYS0pYQjJpakVkcGJWMjhUNnVvWUVpUTg4eDlscml0bHRkbEtfb1VILWFKUjhzdUZEd2g2STAtNVo5QQ?oc=5",
+   "source": "TradingView",
+   "type": "news",
+   "published": "2026-12-09T08:42:18+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin",
+    "Quantum Security"
+   ]
+  },
+  {
+   "title": "Qivalis Launches EURqi Stablecoin on Ethereum Backed by 37 European Banks",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wS0VRb2JiUHFNUEZKZzZ3cmFqMEJnb0VJZ1JqMEJkaXFpczQ1TmRtbmJuMFFfcUVrTTJidEdaYXlScEo2bWhKUF90YXRYUEFURTdIUWRGZjJuQ0U?oc=5",
+   "source": "FF News",
+   "type": "news",
+   "published": "2026-12-09T08:41:36+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Stablecoin",
+    "Ethereum",
+    "Qivalis"
+   ]
+  },
+  {
+   "title": "CFTC News: Selig Defends Jurisdiction as Kalshi Opposes Review",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbXVkTG1nN3ZjNV81YWRQRGxXT0xMbnhwRlZiQjFCU3FEQ2xtOFhjNDRwcGgzVkUwY3lyaGRHaWdjZTNqM3RCSFhva0dqOFYzYlpUNnhSNVlXUnpFYmMteHk3NXNRV1JpMU1tYmwxRXoxVVY0U3FMdlNIcnBBaGwyMXo4allEdS1YVTRBa0dFMEI0bG94M2pRcWk1MmlkVUF5MjhMelN5S1JEQlc0dWRERlgwYXFNcVVERWc?oc=5",
+   "source": "CryptoRank",
+   "type": "news",
+   "published": "2026-12-09T08:32:15+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "CFTC"
+   ]
+  },
+  {
+   "title": "Ethereum Foundation Makes Quantum and AI Defense Its No. 1 Priority: Are ETH Wallets at Risk?",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTmJRbzcySmREWlE0UmQ0YWxOWTk0OXphZlFaX2VIUGw0U0dUYllvLWY0TVliYWdpanFjQ3NSMks1TVVMRUpMMHpLN3BfMjNoZkRac3hQRE90bVU4aXBjcHhKY2pNa0NEaWVKUUdPN1NHaEk4VExzYjA4VnVDZDMyRW5OeTFyWkQyYk4tcmVmUkF0R2dkbUlsczFNN2N6TW9xTlpORE11cEV5R3VyVG9Jd2lURW02UlJ1b3hfYjF0MWVuemxkQWxFc3lEQWVycEgwbk85SXpKV0RLN2VLeDFVSk1B?oc=5",
+   "source": "TradingView",
+   "type": "news",
+   "published": "2026-12-09T08:24:21+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+   "url": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "type": "news",
+   "published": "2026-12-09T08:20:00+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitmine Ethereum Treasury Nears 5% of ETH Supply as Crash Cuts Billions Off Value",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMF9xcW1MZTFNQXNCWXhHZEhBa0VKRnFjNVNJN3lSZVNqY3BVSEJ4RkUwalBiTnJtejQ5YjRNUmFqVHRrQmp6dms2NEVuVzZFWHhmREFUOVoyWkRCS005WkFzVk9TbTFBU0xiY3NIMjFmYlp6YThlNUx5ZFhrVFgydm5LdXNjUDlHcm84NmpDN1BmSFVldExtcC0yTjhXcjhxVG5MYjljY1RDMlRxTi1oSmlsY1VrQ2xzNFE?oc=5",
+   "source": "FinanceX Magazine",
+   "type": "news",
+   "published": "2026-12-09T08:19:32+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "Metaplanet (TSE:3350) Makes Bitcoin Its Top Reserve Asset, Is The Premium Already Too High?",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0htWjFrcFlJaVhicDFRZUh2SmVtTDBQT2pFWkxpZmJzVW5kQzVEWUUyOThHQjI4cldnU3huNnY2M1BYbkFzY003ekQ4RzVhbkxzT2tjOUU2Tk9CcW9oand6bnpNTU9OT29pQjFhbzk2bWwzOU1XWjBnNlkybWhBT1RrVHBtaVZzNVJjZTNEQWdnOGE4S3NxRGVNdzlUU0E?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-12-09T08:14:43+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Ethena vs Monero: Which Rally Still Has Buyers When the Hype Fades?",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QOTd5UVV5V2lsWVlxQlBIVEVqUWRYQjZpQXN4U1ZnNl9nZ2xLZWVPdGliWllYS3IwR1p0eGZaOUdjZ0NDcVlSa3plVlQteUlwUkpma0lja01qUENCbmhDb0dhWENmcVU3eXlwQUtzY0c1S3c?oc=5",
+   "source": "BeInCrypto",
+   "type": "news",
+   "published": "2026-12-09T08:08:58+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Ethena"
+   ]
+  },
+  {
+   "title": "One Wallet Pulls $950M in USDC From Aave as AAVE Falls 10%",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOEVLcHJzcDNmbWlicVhZVU1DRk1aZXhaS0xWZ0IyWVh4Mnc0SVlTTFFXbTQtOXR2NkxPS0ZuUXJ5OEhidEtiLUkzb2NuM0lsYi15dzZZZXB3aWZNNTh1OEQybDhjN2xZcnM5OUVUQThsVk9wbUlSZHY0QTZUc1VLaEhRNVREXzJkNkxn?oc=5",
+   "source": "PrimeXBT",
+   "type": "news",
+   "published": "2026-12-09T08:01:55+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Stablecoin",
+    "DEFI"
+   ]
+  },
+  {
+   "title": "Ethereum Foundation puts quantum and AI defense first, targets March 2027 for wallet protection",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd2w3T0JPOGtNZy1RTFBhTHpqdUk5YnVvRHNyLWhvVzZiSkNYYXBrYmptN0VvR1g2NlFCN2FPTmhNOUI3RUFVQ0E1cVQyVlJ5SGdkTTdCT3RVMjQyOVpaUXZ3cDNNam1aUUJweHlpX0Z4aTRXLWdQRmtnNGJaZjFBLXY1NE9UWVE1WWVEQkQyVzlhXzdjWHRlSkdZVC1GMmVQM09kMlM4cGhRMjQ?oc=5",
+   "source": "PrimeXBT",
+   "type": "news",
+   "published": "2026-12-09T08:01:54+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV1V3cjV2M2hwdDdlU2xKLXEtNGNMMDBFSE91T0FmMnRTSFFfUS02UlZwU0ZMdW5yTTJNT3VoQVVhSWJHN2dZb05hQWx4Vk81Q2tWZTF2cXBMQ1p5N05Sb1ZsdnZWV2NRLThHUUFnUHFacGpIbnJpeXpwZGhJOVhQd3hNUUZxRkhlQjlwWFczNm50SEtfaUJieWQ2OHZsQ0NEMU04XzdUMW1TLWV4aXBwVDNqSVRsaTJIVHJSZ2F6cGVFeFFk?oc=5",
+   "source": "CoinDesk",
+   "type": "news",
+   "published": "2026-12-09T07:22:00+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
   {
    "title": "Principia Research: Tokenized US Stocks Surged Sixfold in One Year, Why Have Over 95% of Tokens Never Flowed into DeFi?",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObzFJVHE5eDZtMmhySV9Kald1UTVpWnhnclUyU3JuNWZHbVMxWDhLQTlTUHdWMmd4NjJxZ0x6Zm5mSEQ4blYzUThvOGJ4dktNQ3hMa09LZktXMldWdWVXVWdiTEZ5QkRLRWRNNXpjZElqMk5DeWJBLW1IODROOFdzajVucFVBQXZDcF9uVDdoZzMtOVhOWFZjdDdTMmlHalp2eVo3ZU1PTmNwTG1LTGFIZUtaVmV6R1ZE?oc=5",
@@ -166,6 +754,39 @@
    ]
   },
   {
+   "title": "Aave Was Integrated with Balance DeFi",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNTJYdGl1QlB6ZzJVZ2o1ZkpuSmtGU0VOZDJtdmlFUGNtTWRuSDVYY0FPOFpaLWVncVV2Zm1yTW43bDNXNkFkdmJKdXVSZFFDOFZYUEZub0dRNWJVemt3WXN0bEs2ZE13NGRYU2pIeTA2VXEzWVVORlU4bFUyVnVQTmxHTEdOTHpNNkdkUkhQcTlxT3otSTBpYVBEMA?oc=5",
+   "source": "TradingView",
+   "type": "news",
+   "published": "2026-12-09T07:10:00+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "DEFI"
+   ]
+  },
+  {
+   "title": "2009 Bitcoin miner moved $900 million in BTC. Zero went to exchanges",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMUEyUkxTUHBQZ1RSY1JMMzM5QVZrTEoxUHY4aGN0U3QxV1dYTnNfUy1td1laa21KbGhuS1NzVlN3ZlQyR3JqUVhjLXJxWHg3OThkWnZwVER0ZEhBdHZmWDduOGpwMV9Ic2xzV1NxRWlyYkVNTUFMR2l2cjBmMXgxZHdqeUF1UGx5czFMR3VtRGUtSHpDNGtPdTRhUV8zVjdDUGpUOHBFbGlRVWY3ekFEWG5mWWJoSkM0d1c4?oc=5",
+   "source": "CoinDesk",
+   "type": "news",
+   "published": "2026-12-09T07:09:51+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Big Banks Race to Move Cash on Weekends as Stablecoins Run 24/7",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcUc2WU83S3BuZU9NV0xSOXRjSTdESmgzYUR6eFBCMkh0ODV6ZzZoUkRHdlNrQ2sybkZxanVXQ1BkZERXMkYzcnpoSFBweDJTUDdxd0otY3FtYzVIU0x2aDI1ejRQVUhiZmVjMFNHaDQ5X1hUa2lVdHdGcVNaa1JWbXNEelZzQ21yOC10TUpDaW9oUzNMbzJfNEVxVk82YVQ0UnN0M3ctc3YwT3BRS1ZiaENxNFpoTlhDVy1YYkRxU2ZadEFxZW1yOEI0ZUFmeFF3dzZxWEpDYWVMM1oyXzdv?oc=5",
+   "source": "The Globe and Mail",
+   "type": "news",
+   "published": "2026-12-09T07:02:03+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Stablecoin"
+   ]
+  },
+  {
    "title": "First Circuit rejects claim over lost $1 million in USDC",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNGE5cXBHbGx1eDlnLVZ4VnVlc19ZdVM0TGdCeWNiSUtDaEFCWFRlS2FOWWUzYk1qVDhpa1Q3UzliZEZiR3FKdDJ3eUJDSDFzZWhwdjdpQWRUdTk5dlJ4U0ZkX2hUSWliRE1nMEtpcjlQWDhDSkFySkE3d0xaWnhEXzBqUHNEWG1neURfT0N3?oc=5",
    "source": "grafa.com",
@@ -174,6 +795,19 @@
    "first_seen": "2026-12-09T07:13:00.299205+00:00",
    "topics": [
     "Stablecoin"
+   ]
+  },
+  {
+   "title": "Qivalis Begins Issuing MiCA-Regulated Euro Stablecoin on Ethereum",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVVZ0RElqWG5xRGd2ekxQRmJ1X1o4ZXRPVU52MzJzTXFLcXNodkxRTldaUWZmZWNzOGt1WVJXVnduektTaHY1YTdoazNrNzRIM09LYkNNQzNQVXV1a2llb1J2cThnVElVS1RMS210eTRnSXBRcjlTZThrNEZxMzdIeWxtUXctUXZPbkFPdzJqVGtLYkoza0llVzNyWVNhWXR4NXgwUVhR0gGrAUFVX3lxTE96eWdwb3lTVm9oR0JNTmhWZmdNOS1tS0p3LVBsNUpxU2wyT3pkdjM2cXpzS2dSNDI4aTFQT2NiamxWN3JUbzRQcjJ4ZzM0RjhLanhhbHp1RmNVTmxOZks1ZDZ5ZWlnbEo0VDZVcDV6WW5ZRF9EVThWeGo3T19GY2J5bXllTndBTVBhRnNzQXctT1kyUmxBT1N3QXo3Y0E4Z29TZkRVdkJJTmhCbw?oc=5",
+   "source": "CoinTrust",
+   "type": "news",
+   "published": "2026-12-09T06:47:01+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Stablecoin",
+    "Ethereum",
+    "Qivalis"
    ]
   },
   {
@@ -190,6 +824,30 @@
    ]
   },
   {
+   "title": "Stripe, Coinbase and Uniswap lead 28-member quantum security push",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZmdoWU1ybWlMX0RpcldfOXJvY29zQkFlM1RpSHBVMWttV0lXeDJGTXJkMmxVWGtZZVVDVkZ2NkdWMnJVNmpUWkFhV0FKQ1F3QS1EblBUYjNqRUZ6bjR0MlNKX3psc1hDczZucElqX1VXSGJrYVhabXA1NnVtM2xBRTJlY0JMUnF0Skt2dlVDS2VPb0xZWFRCOVhuVzEyRFY4QzEyRw?oc=5",
+   "source": "CryptoRank",
+   "type": "news",
+   "published": "2026-12-09T06:07:14+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "DEFI",
+    "Quantum Security"
+   ]
+  },
+  {
+   "title": "Cloudflare CEO Says Bitcoin Must Prepare for AI and Quantum Security Risks",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSUFieDJWcVl5VjRVM0tLSDRDZjczb29wWG5qYVJoTlBUN0t0aExfeWxidEJ1SWJLUHI5VFo0SmV3V05GZl9JQnhseGItelJDc1RCZkc2T3Z3TzFZRTRhd29QMVdzWjNGWUlxekNhdHc1djA5em82VTM1VVctV3FMYldtWGNaTGJ4Y3ZrZE9teVBERmVQWU9rT2RPX0J6UWZtb3dIUi1Dbm1tSmViZW9yUHI2YWfSAfABQVVfeXFMT3p3Mm9MSkl0aDFUQkxwVkMwZ1NaS2lvTnBZek9MTlNLYzZsRkotbVFxYktsZC16ZTdpZnpvTWdSMFNkUTgyamNQcHYwS0pTSXBzMnVORFB0eXVveEtMLWltdThjWElsTTJYd3pvZHJqY28wbnFUd1NleUVRdnJxa2pVTV81RUdVV1lDbkxPanRZZWpUOTJ0QVNqeHQxWmU2U2VfaXRJSkFQQm1PMUNmRFRKQjVZWHg4M0tpRklWTU4yLUh2X1dTNS03bXdVbXZQTjRzX09oZjNoN2pJVmNjc21pSUs5Y0RLS0xrd0M5TEZR?oc=5",
+   "source": "Coinpedia",
+   "type": "news",
+   "published": "2026-12-09T05:51:00+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin",
+    "Quantum Security"
+   ]
+  },
+  {
    "title": "Ethereum\u2019s post-quantum testnet hums along 18 hours after launch",
    "url": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -198,6 +856,39 @@
    "first_seen": "2026-12-09T07:13:00.299205+00:00",
    "topics": [
     "Ethereum"
+   ]
+  },
+  {
+   "title": "Bitcoin forecast: quantum computing fears drag BTC to $50,000",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpBcGlyTU9mWDlLX3JHa09lcWVFRzd3YVU?oc=5",
+   "source": "StoneX",
+   "type": "news",
+   "published": "2026-12-09T05:41:55+00:00",
+   "first_seen": "2026-12-04T17:00:05.898055+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Vanta Secures YZi Labs Investment to Build Perpetual Markets for Global Assets",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EeTBhS3dLM1ZYV0FvTk5zZ2VNX21qZk9sZUJXZExwZzRWX0x6VERJN2hzVVhKMEN2ZWFLOXpReDFtZXlSdHg2T1o1Mm5LaTBpUzlpN0dHT2E0Qm9KS2I3ZnFuMUpmRUM2?oc=5",
+   "source": "BeInCrypto",
+   "type": "news",
+   "published": "2026-12-09T05:41:39+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Labs"
+   ]
+  },
+  {
+   "title": "Circle\u2019s USDC and EURC Get UK Green Light for Securities Trials",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBONWI2WmxWT3cwLTRHY0pCekpNZlJtRWNJLWRfemk1N1JIR002dUpQTGp4b2NxOUttazFab00wRWM2cklocWRoUmpZTzN3UE1YR2JleVk3azA5VnpOTlRBTXNLbG1WTGVtY01CNEN3UmRVTkd2OERPeTBKbUU?oc=5",
+   "source": "CryptoRank",
+   "type": "news",
+   "published": "2026-12-09T05:25:39+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Stablecoin"
    ]
   },
   {
@@ -212,15 +903,14 @@
    ]
   },
   {
-   "title": "Ethena Price Forecast: ENA rallies on Tether\u2019s partnership, eyes further upside above $0.10",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVTFnOHNuNkY1emJEMU1IbG9udHhMV0VFbnU4TU1wV1RrY3hqVFFXcjdJMmVHazY4RnU0S3JBUXZCNTVHbEM2ZnJJSVBxcDVJTThNd2ZaNkxSdnF4bklodEJhTDhVYXRRN1gwaE1XM3RzS0ZIc1gzQ25nd1BuRm95R01ObWNzZ2lEdlVKNzNvcU9NdExxOFNQdlRHU1Y3OWZjM1NhMnBtOElPSDVDcWoxNF9kYTc3Ym82akdSSEdxOVdGUFFPTkQyQ1NieWotc0JuX3JJYUdFbkJhV2RYbEVxRmN3QmNFdGlodW53?oc=5",
-   "source": "www.tmgm.com",
+   "title": "Is Bitcoin Dying? Inside The Quantum Threat Exposing Security Risks",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUXh5dlVaVGlFT3dURlptTVhmNG11SXBlUE10dFhmSnRBcGFncEluVmJ0cFRfenMzQzItZTNtOVhwUllId3lZZnpmQjE4eFhUckFaX1Y0S3F6cWNqQkNMV2lXU3RRTDgtY015QXFmR2hVanJORzVrN1ZjQmxTYlFVX0RUYlBZUEJ4R3UxX29pdm5HSDRyNERudUNKalpRV1FhMVNEdFc1WXBaU2Rz0gG0AUFVX3lxTE16dEJmN2d3N1NoeHVZOERnT1FLWEhTc0lrT2dDZ3FfZnRkaVhlY2dqWjI4NXR3eTJsblBOZGpTYWZZNW1YTEFKdXd3U3JPaUlQXzhJdjVJbHZWWmFGaWZXV3RzTGp2ek9FUEcyckVzbkJTcnk3dVRCOUMyOThhNFg2WGcteEczTzk4TC1CcnE2WFJhVFZGZl9RZEZxdjlWWXpoNThJNzhTdnpUX3Q4elQ5SlVkRQ?oc=5",
+   "source": "NDTV",
    "type": "news",
-   "published": "2026-12-09T05:20:21+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
+   "published": "2026-12-09T05:12:55+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
    "topics": [
-    "Stablecoin",
-    "Ethena"
+    "Bitcoin"
    ]
   },
   {
@@ -232,6 +922,40 @@
    "first_seen": "2026-12-09T07:13:00.299205+00:00",
    "topics": [
     "DEFI"
+   ]
+  },
+  {
+   "title": "Why is Ethena price rallying today?",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQjBPX213akMzS0tjbXZ1ZGZtLWpzbXhDWU5sUXNuVnRmSzRWdzVkNWZHMFJIQnBuakJITGVxUXlkOGxEOFdYVGpVM1Jic3NXRE5MeVYtQko5WVNOamtQdVJTUzdTZnpQWnRHUGlDUEE2cUFxakY0RUFKTHBrSzQwMEdvMlRpb0cyU1FOUjcydVlubkhYVjdTLXR6eHRHVFZ6YkVNREx2eE5FaTk2c2ZYRlVlOVJNdXhtRmEyc09tdWp3Q2tZRWdJZG5BbmF0eWJVaVE4ZGluZzJraVUzaXg4?oc=5",
+   "source": "FXStreet",
+   "type": "news",
+   "published": "2026-12-09T04:47:58+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Ethena"
+   ]
+  },
+  {
+   "title": "US CFTC Formalizes Rule Protecting Crypto Software Developers; Selig Says 'No Forced Broker Registration'",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kdFZxOVB2d05DRmtydURaU0JRZTVyTXFoTzlRZkFKTml1MndrU2Z0NW5EMG9TaWtkRWF6bV9sTElyYU9nRnRFYlVROWhOUk1jSW1hbENzVjVCVGRLX1l0YkVZR0xSMUtNaUlfdnI4SFRWRXdWQVE?oc=5",
+   "source": "BigGo Finance",
+   "type": "news",
+   "published": "2026-12-09T04:35:00+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "CFTC"
+   ]
+  },
+  {
+   "title": "Former Chainlink Labs DeFi Lead Michael Mendes Joins Kamino as Head of Strategic Initiatives",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMm1ObHk5cE05MEdWUTNxUWpQeFRSc2ZoS01RSGJWdGtnaGQxVjdaTWdvblRPZENhWUZzQVJDNGhTV0NPcTduMXVtX0YyWmlSRjhfV0NBSFRScDNIMWY4VDNtcTM0ZVFkVmM3S3FiRmNzU1ZyYmExVFVQTVJJd0pMT0c1ZjNoLVRsaEFBNEstYVBrdW5VZFlkUzN4QWtER2ZaN1NGd3h4MGk1Ul9ta3lXbkVlS3JwbjQ0LTloeEFVMVZGOWhQUWtRYmR2MXpYLXhqNHQycUkxY1N4Vlc5NHFoZnNIT1ViRFdRcUVN?oc=5",
+   "source": "TradingView",
+   "type": "news",
+   "published": "2026-12-09T04:34:00+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "DEFI",
+    "Labs"
    ]
   },
   {
@@ -268,26 +992,28 @@
    ]
   },
   {
-   "title": "Best Altcoins to Buy as Quantum Fears Grow: Solana, XRP, Ethereum and More",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZENERHNWY1dwenpaZFlTV3dieDhjMDFtbWtORmlEcEdEZ0RydTR6NUxuUi1uX2diR2NtM1ZPUUhIcVpzN3RqbFZsQklTOENfcGNKYlVZQ245ZklycUVYU285UzRDQjVQSnpCQ0NDTHJvOXdEQ3E4U1FEYXpmNjN1VkhyWlcya1NEcTVfeFpzdUpqUHBuUTFwUk4yZ1ZKLWFW0gGmAUFVX3lxTE1aanZtZWozTlJfSTdCZUVMU285bThMTE9oTWdMSEp5djJQSnJPZDc2TWVyQWNDR3FySWZNMElFVU42QXhNdlBoZEl2aVBUVWRsRENOVlRQa014LVkwZmZybl9SQWdvSkZXMDJjUGJTZnB2QlRHMFoxSlZTaWkyY29aSm1yaXUyZTJFOUhnYWFadDRhQkE0TTlqRjJCSmdBeVQ5QjdIWkE?oc=5",
-   "source": "Coinpedia",
+   "title": "Tether to Invest in Ethena as Stablecoin Giants Deepen DeFi Ties",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyOHJTWldsSGptYUZES3htcmVLR1poZUVrWld3QTlyUVhYSnZxaFVSb0NKbUVFLW1oZmliNU4weVk4NUQtYWh6ZlpEZS0zMThkXzE1Zw?oc=5",
+   "source": "Cryptonews.net",
    "type": "news",
-   "published": "2026-12-09T03:50:22+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
+   "published": "2026-12-09T03:55:08+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
    "topics": [
-    "Ethereum"
+    "Stablecoin",
+    "DEFI",
+    "Ethena"
    ]
   },
   {
-   "title": "Robinhood Brings Crypto Perpetual Futures To US Users With Up To 10X Bitcoin And Ethereum Leverage Limit",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYmRfdktRY2VFZnhrYkxWR2YwSFRCNUtoRnpQNEhtd1VSOFRwT1hZMkpUa0dDZnhDUUpTaW1hOWxZTDZPaWdXU1IxZUVxV0J5Nkw4VDVRQzFjNmdGUE5NWWkySXNXZ3NjaC1RenNkSmJmTGxzWndyQUh5ekowcVdMTVBLZ04tWHNKMjFKc3QtRFJ5T1V5TjNSaE5nOFo3OVJ4T1RvY2d1Ul80QQ?oc=5",
+   "title": "Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQnVHV1FTaXY2MW1UaVJzVlFWZGkzOHItTlotd1FmRFV0Y1h4UGtSNWd4SHZsamVWcmlaLUp0MFZvalBGRXV1NERTd0J5MlFRejFpRF9pdWczTlo1U0FSakk5T0VBSmhvZ1lEMUpfcmQ4M0xOQ3N3bjZXSFlRYjVxQjJhTTFrZXFnYjJnTkFDOU9BNlBr?oc=5",
    "source": "Yahoo Finance",
    "type": "news",
-   "published": "2026-12-09T03:45:00+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
+   "published": "2026-12-09T03:30:00+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
    "topics": [
-    "Ethereum",
-    "Bitcoin"
+    "Bitcoin",
+    "Labs"
    ]
   },
   {
@@ -398,6 +1124,17 @@
    ]
   },
   {
+   "title": "Stop Trying to Call the Bitcoin Bottom, Benjamin Cowen Says: Here Is His Plan",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWGVTMjEtQmk1ZVpJeFE5QTQzNXBBNy0zQWg1NEVEa0dzcjdGcnFxN20xQzZpQ0E5Rm5scFdHU3N5ekZKc1prWWVOOVU3WmlBSjg4N19uS3JvS0poTlpFd2NqM2FHZ1NZcmQyd1JRczlYOVA5ZnFlTmppUUFxcHU1SjhvTlloVHYyVlZzWXpndDFXMDcyTE5XcGItamw?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-12-09T02:30:00+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
    "title": "CFTC plans developer protection framework for blockchain derivatives access",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZHMzQTM3QXFYeHp0MVBFR3B2Nm44aWs5TVFuUzdxS0J3S0lmalp6QWFmNWZUV1hMNG9UX2xIcFdtUkpvLTRMT1dIMmQ0ZVRvTVZwT3pHaFNaNk9jM3doWVdZYm1iWDVKazRCZzRIVkJjc1Q2Y3RUSkFmWEI5TmJqcXM4R1ZqZ1ZZaUV2VE5qT2hIbnh3YXlJcE5kVUVjbExMMjhJTFhlS2dVbVV0ZUVyZlBB?oc=5",
    "source": "Traders Union",
@@ -406,6 +1143,19 @@
    "first_seen": "2026-12-09T07:13:00.299205+00:00",
    "topics": [
     "CFTC"
+   ]
+  },
+  {
+   "title": "Tether plans strategic investment in Ethena Labs",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZW5GVktCQTdaeWFSNG9zS283OUd4eEpqeGphZ285cmI0bTJ3dWNwcWxGclBNQV9GWkRBVW5nU2sxU3duaS0tcVFUaGZOMUlXaFI0akNSSGUtT2RTaGtrNlExckk3Sk5TblpKR1hFazRzV3gtTEE4UHhjV0xhamRiZzh5QWdVc19y?oc=5",
+   "source": "grafa.com",
+   "type": "news",
+   "published": "2026-12-09T02:12:08+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Stablecoin",
+    "Ethena",
+    "Labs"
    ]
   },
   {
@@ -421,7 +1171,7 @@
    ]
   },
   {
-   "title": "TownSquare Unveils TOWN Issuance Plan, Sets Governance for RWA Asset Classes and Risk Management",
+   "title": "TownSquare Unveils TOWN Token Plan for Governance Over RWA Asset Classes, Risk Management",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02VzBuY0ZsSHoyYUcwVDE1TmJuTHRjbXVDM0s2dEhRSzhzQ29YYndVclV5SmNhbXdCdnFXNjJ6S1ZxenJBaHVLTXc3SU1rYlFuMXFPZg?oc=5",
    "source": "bloomingbit",
    "type": "news",
@@ -450,7 +1200,8 @@
    "published": "2026-12-09T01:35:35+00:00",
    "first_seen": "2026-12-09T07:13:00.299205+00:00",
    "topics": [
-    "Ethereum"
+    "Ethereum",
+    "Quantum Security"
    ]
   },
   {
@@ -463,6 +1214,18 @@
    "topics": [
     "Stablecoin",
     "Qivalis"
+   ]
+  },
+  {
+   "title": "S&P Global Ratings Issues First DeFi Vault Risk Assessment, Rates Steakhouse Financial\u2019s Prime USDC Vault BBB(v)",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPZ1NvVnM4MGtORnJhTTZIeVhrRk9wcFI3THZYZkptbEcwNWxBTGRMMHh1TU1WaVI5ZUpCZWh2Sk9VcXhBMG0tc01vYXlzVTFpaVZ4RUhZZk5kMHZ1bC1MaWFjWHNaTVhnM28wUUdsaTV2S1VoZmhQcy03aGdiQU5xYnpjdkF3UlJUT3NuMndILXowVkNCQ0syejZmOHVwOHFzbzZoLUxHaUpGVXVCQ2dCODBicFNDRHM0b0tQbEQySXlCdzhkNjNwdlBvYS1CWEFSQjJFZEREU0ZlbW11TUVzcElHOUNwem5kTW5ka09UejFZX2d5N1ZQeDRYeEFDeUVYX2xn?oc=5",
+   "source": "TradingView",
+   "type": "news",
+   "published": "2026-12-09T01:21:00+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Stablecoin",
+    "DEFI"
    ]
   },
   {
@@ -502,17 +1265,6 @@
    ]
   },
   {
-   "title": "GameStop Exits Bitcoin With $328.7 Million Sale and Option Settlements",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQjEzWjhnUHc5U0ZpWDVkS1BEZkFIVDlZc21mT0dJVS1XeHFqRmUxbUE2R3MwWWFQX2lrWlVqYTd6WVB3ZWhKcXpxU1JpaWo4elJBU1B3MjBCRnUzZHVwRmx0Uy0wSzM3YTJacUdXanFINnFtamhpbDNZVWo0RDROODMweUFDTzl1Zm9KZXp0QTZsVGhlQkZ2cjBUU1A?oc=5",
-   "source": "Securities.io",
-   "type": "news",
-   "published": "2026-12-09T00:44:03+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
    "title": "2009 Bitcoin miner has about 5,500 BTC left to move, Galaxy says",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQlI2WkdubVZLYmM5dkc2SHFQeDlsTG5HQkNZZG14WHlRRk9iY0N4SU1aNjEtaWZvUnAtS1lqRTU3N29sLU04bFA2WDVtOXJYRzRteDhGTlRyaDdMTThJR1ExNUM5RUQ0bFJJakh3cjQzdDRxR0lLbDZaeDU3RUdVbWhTZw?oc=5",
    "source": "CryptoRank",
@@ -548,14 +1300,36 @@
    ]
   },
   {
-   "title": "United States dollar - Ethereum (USD - ETH) price chart",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zR3ItNE1xMXB6Y0pocG5tUVdtcjF0a0Z0a0k1UkhYeXd5M1NKdDBiUzJZSmprZlJ2ZG12LU9xZmgtUWJQUmNsejVIczFnQjNYdmJLU3B6TWxiR2xJN0I5ckxWUy0?oc=5",
-   "source": "Business Insider",
+   "title": "ICE: Exchange Strength Holds, 24 7 Expansion Broadens The Upside",
+   "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPMU1KMm5ncVBqNW9hcW9uTm85QTNEdzY5NGFLMVdRU2Y0MU5vclRsNkliR1VFOWhEcU5BV3ZEVFppRk9uR3N4dUZuUGJ2ZU1MQUIzeGlXbXE4aHotTUl5WFZRaXZ0UjdoZEFoOUl4Sy1XakhnWURpNmQtMVQ1Q3Jfb2t4MXdCWDhYQjc1Mlg0ekpQbE90OUZjVnZGQnlxTllielpIMERpdVZqR1VBUkREdjBnVU4wemhGRlRxcWlQQmQxbE9PZnNfR1RQR1BITG9CMHktQWpZcnZRMzZKSUxOanZDZnJXbEprdkU4YnBIX2RndG5HSFYybk9NcDhscmdUZTh1X3R2TjBRUW5KZFBabE9hYUI0NjNidGYtaW9zLU9VZ0YtMndaMHdBZFlYUk9uejZ2Z25HNzFLcHJkTlUxMU4ybkFIdTNDQWhNNWNFY3dRMnM5VUpFT2ZnbE9ibFFfTjFoQW1vcGZaTVEzdjhURg?oc=5",
+   "source": "Simply Wall St",
    "type": "news",
-   "published": "2026-12-08T23:47:10+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
+   "published": "2026-12-09T00:12:29+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
    "topics": [
-    "Ethereum"
+    "ICE"
+   ]
+  },
+  {
+   "title": "Everything You Own Will Live On-Chain Thanks to RWA Tokenization",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTWdnUlJRUEFmeVh1Zmk5REMxNHRjb0tYUFVQdE1WZHh3RlJMME4tTHEwblNpSjNGX2d5QTBJb3VYV0dXYlNyTE43WTV1OW1tdTZLQ1g1dnhmcW9GTWhBQk5nQlY3cTdnLWl4amdxSWFuYVUtX2JlVkZHb1gwQl9NY084cmNBV2wwZWQxYTFMYw?oc=5",
+   "source": "CoinMarketCap",
+   "type": "news",
+   "published": "2026-12-09T00:02:59+00:00",
+   "first_seen": "2026-12-04T17:00:05.898055+00:00",
+   "topics": [
+    "RWA"
+   ]
+  },
+  {
+   "title": "Stripe-backed blockchain Tempo launches post-quantum security group",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa0VYY08teXFsSUhWVUMtV3BjZ3hrS3ppQ1B1UENSOVd2d3JZNmhEdTFldUxPbXBhZlBCemZud1psR1VCZVBKdk94RU12TE1HWFE3ZUpxQ09zc2VlREItc1lCam1Nb2Rnc0VON0JYNVlpYmVOOV9zWE1WWE9KbDJaZ2U5UWhpd21GRUxJOW9QbC04RUZ2eUtZYmtfNTNLNGdrZm9YT3poam1nTG80dmdJ?oc=5",
+   "source": "Finextra Research",
+   "type": "news",
+   "published": "2026-12-09T00:01:00+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Quantum Security"
    ]
   },
   {
@@ -567,17 +1341,6 @@
    "first_seen": "2026-12-09T07:13:00.299205+00:00",
    "topics": [
     "Bitcoin"
-   ]
-  },
-  {
-   "title": "SEC Proposes Sweeping Crypto Custody Rules for Broker-Dealers",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcUxIRkMtWVkwX3BfelRPUXVCS0RTeUdkNlZ2LTdtRF9yYzktTHVEQnMwODFoZW03NTNVODVLbm93NG02OEFqNXlrVFFNNTNEeEdpaFR1eWVQYlN5ZlFZQnNuQUJadmNYaGluUnhVNUY2Vm1hTGxzakhXODNmTnVrRkFkRHdCX1VEWXlNZmh0SlpBM0F6X1ZfM1ZGbW9PQ0FKazA0VmRZdy1TV0lm?oc=5",
-   "source": "Bitcoin News",
-   "type": "news",
-   "published": "2026-12-08T23:30:00+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
-   "topics": [
-    "SEC"
    ]
   },
   {
@@ -601,7 +1364,19 @@
    "topics": [
     "Stablecoin",
     "DEFI",
-    "Ethena"
+    "Ethena",
+    "Labs"
+   ]
+  },
+  {
+   "title": "Crypto's quantum security deadlines are piling up and investors need to know what they actually deliver",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVjZydWE4QUlpSFFZY2tVaHV5dGRKUXlsMF8yZVBVamd3dHJYb21kU1FiQThkcjJ5cUZheDdocjBiRU1HQjZwOUEycGxtdW1NZTI4c1N0SkFJQzlvMGdOelk0X1FWWjZBbVB2UGk5cmx5bUljWGRHVVVfU0V2Zmd4bXhWMGRtNHROUjU2UkFZOWdackl3Wl9KaDNiZS04bllEY3hreUV2b3dLekk1amY4TEVBamhIODMzQm1Bc3Mwdm5WeTRjQmc?oc=5",
+   "source": "CryptoSlate",
+   "type": "news",
+   "published": "2026-12-08T23:20:41+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Quantum Security"
    ]
   },
   {
@@ -613,28 +1388,6 @@
    "first_seen": "2026-12-09T07:13:00.299205+00:00",
    "topics": [
     "Bitcoin"
-   ]
-  },
-  {
-   "title": "Lecornu forces France\u2019s social security bill through parliament as RN signals backing",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYlRKNDFHcXBWS1dueC1KamtGbVBVSUgwMUl4SjVUaGVpZmNtQVB1T2ZSVHpRTGQ2SDNVeFp0YmloYk1ZYm1iSm1FZzZpZzZpRVN1SVpJbVlJMlFVLXVaTkp0dHlSTlI1dnlXVnE4MXNycktyRlg4RTh3TU9xYkZmQWNUazVUYldxMEVoR2xTX1Fpajg5NTZDWV9LRzNkaS1jMWpBUElGZ2ZKWFE?oc=5",
-   "source": "PrimeXBT",
-   "type": "news",
-   "published": "2026-12-08T23:02:16+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
-   "topics": [
-    "France"
-   ]
-  },
-  {
-   "title": "S&P Gives First DeFi Vault Risk Grade to Steakhouse",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRkZmMU5GbFVfRzYwNEJkalRGMHlvV0d2TmotUUc2dUFob3hCWHNtZ0J2bWZ6N29la3k0U2VFZVdZVTEzWjNNd2dhTlN2M2FWQU1MT2xBVGtQZzc5cTZlQnhxUlBPMW9fWlRtNFl1TnBWdkRqdVFXTGY3M1VZakowN1J4cXMtWGFsMk5MOTNMS1E?oc=5",
-   "source": "The Defiant",
-   "type": "news",
-   "published": "2026-12-08T22:58:56+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
-   "topics": [
-    "DEFI"
    ]
   },
   {
@@ -650,6 +1403,17 @@
    ]
   },
   {
+   "title": "GameStop dumps $329 million in bitcoin after buying at much higher prices",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMEdIbG52MFNSeVJPVmFWc2FyemFTcjl4NUlsUkxnTDRDeFNPMDNGQTBUS0lDTVNzd3lZZlpVLWhQYmNVejlVVHlVSjRQOWNsMWFuRnhpNXNTZmlEbWRLcnpnZkF4bkRKYTFFandhcXV5M3dUMG9BMXRwX1E4TTBkckJvdWxSSHY2UFFMcElVQ2RqU3NXYWhQRFZzdHBnYWpRRjFjcG1HZHY3OFl4YjdlcmhuRF9JbEtKeXpoVUpB?oc=5",
+   "source": "CoinDesk",
+   "type": "news",
+   "published": "2026-12-08T22:50:56+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
    "title": "SEC floats changes for broker-dealer rules related to crypto",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTEdPd1NQR2FlOGJaQTlsOVkzTl9YZEdmZV9WWlZldUl1REhqR2h2WWFMVEIwcWNmbE9WU2M5NVdVRGRycFZXOS1Pa0o5MkJHUTB1RmdfRzNLd0NsdHdTQ0Vka0M1bUJfdjFCX19ZM1ZkcGRuRzVSWHcxLUNGYmZ2Ym1nLTZEVjhTZy1NU1RZQy1kU2d0cU1Ybk55SW8?oc=5",
    "source": "American Banker",
@@ -661,12 +1425,34 @@
    ]
   },
   {
+   "title": "Chainalysis Acquires Stealth Blockchain Infrastructure Startup Gen Labs",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWXRISUJMU0RILVhXUGJtWUw5YVpVeEJRWloySnJlUEVfRHJoaTlnQjB0bXNFNDMtVzFIajFCclQ4YTg1TmMtemNQaU1LWldmTjh0RnJRWFlCem15Rm5yQzA5VmZuVE0tcXd1OFZQbkpsbUJZOW44WFlNT1hZcjlFT3FRb3A0UDEwSDIzS2JpOWNldHA0M3pZYQ?oc=5",
+   "source": "Finovate",
+   "type": "news",
+   "published": "2026-12-08T22:28:44+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Labs"
+   ]
+  },
+  {
    "title": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
    "url": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
    "source": "The Block",
    "type": "news",
    "published": "2026-12-08T22:16:53+00:00",
    "first_seen": "2026-12-09T07:13:00.299205+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin Brief Surge Above $48K, Volatility Looms",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc2NxOHNfaWFMcmhVNVhva3hVUGxrcFNuVTRaa3FPdnRuRXJidWlyazdNY1Fxb3hPMW5GcUZhY3BaeDFtT0F2NXU5V3ZYd2NJeERKdzZNRmRZVExDUXBfTmQ3ZjhOeG1oRTdFeWdkc3JOX1hHV1pVNl9nRzVrSEFYdER1ZXdZLVRSMGh2dUt4WkpBZw?oc=5",
+   "source": "Briefs Finance",
+   "type": "news",
+   "published": "2026-12-08T22:10:00+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
    "topics": [
     "Bitcoin"
    ]
@@ -695,6 +1481,28 @@
    ]
   },
   {
+   "title": "Wealthsimple Picks Tempo for Canadian-Dollar Stablecoin",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWmdERzFYRVNlb25DeFUyRXlhbDQzTVRVaEg3aUlUR3MtTkxtU2VaNEF0M2p4d0xWNXYtQk5xM3dNZXZkZV9USnBrbVNVNVd3bndHMGxUam1YNTZjR3R5ZmJtWXdjdGVibURydUlIOWVfWmxSZmdtZVdrSWZzWkFwaFA4YVpveXhxMnlpeUJobjRUTnM4WVl3ckdxREZiZXh0bUl4czlWekQ?oc=5",
+   "source": "The Defiant",
+   "type": "news",
+   "published": "2026-12-08T21:58:50+00:00",
+   "first_seen": "2026-12-09T07:13:00.299205+00:00",
+   "topics": [
+    "Stablecoin"
+   ]
+  },
+  {
+   "title": "S&P Gives First DeFi Vault Risk Grade to Steakhouse",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRkZmMU5GbFVfRzYwNEJkalRGMHlvV0d2TmotUUc2dUFob3hCWHNtZ0J2bWZ6N29la3k0U2VFZVdZVTEzWjNNd2dhTlN2M2FWQU1MT2xBVGtQZzc5cTZlQnhxUlBPMW9fWlRtNFl1TnBWdkRqdVFXTGY3M1VZakowN1J4cXMtWGFsMk5MOTNMS1E?oc=5",
+   "source": "The Defiant",
+   "type": "news",
+   "published": "2026-12-08T21:58:50+00:00",
+   "first_seen": "2026-12-09T07:13:00.299205+00:00",
+   "topics": [
+    "DEFI"
+   ]
+  },
+  {
    "title": "DCUC Asks NCUA To Add A 'No Activity' Option To Stablecoin Reporting",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdVVfdmFtMjFqc0ZMSi13TW9tY0JuM3FvN21jYWFmN1F2RXZTZTh1TktIb1BOWmFPQ3hsNEw0d21tVGZQa0J0X05KWlJkQTQ5UzhlNFFkanlZNk5UX2hYOElhU0xOUHB5SHR4RFZONUhZZjAzWFJTWmh1YU8wNDAzYjZ3c09hYzM4WGtHMDA4djk2SWY0dkZVZkRhV2c1UUEwVU1QNl93?oc=5",
    "source": "CUToday",
@@ -706,14 +1514,14 @@
    ]
   },
   {
-   "title": "Will Ethereum Ever Recover? Here's What Ethereum Did After Every 65% Drop From Its All-Time High",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVGIyMFBFTFBUZVVyeGlmT1dFVDZJcmM4Vjd6eTlRejZaVHdnTk1FOVJrX2lBU2lXdl83R2IxVGZranp1a1FzMjQyc2JoS2hkeHgyUGtodW1IMUczWDJvMEFSTUV2MHNxamxFYnpNbkZ4WjJJMkUyTHpScXU2VEYzU2pKMkZUY1hUVWFVM3NSdWNzNEZyc0hncFk0WVR5WEt0WW12cERWVy13ZVFwaHFMSTdPS2dKMmEzbHBlSGJaNFJoMjFhWkFFcTFEU051S2FTeU55dHE5eUlCOWU3RlJEVTZrMGwySGc?oc=5",
-   "source": "24/7 Wall St.",
+   "title": "Bitcoin Pares Losses on Anthropic Move as $35,000 Puts Draw Bids",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSS0wZjlobEtqQkxZTkhSR1N1dE1ETzlCWWQ4Uy1HdlZsM042N3lOWnl6RDlDRlk1ZzhUb3Y1NkhFRmRJSUJHUTY2dndvVXNLaGNLajM5Z3FBSTlmbGk1RnpQWHlxUWFDQ3ZJNFNWSW1aaTNXWW5janZOeUhIUjhmZUtPSXBib2RVZFp2WV9TVVM5RzRyUFRGbVd0bGNsYmdndmcwU0Y4TXVmOVhjNGlqQnNoY3A?oc=5",
+   "source": "Bloomberg.com",
    "type": "news",
-   "published": "2026-12-08T21:49:00+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
+   "published": "2026-12-08T21:46:12+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
    "topics": [
-    "Ethereum"
+    "Bitcoin"
    ]
   },
   {
@@ -761,17 +1569,6 @@
    ]
   },
   {
-   "title": "Cloudflare launches stablecoin wallets for people and AI agents",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR3VHbW1xdnVxT2wwc3BjbkI4N0hlQkxOZHRfNGM3TmRLdGpXS2VPVUktbXBLV2p0WHBEdWZ4SzJDZXBDZ0xlWndSNG00c0JUekpfUzR5QnF3TURBaGV3UXZDdW9nVjJrSEo1RVlqOUprb1dXN0pWMk9EaWFaOGt1ak5GZ0YxTTVUSTZfU0dVdHBMLXAw?oc=5",
-   "source": "PrimeXBT",
-   "type": "news",
-   "published": "2026-12-08T21:02:02+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
-   "topics": [
-    "Stablecoin"
-   ]
-  },
-  {
    "title": "Tether Plans Investment in Ethena Labs to Spread USDT, USAT in DeFi",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ1BiTDFMUGo2blZLd2JuY3BiSURTTHhicEpScFBoLUJaSjdCX2h3VUpwcmhEYTI1OGZZSTNESmZCRGg3Y2wzQ2NiVTNpdUl4U1lUcHlyQjJiUmt5cUxSMzhtQ2tPQW54T1l5R1daZG5WRWZOdmlGTGZYY3M3ellPWVJUV3l4UDF3WVhWTnBmNA?oc=5",
    "source": "CoinMarketCap",
@@ -781,7 +1578,8 @@
    "topics": [
     "Stablecoin",
     "DEFI",
-    "Ethena"
+    "Ethena",
+    "Labs"
    ]
   },
   {
@@ -840,6 +1638,17 @@
    ]
   },
   {
+   "title": "Is the Market Overestimating Bitcoin's Quantum Risk? Claude AI Answers Anthony Pompliano",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWDNXd1BkMjAtVkxYY19LeGZVem1RZ3c4dzRQMDlXZk02UUoxem9xZzFaaWNTcl9CcmJuZWF1NXY5OWxUMk5lRDJ5RHpNS19rV0Zrb05obTdOaV9rVklybkh6NWI2YlZHSXNJZWlXeXprdy1VLVQwOFpVNjFJdWRtTjRDV0Ewb1k3aVphRE02VEhyMVZ2QkFhRm9QaXExUEpkQjJHejI3WU9ublppMG5OMmRnMi11OURwT1ZHSFV5ZXpWWWdDcnV1Z2JLWWlJcVREYzRzd0o3RkxvNHMyZ0E?oc=5",
+   "source": "24/7 Wall St.",
+   "type": "news",
+   "published": "2026-12-08T20:17:00+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
    "title": "Why the Bank of England Let US Dollar Stablecoin USDC Settle UK Securities Tests",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVFBzWk9kY0RXNVlMcHhod0xxTFJ0QXZXVFBkRmdyaUQtYjBYR21DQkFxUWF5RnNQdWhvWnJ0S0hLdUkzZEpQYVpsZ1pIN2RiMVdHX2k4WUotX3Y3cHA1ZXRwUFQyVTE4aERUMjVQZlkwemh6SWgwdHFreGRsY1VGV0wyVV9oMjVJamRPV3Nid1hIUQ?oc=5",
    "source": "Yahoo Finance",
@@ -873,17 +1682,6 @@
    ]
   },
   {
-   "title": "Circle\u2019s USDC and EURC get a route into UK securities settlement",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QaE8yQ2dkMXJkaDFxN0dnaWh3M1ljb2ZBSDAwVnFjZUNNZGtQdG85Sk5wVnpaR1RWLTBnY0NfZUN6ejQ4UTJyQWlpdUJhY3VwYUlBZnpWNnQ3dlYySmJGeUhLVi0wTFByQWFV?oc=5",
-   "source": "Crypto.news",
-   "type": "news",
-   "published": "2026-12-08T20:04:35+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
-   "topics": [
-    "Stablecoin"
-   ]
-  },
-  {
    "title": "SEC Official Focuses on Who Controls DeFi Lending Pools",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOazlfZmczT21tdm5fOThKa0RSZExlZnI4cUNnNzNxTzVaMXROc3JqUllVTDl0V2RwUmlHSnppdm5TYkFhNExqMlhpVzBJTDJiVGdocFZxcVZfR0RxU0kwU1FzbzJqSEdSUFl3OEZRTXdlbGpMZ0Nrb2JrZXNiNWo4cTFKNGVEb1F0eXo4ZFlIdm9rcXBtZWppRg?oc=5",
    "source": "The Defiant",
@@ -905,7 +1703,8 @@
    "topics": [
     "Stablecoin",
     "DEFI",
-    "Ethena"
+    "Ethena",
+    "Labs"
    ]
   },
   {
@@ -921,14 +1720,14 @@
    ]
   },
   {
-   "title": "Wealthsimple Picks Tempo for Canadian-Dollar Stablecoin",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWmdERzFYRVNlb25DeFUyRXlhbDQzTVRVaEg3aUlUR3MtTkxtU2VaNEF0M2p4d0xWNXYtQk5xM3dNZXZkZV9USnBrbVNVNVd3bndHMGxUam1YNTZjR3R5ZmJtWXdjdGVibURydUlIOWVfWmxSZmdtZVdrSWZzWkFwaFA4YVpveXhxMnlpeUJobjRUTnM4WVl3ckdxREZiZXh0bUl4czlWekQ?oc=5",
+   "title": "SEC Proposes Crypto Custody Rules for Broker-Dealers",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUlByTFpwMGJ4ek51VEI4a1dpbXZOVXRFQ1R4WTY2ZmVrZ0lXaGpETEdwbXY5NEpFaDRneExlZW0tLWl3MVlUYktrTTNpRWNmdElBZmR1REVTejdwUV9leDd4MGVpNmQ0ajM0blQ2OHBUNV9feVZRVEVQQW1nZ094RTQ4M3owbGVHZU9ONC04Zm9NVGFGU0ZMX2J3?oc=5",
    "source": "The Defiant",
    "type": "news",
-   "published": "2026-12-08T19:58:59+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
+   "published": "2026-12-08T19:53:54+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
    "topics": [
-    "Stablecoin"
+    "SEC"
    ]
   },
   {
@@ -954,6 +1753,17 @@
    ]
   },
   {
+   "title": "UK Regulators Allow USDC, EURC for Sandbox Settlement",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb3RTV0MzSUMyc2t6SjM5U3d4MlB3UnJtQkFMN1VLZmtmSHNSN0pLdFgtcjN5MGt2anBqY3c2ZFNRV1pDT0Rfc2JSc2ZUc19RUE5Ld0FLV3JPTUE4QjFRMmVWTmdQeTBQVXhFd0VEQjR5MWJxYjVDcjY2djVzUVJEbjdkNl9YZk0?oc=5",
+   "source": "circle.com",
+   "type": "news",
+   "published": "2026-12-08T19:41:44+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Stablecoin"
+   ]
+  },
+  {
    "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
    "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -963,18 +1773,8 @@
    "topics": [
     "Stablecoin",
     "DEFI",
-    "Ethena"
-   ]
-  },
-  {
-   "title": "Electric Roads That Charge EVs While They Drive Are Being Tested in France, Florida, and Japan",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVkVWSlp0UTI4UFdhY29JWWRRSUxpdmlnZy05eHNxVHk4NE5NWHRSQnBCREVBb2FjMEpRaWx6N0VoZWVnZnFva3pWbG92WGszV1VYdU5GTFRsV2lmNW45QzkwV2ktdVVPRFVvNnVBeTJQOGZxbUZkVlF3VGJWbXU4cXFkT0YycERZcmNfQlhSdHhFTFVXb3U1M2daeVZ6QUhRNTVuUFZKSC1MY2lyWkZjd2NpS09ReGs5NXdTdEFB?oc=5",
-   "source": "Gadget Review",
-   "type": "news",
-   "published": "2026-12-08T19:31:30+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
-   "topics": [
-    "France"
+    "Ethena",
+    "Labs"
    ]
   },
   {
@@ -1011,17 +1811,6 @@
    ]
   },
   {
-   "title": "France\u2019s Lecornu bypasses vote on social security bill, faces no-confidence motions, Bloomberg reports",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93alROaEpCWEpYWXhfeWpRbnpsbXNrMC1zdmZtSHNCczFiQ0JtQ1BOMnVFRUJrM2xZNFFZSko0ejJoZHFnS2RRYWNYVHlCTGRfWWc?oc=5",
-   "source": "Digg",
-   "type": "news",
-   "published": "2026-12-08T19:10:12+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
-   "topics": [
-    "France"
-   ]
-  },
-  {
    "title": "ICE: Energy, data and tokenization lead growth; fixed-income and mortgage platforms offer further upside",
    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPRURwQW1YUFlLMjZ6ZEVKR1Bselo1TGNrQnRSbVc4UGg0RmpsNDkwLXNLZi1hQjl6VGdaamJEUVk4T2JodXdSNEUzZDFvMGtfZllpSHNaMDFiWEZWdmZaSGxVRVJfaTBoNjNxSjdWWHZXampDNk5LY08ybGttNjV0QW1QX2NJZGtLYm9vQUdiY0dyU3pSdEthSHdNWFBKeU0zUjZ6c3dhclBLUkhRVXU3VHZzWVpQaGNpTlNLZXEwcGY1aGVUZVdWZUN5VEFwUTRHak9tYjE1d2t4MXZvd1NOQl9iZExRaDVjNU94YVJULVJCbzBNQnVtOWxzSFItaE5DR281amYtWjBKS3VXdEg3ZkRLdUVRNjg?oc=5",
    "source": "TradingView",
@@ -1045,14 +1834,47 @@
    ]
   },
   {
-   "title": "SEC Broker-Dealer Crypto Custody Plan Draws About 250 Comment Letters, Safe Harbor in Focus",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83VkN0TjNzUDBkM0FWM2E3eGlnZTB4VEktNkVnRzR2ZENZYXpVZm1rS1Raei1VUzFSWk9MclZUamhYb1JEV1pCMGxVX3U4WU5RS2tkSDc5U0VRZGg0UlFhb0d1aVF0T3pzSDcwbThKTWt6aW1uYnc?oc=5",
-   "source": "BigGo Finance",
+   "title": "Chainalysis Acquires AI Startup Gen Labs to Monitor Agentic Payments",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdWFGaXBZWGVFOXgxODB3MW9neTlPY3ZJNFgtd29MaE9uTFE3VlZqenFnZ1puZjRTSEwySWUzVVFEeDJXaGYtcGdod1VwaVZHNUV6U0pId3ZxMVVJVzhrX1hsN2hTQ1M1cGtieW5aN3J1em9jVlVaTThMTVE5X0ZRWHQxUWIzaGZZSGhtaVRzT2xGYlJhenRfV2V1REpYVFFlZGg00gGoAUFVX3lxTFAwUWxGZ05oOFdRaW9FX1dSamNkc05CejNIN3kyTG01NGVGLUF2Sm5GWURUbDNZZ3VoWV9CUkJsQlRpTEdNMkVBQVRlS181aXFiRVdmSE14Mkd1eVprX0xkT1NUYmo5UjZJUFU5SThPaWNTbzZOMmZZQ2Q1T2wzSkVfeXo5WlVta0dWQkZqTURKQlBhbEpsNzVob3JwM184RFRZVmNkeUF3YQ?oc=5",
+   "source": "PaymentsJournal",
    "type": "news",
-   "published": "2026-12-08T18:55:00+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
+   "published": "2026-12-08T19:04:09+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
    "topics": [
-    "SEC"
+    "Labs"
+   ]
+  },
+  {
+   "title": "Is bitcoin dead, for real this time?",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYlU2VlhMeEVHSnRaOVRreWxYc0gtOGVYWllBV3dwVzI4MExFWGZYdngtb3NWclRnbXRSUDF4M0NVMWlIdHlKUjZwXzVaSlhxbXMxWWwxSkF1T0JiSXRtTVpILXZPbTc2MUNIQmRwZEdDUDQxYzMtLTBFZUFBUkEyM0hDVFFjRkdvYmNtanExbW9QYm1STmw1dQ?oc=5",
+   "source": "The Economist",
+   "type": "news",
+   "published": "2026-12-08T19:02:14+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Solana on track to \u2018smash\u2019 its post-quantum security deadlines, Anza CEO says",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
+   "source": "The Block",
+   "type": "news",
+   "published": "2026-12-08T18:56:21+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Quantum Security"
+   ]
+  },
+  {
+   "title": "AI Labs Have Reportedly Made a Breakthrough That Threatens Today\u2019s Encryption, Not Just Far-Off Quantum Standards",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZWEzaTNsVjdpdGZwNURVNXc0d2ljQ2sxXzZLblNRTm5xVUFMWG80YTlOVllFR004Y1BpUE9qRFlEcjNCcUpweWt1cFBJZWNnQ0NEZmFLRnN4blAwbExfTC1mc3lKa3BxWHNWdUJPc1Y5U2pSVDUtTTRjTk5yMmU1elM4Z1VqYnFUZnBfQmxXMWN5OVdTRlk2dQ?oc=5",
+   "source": "Futurism",
+   "type": "news",
+   "published": "2026-12-08T18:53:30+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Labs"
    ]
   },
   {
@@ -1079,41 +1901,6 @@
    ]
   },
   {
-   "title": "Ethena Price Slumps Even as U.S. Expansion and Tether Deal Land",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSzkzTUs3VDhiQzhZSERZdlNsQmU4OHE5d3F5UjEzM0dQMDRtWThpV0RmY1lEeGVWOG96ZzhRYnV5TGltS2R4Y1dRSzJXYUpJXzBySFVya0FiWEhQM2Rzek8xelJtVUl6SExkV1pYS3ljWUY4RmdoeWxoX2dqR0paaHVnRXFKU2tkc0V4aTZHYWpRTkxQ0gGaAUFVX3lxTE56NUZ0cUxvY3l2UGRLdGxsc3FoX1pCV2NSbE00dExtTkpLdWRsNUNHNF83QnRTUXlSckNxX2JreVpmVG1wZ1Qxc0J4d1dPOWJwY0lJYnVPSXhibDNvb3VEQ2hHSHI5T0p1eFZ1N0djSi1Kb2hqTlIybzlIZW5yeVE0dXBKSU1SX2tWSk5UUmJZMlhZcFoyZzhBdGc?oc=5",
-   "source": "Coinpedia",
-   "type": "news",
-   "published": "2026-12-08T18:40:34+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
-   "topics": [
-    "Stablecoin",
-    "Ethena"
-   ]
-  },
-  {
-   "title": "NYSE and Nasdaq Rivalry Shifts to a New Battleground: Tokenized Stocks",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbHM4ZGJ1LUNTYWVmTVBra3pxU2tnYTZUbU9VaHlFV2RPN1Nvc0p5RXF1RnJISEFFS0NoODg3YUFXeUFZb2lEbEZSV3EtbGcwQnE1SlYxVjBmTGRGZVRSZEtRN2pCREZTWXBfdlpTYTd6U2E5VHVaNGdmNHZRQnlpcU91QzAzbHRfalZ0MTY0VFlhUUoyZ2pyOFRBVXZnWlZnZHB3eTJHS05USFdEUEUxdUZ5NA?oc=5",
-   "source": "WSJ",
-   "type": "news",
-   "published": "2026-12-08T18:28:02+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
-   "topics": [
-    "RWA",
-    "NYSE"
-   ]
-  },
-  {
-   "title": "Bitcoin Payments and the First-Purchase Hurdle",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zR05kSDc2OGk4ZGtLOVF2OFdjb0FLendsa1laNWFtV2NTYmhuSjBSdWtKdExhNFRRWXJxeWdIa2tCVmJ6RFJZWVdHQ1hicXVpR2ppY2x2X1gzcDNQemRuc3NjTVJWenJUTVN1QU5QcFk3QlU?oc=5",
-   "source": "Securities.io",
-   "type": "news",
-   "published": "2026-12-08T18:15:19+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
    "title": "ICE Is Adding USDC as Futures Margin. Where Does That Leave Ripple\u2019s RLUSD?",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNM0ZPODBRY1A2WFhGcnc1UFc1SFZLZ2F5MG5BSGpqZ0pzSWFGWFRIYmtlT2V4UzhjVXZqaTN3d0ZZdUY3cWQ2eFB5SUlYYkViWUJkRVNOSXA4c0dRa0gxNDhMRmxab215cHRKWFZXeWEwUEdEU0hLOHRwX2Z3bGs2MndSSklPYWZTNmduaU9EeW9Wb3pfUC0zUkEwOXlnbXR6blh6MGZXcXdISkJycklPSERQa0ZfQXlLT1dfa2tCbjZVLVhoSXp3Z2FzRQ?oc=5",
    "source": "24/7 Wall St.",
@@ -1123,17 +1910,6 @@
    "topics": [
     "Stablecoin",
     "ICE"
-   ]
-  },
-  {
-   "title": "DeFi total value locked falls 17.2% to $56.3 billion in six days",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaVZpeTloOVZBc01GWmd4b2xSZXVMa2VlS25sVXEzYnNRdjRkV09YNjR6ZHpGdGlNbFlQZ1BpTmo3Qlo3NjVFZkdhUjR6OG9sOUgtN1l1WldibmE5UHNxRTZMSzRRMHJfdnhTMWo2MndQMFE3S3p0WVdLd3pRYzJQMHVUekVLeWJOM09ZeWtDeU5UMW8?oc=5",
-   "source": "PrimeXBT",
-   "type": "news",
-   "published": "2026-12-08T18:01:54+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
-   "topics": [
-    "DEFI"
    ]
   },
   {
@@ -1168,19 +1944,6 @@
    "topics": [
     "Ethereum",
     "Bitcoin"
-   ]
-  },
-  {
-   "title": "Tether Plans Strategic Investment in Ethena Labs to Boost DeFi Liquidity",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZnU0UFd3Tmg4ZTlIN0pnN3puU0pPXzNmTVNGajdzelJtbkRqR2ZzSWxfQmpzSnJuLWpvVlpPenRKQTdrNUtCTnNBVFdfTnhtNGs4aW9TRjdCeXRISXZhNE40N1NVZUpCeU9SYWtjdGtmOWlJWDhrMEZaNnpKelZORGJDdFBaaE1JSEQ1OUlrV0F1cmVucVUxWk5R?oc=5",
-   "source": "CoinGape",
-   "type": "news",
-   "published": "2026-12-08T17:36:29+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
-   "topics": [
-    "Stablecoin",
-    "DEFI",
-    "Ethena"
    ]
   },
   {
@@ -1219,7 +1982,7 @@
   {
    "title": "SEC Proposes Tweaks for Brokers to Custody More Cryptoassets",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRnYyNUJJSW9iNU52RklDV0VINF83eWNyZFY5cng4eVJvbURuLWRJNkNqcDVnTkVwaTlYQi1MZzR0VVpCdHZjUmVPRmk1U2R6NzFQQm12QWZNRzhjRDVGcy1rSUJiTkp0QVY4eEVGLWZnUldCYmdmQjR0dDRCN055aDdTV2tjUUtRbkRlY21mQU01VUt5TjlMWUZFcGZXSWpXVjNTVEhtU19MZmcyVU9Ldw?oc=5",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "type": "news",
    "published": "2026-12-08T17:05:35+00:00",
    "first_seen": "2026-12-09T07:13:00.299205+00:00",
@@ -1236,17 +1999,6 @@
    "first_seen": "2026-12-09T07:13:00.299205+00:00",
    "topics": [
     "Bitcoin"
-   ]
-  },
-  {
-   "title": "NYSE owner wants a dollar that works when banks don't",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZVdWVGdURElSVzhZc0lXdzYtM1gwSTN2Mkp5QXpfUHJaY1lueXY1dUk1XzNpX0NBVk0wa2tJcnhpaGZ6b0I2MTdKOE5jeUpPN2dmZy1UOUh5YXpPTy1NcW1PZkdSWHdfQW1zS3FYV2lfNzdIY05lOWh4dFAxbGdHblNiVmQ0dUtaMm14RFRHYXYzcV9RVk9ESw?oc=5",
-   "source": "TheStreet",
-   "type": "news",
-   "published": "2026-12-08T17:00:00+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
-   "topics": [
-    "NYSE"
    ]
   },
   {
@@ -1270,6 +2022,17 @@
    "first_seen": "2026-12-09T07:13:00.299205+00:00",
    "topics": [
     "SEC"
+   ]
+  },
+  {
+   "title": "Bitcoin steadies above near-3-year low, but worries over AI risks persist",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5",
+   "source": "Reuters",
+   "type": "news",
+   "published": "2026-12-08T16:45:50+00:00",
+   "first_seen": "2026-12-07T07:14:05.317119+00:00",
+   "topics": [
+    "Bitcoin"
    ]
   },
   {
@@ -1352,17 +2115,6 @@
    ]
   },
   {
-   "title": "NCUA Moves To Establish Vetting System For Stablecoin Issuer Officials",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObG54Rk4xR0dqdjJnRk5DYzNJUDlHRzMwR3VsVHRUNW9GRGtuaC02bld4Z3ZVRzJvXzRIVzBKNnlHd3BMYlpyRDRjNzJFR3Z0VjZRbDFZVDlRQU9qLTkySjVncElJSE56STNKN3FsT2hmWmx1MnhSSTFWT0RoelZCSkpzWTlrdWRDQXh6LWxua1RFTHRqWXBJdzZpX1JfdmRLMU12RnRFNllLQjA?oc=5",
-   "source": "CUToday",
-   "type": "news",
-   "published": "2026-12-08T16:16:30+00:00",
-   "first_seen": "2026-12-08T17:00:05.532973+00:00",
-   "topics": [
-    "Stablecoin"
-   ]
-  },
-  {
    "title": "US SEC proposes changes to broker-dealer rules for crypto assets",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUnNGUWpLU0ZYOXFfVkE4V245Z3NSUDhTTVMtUzd3ZzE3ZC1ZbXNUcW43eEhaVEdBYXBsLURTSERwdlFINHhydXBmRERqWHk5Rks5MEdUYUg1alQyeHdxQmQxTzlyZm9mQ3RiSGpGdTFYN1N4a3c4S1kweEw2ckVVOWdtMU9RWGVKZjl1N3UwYkV3UktwZlVmS1BfcXZVRnM2LTEtQWtzMW9QejN5RUZv?oc=5",
    "source": "Reuters",
@@ -1385,18 +2137,6 @@
     "RWA",
     "DEFI",
     "Ethena"
-   ]
-  },
-  {
-   "title": "SEC Proposes 2% Capital Haircut for Compliant Payment Stablecoins",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeHNrcnRJOUZ6ajU1ZEtsZHFjekUyRk4tRXV0YXBrSnhFMFVwMDhVUUdtSUVJWkNvYi1UVmpZSWQzWTlkeEhEeFZHMFNSLUFNWElZRWlHcWlVbkdXTlNGZUw2enhVZXJqOVdzV3RNZGg3emY0SXQ2dGNWRVAxU3dEaW80d2Rpa25qdTJiNHlRZkRkYzJYd1E?oc=5",
-   "source": "Securities.io",
-   "type": "news",
-   "published": "2026-12-08T15:48:02+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
-   "topics": [
-    "Stablecoin",
-    "SEC"
    ]
   },
   {
@@ -1468,19 +2208,6 @@
    ]
   },
   {
-   "title": "NYSE Parent ICE Will Accept Circle's USDC as Collateral",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00aTdFSk9yVjFWdGRGa0JKX1Z5NG5pWEcyZ00yYml2VEYtNXp3RENYTGdKQnBpS19RQzhjbi02Q3l4c0RnMFUwbDh0cVRoRWhsSWw2SjM1Mk1sUjlCcFVSa0lPZi1jbFpKNzh2ZjlR?oc=5",
-   "source": "Altcoin Buzz",
-   "type": "news",
-   "published": "2026-12-08T15:29:09+00:00",
-   "first_seen": "2026-12-08T17:00:05.532973+00:00",
-   "topics": [
-    "Stablecoin",
-    "ICE",
-    "NYSE"
-   ]
-  },
-  {
    "title": "Stablecoin Card Funding: BlindPay Links Visa and Mastercard",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORk4yMnZQUnpzYUJ2V1NQeFFlVjhTcEZuTzRPMTNHWVgyVDNWeGRrMnpaaVo4TUVVYkRsWEZLU1YzYW1mYzVpa0UwR0FremdNaTY5VHlRSWc4T2Y3c2xDbWo2ZVB4Zm5SUktDQkxvMVBtUG1YcDZicjFSbzhGREJtT0x6VFViNVRLRmJYcGEtUEhzdFFlRm5IaFozWVU?oc=5",
    "source": "FinanceX Magazine",
@@ -1489,18 +2216,6 @@
    "first_seen": "2026-12-09T07:13:00.299205+00:00",
    "topics": [
     "Stablecoin"
-   ]
-  },
-  {
-   "title": "Tether Announced an Investment in Ethena Labs: The ENA Token Rose by 8%",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWVFFR0wxWUVNRmM0S1B2ODRqRGZtZHdiaHZjVlJERFNxai1hNWUyUmVnM0Vjdl9UaDNnZDMzMjgyWVBsb0dNUjNWNmFzM1pjdDRVd2Q2NnpuMlNWU0otTEkwYkZabk12V2tTemw0X1BOeTY2T1VDMzJiMHhtUWt3b1BDMlphVnpwTWY5SmVTOFNRUVdUeWN0WWx0VQ?oc=5",
-   "source": "Incrypted",
-   "type": "news",
-   "published": "2026-12-08T15:13:09+00:00",
-   "first_seen": "2026-12-08T17:00:05.532973+00:00",
-   "topics": [
-    "Stablecoin",
-    "Ethena"
    ]
   },
   {
@@ -1527,17 +2242,6 @@
    ]
   },
   {
-   "title": "France rams social security bill through parliament as Le Pen's R",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ0xKY3ZKUlVxZVJfNGw4NFAyZWYwMEFZSnREWW1GN1gzb2R1NHpWWlUzcF9oMVVGMHRnOElIdWNhQ0J5MEVPLWJoOWJ6N0VQVTRLQmNTelhaRDhEVEQ5Q2c5QUxFZmtLQmNrbG9JV2VEVWNkelFPYnhHZE5WU3hlWnE4c1N5aUQtdXItaHJDZzZPZTBJSE90d1doQlhwVjQ?oc=5",
-   "source": "Global Banking & Finance Review",
-   "type": "news",
-   "published": "2026-12-08T15:01:39+00:00",
-   "first_seen": "2026-12-08T12:00:37.453091+00:00",
-   "topics": [
-    "France"
-   ]
-  },
-  {
    "title": "Ethena: Tether partnership aims to expand onchain lending for USD\u20ae and USA\u20ae - 08 Dec 2026",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOUtUUlc3Z3IwUVowZkVlVG5BVTlGMkhxbmVhR0NZa2pCaDU5UlhlRG1QeEx2bk0tNExxeENOMjE4dkptVzA1b0ktbHhpN2R1Nmk4bHctRFBCaDVHcjJSWHdrTVBpMVpTbzNXczd4SHByTlhnN3NKSnpqUkdsV2Y3elRod1Jzdk9aWks3ZzZjT2c1UVoyWDBKSzhxWk5fbkZMcmhXUFlQSFhIRzhjSHBQM3dCWTlnSnYwV3NCUTBOamdCWmZWNzBZWTdjYVpDRnk0anR0Zm5PU3dYZzFCX2VQQlV3?oc=5",
    "source": "TradingView",
@@ -1546,20 +2250,6 @@
    "first_seen": "2026-12-09T07:13:00.299205+00:00",
    "topics": [
     "Stablecoin",
-    "Ethena"
-   ]
-  },
-  {
-   "title": "Tether leverages Ethena to turn tokenized gold XAU\u20ae into the yield-generating infrastructure of DeFi",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM09lYWtleEphSDJiOUVtQTlkTDNfd3ZSd0JVanVGSU1sTV9SYVdiYm9iZE9OUzBwMUpHd2Q0QXpfN1pncURCM0M2VU9kRFVJY1FZTV9JS2pZWmQ2ZTZ0MzI2Z0pTQzJCcDBnZ1ZNa2tTajBiYXlaeUFDeUJLaGM1Z3g4M3B0a0kzQV92QVZyWDR0R1prR01lNVlEdFFtNVY5bFk4MnpnVGdmc3M1?oc=5",
-   "source": "\u6df1\u6f6eTechFlow",
-   "type": "news",
-   "published": "2026-12-08T14:59:04+00:00",
-   "first_seen": "2026-12-08T17:00:05.532973+00:00",
-   "topics": [
-    "Stablecoin",
-    "RWA",
-    "DEFI",
     "Ethena"
    ]
   },
@@ -1624,31 +2314,6 @@
    ]
   },
   {
-   "title": "Reputation and Trust Analytics study: Decathlon has France's best reputation - Tesla's reputation on the rise across Western Europe",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZzk5ZlIydTkyYTM3dE50dEJyYl90WW8wRVU2VmIwZjNxZmw4Z0J4c3U3bExsOUhOOEVyQ0E1bmRKNG0yOWZPNVRsYUtDdGE2SXhXbXFOdklEOUlmeDB1V25qYi1WU3U1V2h0eG5pU3VHZnpJSXRET2d4NU81blZGR3NyRllub1EwVEFCTXV3bTV3NjZacXc?oc=5",
-   "source": "Yahoo Finance UK",
-   "type": "news",
-   "published": "2026-12-08T14:42:00+00:00",
-   "first_seen": "2026-12-08T17:00:05.532973+00:00",
-   "topics": [
-    "France"
-   ]
-  },
-  {
-   "title": "Tether Invests in Ethena Labs, Pushing USDT and Tokenized Gold Into the Heart of DeFi",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWSFBXdVBYYkYxNkJmRlZ4TlFOUWdIbjdJMDBwV1F5SGM3ZGlhTjZxQjhKTXdNRk9fa0tqNkNBUFBVbUwzMDFON1BzWnhhX1BSWHVYNmZHcHk4aVpsTU9yc0VhTm1Ncl9kLWFFNDhzYk9kLXpXbHc?oc=5",
-   "source": "BigGo Finance",
-   "type": "news",
-   "published": "2026-12-08T14:35:00+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
-   "topics": [
-    "Stablecoin",
-    "RWA",
-    "DEFI",
-    "Ethena"
-   ]
-  },
-  {
    "title": "ICE Moves to Allow USDC Collateral: Terms Signal Confidence",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSUtZYVFuMm5HMHhXeklldmNsV05xWDk0ZExvMlJUZGpMcUdxZWR0eTFsYWdYcnRYWVc3YlhBLUZoXzUxdGhhRzdsRXBkdlVGY2Eyc3Z2bG9tTUJVWXNTM2piWktCUVhOVW05Znd6Tm5MVTJIUl9zdUx6LXFnSjRBb3RkMA?oc=5",
    "source": "DailyCoin",
@@ -1663,13 +2328,14 @@
   {
    "title": "Tether plans investment in Ethena Labs to expand USDT and USAT adoption",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOFJ0SHFoemp6Z09rWmYyV1hPUnBjRFByVmlLSmFib0ZGZEkyalQzUERaSmZ0RElUTTJMWXk1WjhmWlFWRUkwdUtxVFNKd0I1Y0lPYzVIME1mWlVtMUJlTFlGelNFY1pDdWtuWGs4el9aUDJZN3ItX09zZlREbXdzOEx5MHJTRzEwbTRlRFlTTzBDRGJ1b2dN?oc=5",
-   "source": "Crypto.news",
+   "source": "Crypto News",
    "type": "news",
    "published": "2026-12-08T14:29:35+00:00",
    "first_seen": "2026-12-08T17:00:05.532973+00:00",
    "topics": [
     "Stablecoin",
-    "Ethena"
+    "Ethena",
+    "Labs"
    ]
   },
   {
@@ -1681,18 +2347,6 @@
    "first_seen": "2026-12-08T17:00:05.532973+00:00",
    "topics": [
     "Qivalis"
-   ]
-  },
-  {
-   "title": "Bitcoin bounces after a sharp selloff as stablecoin share pulls back",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa1FucUk4SVBFWGhYaVlpUFlmTUtUSEJmOWdZY2hqb2hyN2tkVGxzcEVRRjZ3ZWdvYnZJMDlXa2tLSlJuNzJfczlrcGEyaXdJUGdTZ2JLNDVBZndfemZaci1mUm1ibzhGQlpZTlRNOFlvLWE4RHZrLVhiWU5XVW9PY0NyaFlsanpFZWoyejZ5YUdGbnF2NkRCTEpGalRlSHFfVTkyTUhOTQ?oc=5",
-   "source": "Kitco",
-   "type": "news",
-   "published": "2026-12-08T14:23:17+00:00",
-   "first_seen": "2026-12-08T17:00:05.532973+00:00",
-   "topics": [
-    "Stablecoin",
-    "Bitcoin"
    ]
   },
   {
@@ -1732,18 +2386,6 @@
    ]
   },
   {
-   "title": "How Bitcoin\u2019s \u2018Crisis of Confidence\u2019 Could Become ETH\u2019s \u2018Huge Opportunity\u2019",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcncyVjBZVlltLUFHcjhtcWZ6ZE04Zm9rUnQtaXppemVzVzZicUFYT0g3T1Uzc0Z1Y3lfeWtsVEZ1OEgwb0VNbHZ3V1FYajAxSnFaWlFSLXpyRG9MVjVGYnpkR0hsVzI4dU4zaHU4ZTdzVzV3T0xvZDJ3VExLV093Z19sT3ItcU5TQnAwTExyUTlSV1lpQXFxV2ZfbmZDNG9FYzl5bXY1QV9rWFF0bkgyeDl4TlFIUFMtN1o1b3A5SlBwN3hFN3JYUkVn?oc=5",
-   "source": "Benzinga",
-   "type": "news",
-   "published": "2026-12-08T14:15:09+00:00",
-   "first_seen": "2026-12-08T17:00:05.532973+00:00",
-   "topics": [
-    "Ethereum",
-    "Bitcoin"
-   ]
-  },
-  {
    "title": "Tether plans Ethena Labs investment to bring USDT, USAT and tokenized gold deeper into DeFi",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTVhwSnRaaG5TR2JyY3pyQVZCMDA2dmc2UngtTkFPVXpNc0swWUFsMjNmYktabFBwdDJvMmN1OFd6OHJmSk5UWWFKeGZYRXdDMFZNbkJZZElyclUtS3YtUTdKcE5lR2psYWlOVGUxcVRIWV9oMWpndkN4MXhuekwyS3pva1c3ZzZTRnVHTlBNV1ItQ0tFODBLYUxiaU9FYkJnSjhvNXp3RkFoNGs?oc=5",
    "source": "PrimeXBT",
@@ -1754,19 +2396,8 @@
     "Stablecoin",
     "RWA",
     "DEFI",
-    "Ethena"
-   ]
-  },
-  {
-   "title": "Tether Could Overtake Ethereum by Market Cap in Crypto Risk-Off Signal",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU050NXBCT2d4ajc4X2xaVTBpNDhoZE5NVWZGbXlXV1JSYklpVW8xTUVOUmFyS3pLZGduaWduU2dSNUhsS3NZQUdDMFp6dnF3OXI2MS0tRXdKSlRNNjdEd3pQYXgyWXVPTkZpajh1T2o4UXVEdlZxbjVUVzZ0Y1A1VF9HbUlSQnhqYWJpSTZTWlFWVko2OXZRRURfUDY1ekZHMGRvdA?oc=5",
-   "source": "Yahoo Finance",
-   "type": "news",
-   "published": "2026-12-08T14:02:16+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
-   "topics": [
-    "Stablecoin",
-    "Ethereum"
+    "Ethena",
+    "Labs"
    ]
   },
   {
@@ -1829,14 +2460,14 @@
    ]
   },
   {
-   "title": "Current price of Ethereum for December 8, 2026",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtQUFmTUY1dkhiQ3Y3Q0ZWVExtckxETF9vLTVKVEYwaTNxdlAtX280N0lQdVRJZnNCUGo2YlhTR2dwZ0NUY2tLQlhWVXMxYUtQZlJpWmxDWHdSeGt4WFBwc09KM2VpVGRi?oc=5",
-   "source": "Fortune",
+   "title": "Zcash poll sees near-unanimous support for quantum security measures",
+   "url": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
    "type": "news",
-   "published": "2026-12-08T13:45:00+00:00",
-   "first_seen": "2026-12-08T17:00:05.532973+00:00",
+   "published": "2026-12-08T13:43:40+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
    "topics": [
-    "Ethereum"
+    "Quantum Security"
    ]
   },
   {
@@ -1909,7 +2540,8 @@
    "topics": [
     "Stablecoin",
     "DEFI",
-    "Ethena"
+    "Ethena",
+    "Labs"
    ]
   },
   {
@@ -1933,7 +2565,8 @@
    "topics": [
     "Stablecoin",
     "DEFI",
-    "Ethena"
+    "Ethena",
+    "Labs"
    ]
   },
   {
@@ -1945,17 +2578,6 @@
    "first_seen": "2026-12-08T17:00:05.532973+00:00",
    "topics": [
     "Bitcoin"
-   ]
-  },
-  {
-   "title": "Has China overtaken France and Italy to become world's third-largest gold holder?",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWjhmaXpyN0l6cTlRbTc3Smh2U1FiNFBfYjNwR3Q4WnFHUnBiOS1UNTVBZFlKMDhmSXZDcGZNZjgwYTY0UDVRSHpOQVhYUTV6YzBFMF95QzFIYWptRzJXTmRoenZLaWhvNFBGUUVHSWhyT3QybFdGQ3QzeFYydjdhM2NMRjBzVFZFZUtsNg?oc=5",
-   "source": "Yahoo Finance UK",
-   "type": "news",
-   "published": "2026-12-08T13:17:31+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
-   "topics": [
-    "France"
    ]
   },
   {
@@ -1981,17 +2603,6 @@
     "Stablecoin",
     "Ethereum",
     "Qivalis"
-   ]
-  },
-  {
-   "title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
-   "url": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
-   "source": "The Block",
-   "type": "news",
-   "published": "2026-12-08T13:10:21+00:00",
-   "first_seen": "2026-12-08T17:00:05.532973+00:00",
-   "topics": [
-    "Bitcoin"
    ]
   },
   {
@@ -2030,6 +2641,17 @@
    ]
   },
   {
+   "title": "Vanta Secures Incubation Investment from YZi Labs, Extends Perpetual Futures Reach to Stocks and Commodities",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GcVhxazUxeWZyRGQ1QzdUZElrdjc1aWdWUVljclpZU196X0R4a2RMQ05RMUl5dTl5bGIxb2h4RmVpeXNlTkpTeTdOeFhMZmJKRjlXUldnMDV4OFFmSk9xcm41TnBWdHJXbW9PcklXc211SlZFZ1E?oc=5",
+   "source": "BigGo Finance",
+   "type": "news",
+   "published": "2026-12-08T12:55:00+00:00",
+   "first_seen": "2026-12-09T12:02:30.115783+00:00",
+   "topics": [
+    "Labs"
+   ]
+  },
+  {
    "title": "European bank-backed Qivalis begins phased rollout of euro stablecoin on Ethereum",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45VXFfdlhGWnBubjFTZWVVekJsbzUzNGZuMXVzNjhHNlZ5MVl3THRsd2VNbWVvVi1Pa1ZWLWFwMUN0YzBLQUd6cFNGaGxLSlYxV1pOd0FNQUlfb05BZHBIUy03eThCbjdJalhXRUs3NGVWRVRsNlNndXhvT2VMdEk?oc=5",
    "source": "Crypto Briefing",
@@ -2053,6 +2675,19 @@
     "Stablecoin",
     "Ethereum",
     "Qivalis"
+   ]
+  },
+  {
+   "title": "Bitcoin, ETH Face Fresh Security Fears After AI Labs Find 'Serious' Crypto Flaw",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeVFHcnRMdWVfTGhWZ01ZLXo0RWVYbWJ3RFJIUTU0R0hlNDBUQ0JMM19KbFBwVlR1WFJoelFwY1NGWG5OSlRVdkpfN25IMWFjWHNUV211VURiMkdJdFB4dkV5cko3SWQ3M0UzN1Vja2JlM3VCR3prblpXS09DbXpYTHgyLTA0ZVhZTWx0NkEwcmpTbU9fN19JT095YW52YlNuOEFsME5SMXI3Ynh0QUVKajdRb0RCVnViWHNCTXZQVDBFWFNYbjMzdDUydFVXUzJGNndqVQ?oc=5",
+   "source": "Benzinga",
+   "type": "news",
+   "published": "2026-12-08T12:45:05+00:00",
+   "first_seen": "2026-12-08T17:00:05.532973+00:00",
+   "topics": [
+    "Ethereum",
+    "Bitcoin",
+    "Labs"
    ]
   },
   {
@@ -2080,6 +2715,17 @@
    ]
   },
   {
+   "title": "Bitcoin Whales Fail to Buy the Dip Despite $47K Price Drop: Is the Market Bottom In?",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZHZSdTVreXVOSzNTeDdNSnIzX0o4eTB4YTFVcm9FdnRDMk9PZzBiUnZkaWFmUVVqVFMzQm1EUlBXTi15TERQNVhvREFhdHdHZ2UxN3VjZWxuYkRld1cySUdBSnRaLTMtZzhBRTJCaG9jOEJTX2NENzl1RUppS2gzalJmOC1VcUJuYlhkSkV2azFXcGtwMDJacXhyRjZLdVBDYzJhZ1NSUjdBMTlTZVVFb0lzNFcwamEtZUpj?oc=5",
+   "source": "CryptoRank",
+   "type": "news",
+   "published": "2026-12-08T12:21:41+00:00",
+   "first_seen": "2026-12-08T17:00:05.532973+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
    "title": "Senate Clears Path for Four SEC and CFTC Nominees as Crypto Rules Await New Votes",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWkFsMzE0UWNVclRZU3pVckNVUXE0Y24zODlYTmtMNEVkeExDNFRJc1drM2RNRHM2cUpxdlQ4b1BfSVBPSVlSc1h2YVVlMlF2VEhXc2U5bG1BWFh6ejRTY3YyQ2dQdUViNU5iT0NGOGpWN3c2Q0x5VXk4bE9UU2JfNlZMX1FBaEhFbmR6TW1VTC10a01zNms1Y1dyaEs0STlmb3dYZUZkTUg1S19KZEtsSTdOTkd0VEU1X2QwTGNKUWhMTTQ5d3c?oc=5",
    "source": "Disruption Banking",
@@ -2090,314 +2736,39 @@
     "SEC",
     "CFTC"
    ]
-  },
-  {
-   "title": "NYSE Owner ICE Turns to Crypto as Wall Street Goes 23/5",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQTd4QVhTdmZBeGd6eFV5Y3lMeFFrbjV2YWpJel9vZC12OEZQMDc1MXI0Q1RocWdqUG5MU01CVXd0dlFQU0dGZEZuaFBiTVdDYzB2RV9sOElEdVZmS1hkcHNYNXlCUElwZWowaldIVndLWC1vTHczb0dZRGF4emhWV1ZVOHJWeWczQXJiS1FuMA?oc=5",
-   "source": "Yahoo Finance",
-   "type": "news",
-   "published": "2026-12-08T12:02:14+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
-   "topics": [
-    "ICE",
-    "NYSE"
-   ]
-  },
-  {
-   "title": "ICE Futures US will let brokers accept USDC as margin for crypto futures starting Dec. 21",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kWldfaUZHQURiZllrdGtpOGhtd05INnJLb05qQnZTMG9qRmN3TEJfZ09YaElGVGFRSzNGNDEwWXpkazBKZERpSUc0ZjZKNDR2TUFsNy1hdHNwR2o5OUF4ZmNNWkQ4aEQ3czhTcUxaSTNCdlZNSFVCeQ?oc=5",
-   "source": "Crypto Briefing",
-   "type": "news",
-   "published": "2026-12-08T11:53:34+00:00",
-   "first_seen": "2026-12-08T12:00:37.453091+00:00",
-   "topics": [
-    "Stablecoin",
-    "ICE"
-   ]
-  },
-  {
-   "title": "ADI Foundation and KAIO partner to bring regulated real-world asset products to ADI Chain",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRjFyLXlrd2ZxdG53Q1ZucG81bkY5bkVVcmRQLUVSQ2RnN3V0TFpUWDVYMHRxNjZMVnZZckxMQ0otRkh0MmI3MTk0ak1FRFBOcENhck0xaHYxeXRuYV9IR0VaVWxrekIwUDZvaUpOWTc1X3lQVkRiWWk1ckpVUDhGY2ZXY2V2V0RWcDVRNC1TZDN6M3AwY3FabFBzVUM1OTlIQ3JhOUMyWkgxVjRNalV4aUdJOWwzaTFHakkzN25nd2xxaDdURnZPRldXbExTcXhQa0ZNeWx2dzdKQnNoUmhfdWJxdmRXZw?oc=5",
-   "source": "Zawya",
-   "type": "news",
-   "published": "2026-12-08T11:47:00+00:00",
-   "first_seen": "2026-12-08T12:00:37.453091+00:00",
-   "topics": [
-    "RWA"
-   ]
-  },
-  {
-   "title": "Crypto Futures Traders on ICE Will Be Able to Post USDC From Dec. 21",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWTlHUGJwTHNuZllkeHVpUERtTm1tU3pHalc2Unc3SlhxM0Fwd01HbHBja21wbmtQeU5qeWxfblNwUmxoRVRPelI0U1NmTll1OXB1ek1mVkdTSnpYazVZYVczMlRXdGJpc2RMWGczVTVxZDBGekphLW9yZThmcjNaeVFobllQSVJacmNkUXFyYkFWRXdpbEFvQmxVaDI?oc=5",
-   "source": "Yahoo Finance",
-   "type": "news",
-   "published": "2026-12-08T11:45:58+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
-   "topics": [
-    "Stablecoin",
-    "ICE"
-   ]
-  },
-  {
-   "title": "WuBlockchain November VC Monthly Report: Deal Count and Amount Both Fell Sharply, Amount Less Than a Quarter of October; Capital Still Flows to Stablecoins and RWA",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBNDctbG1oWDhpb1poOE82V2FES29KRDZ0QmswTXlFbVUzNXNOc0ktanowNWYwdGZNc0tSdVA1WUVvbS1TVS1sZndJZDZaZTRBcjJ3bmdjY2VJWDdQMnZvdzdVaWdnVmkzSU9CcHZBdzQ?oc=5",
-   "source": "Substack",
-   "type": "news",
-   "published": "2026-12-08T11:42:27+00:00",
-   "first_seen": "2026-12-08T12:00:37.453091+00:00",
-   "topics": [
-    "Stablecoin",
-    "RWA"
-   ]
-  },
-  {
-   "title": "OpenEden Bridges TradFi and DeFi Through Compliance-First Tokenization of Real-World Assets",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdzZ1UDVSbENEQ2taa3FHTFZGd1k3RlZaaHNHSlNDV1RJNlRjSllUcTFtVFB4VDJZdWlyLUFyQVd4NmhwMWt4QVFXczV4N1FvMzVCTGFrakRxNzZXNEt4eHREV0VTMnpVU082R1NpUW5adnVIaUkzZk1zaENDZ3lldFRaMDB3UG5HUHZB?oc=5",
-   "source": "OneBullEx",
-   "type": "news",
-   "published": "2026-12-08T11:41:31+00:00",
-   "first_seen": "2026-12-08T17:00:05.532973+00:00",
-   "topics": [
-    "RWA",
-    "DEFI"
-   ]
-  },
-  {
-   "title": "OpenEden Bridges Traditional Finance and DeFi Through Tokenized Real-World Assets",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSnVqVXZlZTVGR3k5ckN5cFRiYktQcllDd1BOUXlhSllyM1FSa0pfT2otNHc1RE5KblJTZUcwQmJKMTUzM05ESThVdEVjRDJNQWlEZDZ6WTBBSFNmSThidXpqSG5ra1ZudVdrYTVCT2RGdExVY2JpM2pNdnhPYzRtMGI1SFpKUFhfM3FONzBmY2FGRG9VMVBmSXBNcW16ZXg0aklMWmRR?oc=5",
-   "source": "OneBullEx",
-   "type": "news",
-   "published": "2026-12-08T11:41:29+00:00",
-   "first_seen": "2026-12-08T17:00:05.532973+00:00",
-   "topics": [
-    "RWA",
-    "DEFI"
-   ]
-  },
-  {
-   "title": "Privacy Coins Quietly Outperform as Quantum Fears Rattle Bitcoin and Ethereum",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdENUOE53RmVsWTNJek0tc25MazJwTGxBU0ZwQllLUGpYbHhoTmRvNVAtd2NUYm9UUzFKOWFMTC0wczNPd2tBdG5zbEcyR0FaS1QyNmxpMTJ4cmlOaTcxdVdiMEoydGtCbmlQczR1YTRKellqZ2NCb1lZLWVqa3BJRHo4cWlDck9LTkFESjJBZ2JxdmpGTWhHTS1YZVVPLW01OHdLeGhKN2NyLV94eE41MlpiUlg1dw?oc=5",
-   "source": "CryptoRank",
-   "type": "news",
-   "published": "2026-12-08T11:36:07+00:00",
-   "first_seen": "2026-12-08T12:00:37.453091+00:00",
-   "topics": [
-    "Ethereum",
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Tothemoon to showcase crypto payments and platform at ICE Barcelona 2027",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMWRJSWtVLUlnRU9jOW0zd0Z2MnBLRGt6SUU2b29SLWhodC0wN0tYN20zdDN4TFhLRDRtMEVoQ3c5OGxYVE5Ubjd0Y1F6RnZXSXZCSmMzWVlnRzVvaHdITm5mdnhQbW9FOW1RdExOZnhQd1VIa21reGl1RWYyemQ2VmUxRkxsWmRSRWVrcg?oc=5",
-   "source": "Traders Union",
-   "type": "news",
-   "published": "2026-12-08T11:12:26+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
-   "topics": [
-    "ICE"
-   ]
-  },
-  {
-   "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
-   "url": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
-   "source": "Decrypt",
-   "type": "news",
-   "published": "2026-12-08T10:52:16+00:00",
-   "first_seen": "2026-12-08T12:00:37.453091+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
-   "url": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
-   "source": "The Block",
-   "type": "news",
-   "published": "2026-12-08T10:31:52+00:00",
-   "first_seen": "2026-12-08T12:00:37.453091+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Encryption fears: Is bitcoin facing an existential threat?",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMnd0RUFzY0c4Q2kxWV91Y3d5dDBCQU9MeUMtMEIzRVpfZk1vRzR0Z1FqRzN5b0V0NklTSjU5ZGJqdmZpMVJlbHdlNFN1aXVRUjJ2eHJFaHZCTWRmd29oOHRzZi1PRzhWM2RGbnhoMl9XdmRWeElqOHNDYVRTS25YMnZhOU5tSWQ3dHQxQmNUdVNIVHZDSFg4VVlJZzhmQmRMdHRhZ1dR?oc=5",
-   "source": "France 24",
-   "type": "news",
-   "published": "2026-12-08T10:09:20+00:00",
-   "first_seen": "2026-12-08T12:00:37.453091+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Defi Yield Protocol Price, DYP to USD, Research, News & Fundraising | Blockworks Intel",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CS1lsVkhrd2N6cExkVDRhakcwM1dfT2xaRG5OdGFIbENnenBPRi1VR3V4SHcxWXg2b1lmSGFDbnNFZGN0YWRkMklFY2xVUVU5emdHdlJoQ2wyLVRLOVJfaEgzQmtQUQ?oc=5",
-   "source": "Blockworks",
-   "type": "news",
-   "published": "2026-12-08T10:04:25+00:00",
-   "first_seen": "2026-12-08T17:00:05.532973+00:00",
-   "topics": [
-    "DEFI"
-   ]
-  },
-  {
-   "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
-   "url": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "type": "news",
-   "published": "2026-12-08T10:03:06+00:00",
-   "first_seen": "2026-12-08T12:00:37.453091+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "On-chain capital markets in 2026: Tokenised real-world assets gain ground",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSGcwOV9FeGJsVkw0X19OYjMtclpLRG4xNDJTTmlfcTBaSHY1cl94dmZmbm1rZVhaUUJkY3dFRW1OMGw5V05Ib3JLak4wZDFaMFlaZ185bmZpUDY5MnU4N2VBdVdsdDAwc3A4b3hjVndwdGZyQ3NvT2Q3MndLQ1dydS1QZmp5bVotVWFEQ2dFdXoxQUpjdUwyV0pfWVRJMXVvQmgzS1FBcnRQX2dta3dMVWJYLURnWmtjVDREMkd2R3Frb3pVMTM4b3Y5bHFrNTg?oc=5",
-   "source": "www.tmgm.com",
-   "type": "news",
-   "published": "2026-12-08T09:53:34+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
-   "topics": [
-    "RWA"
-   ]
-  },
-  {
-   "title": "LCH Advances Tokenised Collateral",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WNXFVZDBvMGZYcTM2NFExZTVQcjFrY2NfclV2SnBLOENTQW1PWUk2bnBSRHpIQ3Q4MXRmNVZjc0o3dDNtWnJqdHNhOS15VlhmQjNIX253TVd4Y2lyZUNEQ3ZqblpKWThRUy1BWnRmX3Q?oc=5",
-   "source": "Markets Media",
-   "type": "news",
-   "published": "2026-12-08T09:18:29+00:00",
-   "first_seen": "2026-12-08T17:00:05.532973+00:00",
-   "topics": [
-    "RWA"
-   ]
-  },
-  {
-   "title": "NYSE Owner to Allow Crypto Futures Margin Deposits in USDC",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS184UHZaOUdBeDdsWUhtWW5YVTBCU0hNMk9wQUZ0LWRQTjhTY0J0dmFVRGlqZTVTYTROTmdWZDdob296ZWVNSDVoZThkNy1BdDZFOW5rbzlBbkhXOExwV2VhRDQzT1hoakd0cjROcVR3blptbm1TVDlOc21ZaF91cXVSeVJBVXBZM3c?oc=5",
-   "source": "ForkLog",
-   "type": "news",
-   "published": "2026-12-08T09:05:00+00:00",
-   "first_seen": "2026-12-08T12:00:37.453091+00:00",
-   "topics": [
-    "Stablecoin",
-    "NYSE"
-   ]
-  },
-  {
-   "title": "ICE Futures U.S Files to Accept Stablecoin as Collateral",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTloeVdRMjVIa0lTUWFvUEt2Ql84NjFzaGJ1SVJneUM5dnp0QlFXTnk0QTV1S0pCOTJkR1JQVDRMMnFrRWNBalBDalZsbkNpdGNld1ItNG9PVmdKSU51ZmJjWGZ2ME82NEpFTmNFbGhIakZKcEQ2MWdUakpfZWdpd0FmeHJpRmxiYUY3VUJnTQ?oc=5",
-   "source": "Markets Media",
-   "type": "news",
-   "published": "2026-12-08T09:03:29+00:00",
-   "first_seen": "2026-12-08T12:00:37.453091+00:00",
-   "topics": [
-    "Stablecoin",
-    "ICE"
-   ]
-  },
-  {
-   "title": "On-chain capital markets 2026: Rise of tokenized real-world assets",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYXBpU1NiblF6VVc3c1hhaWVVb3U0enM1RUpmMjBpcF9TWURhVkV2akN6bkV0UFpXN0NiWHBRT0tFRFVVQTVEWDhOTnZJLWVvUklIaDU0LUhxcmR5QW05eGtDcnlLRVdXWU1GY1NmMGNVUHJ0b1FjQk1nZjlCdU9QNEpoQUp3WXdCdjZDcDdpUmY2ck12QlJWRUh6SmdqSlNzQlhMWTJTSDVoM1NaWEVyQXhObm9DWXZNbFFxWFJoQV9pMEk?oc=5",
-   "source": "FXStreet",
-   "type": "news",
-   "published": "2026-12-08T09:00:00+00:00",
-   "first_seen": "2026-12-08T12:00:37.453091+00:00",
-   "topics": [
-    "RWA"
-   ]
-  },
-  {
-   "title": "ARACORE Partners with Rudiq to Explore RWA Tokenization and Institutional Settlement Infrastructure",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTFZZdzRic1lfcURrQ0wxOTR5aHh2aVlyMmxidGJ0ZS1BUGhWUUhOM19BWGFMSVE0cmNHVGRkZGdiaEJtZW9NSU1QbzZpVnZ2a1Y5WS1Gdlotems3OWNQSE9EUlVFM0Y4UG5vUXE0eENzelVrYXVRRlFfN0dIT2dBZHp4ODNNNjJSSVlZMHZOelBwNEpOS3otTHBrbl9EYWRNd0hMWDZoQnJQQnpoV2s2dm9DODRqTzhOWWRwVEh2R1J0NXA2c0pRWjRacmw2YkdRYm1YLWt6ZUs?oc=5",
-   "source": "EIN News",
-   "type": "news",
-   "published": "2026-12-08T08:51:00+00:00",
-   "first_seen": "2026-12-08T12:00:37.453091+00:00",
-   "topics": [
-    "RWA"
-   ]
-  },
-  {
-   "title": "Fidelity\u2019s $340M haul drags Bitcoin ETFs out of slump",
-   "url": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "type": "news",
-   "published": "2026-12-08T08:31:57+00:00",
-   "first_seen": "2026-12-08T12:00:37.453091+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "US Senate advances four SEC, CFTC nominees ahead of key crypto regulatory decisions",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQTA4b2NCY1g3QURPRHh2Uy1xamtteExZMV96TC1Db2pQdlF6a1BJTDdNREFmT1dmaEwxNGVHMzlNaExUZGZaYUtWcUExeDRSWmlOWkJGU2dpaFdlSWdmR3NqZlJzLVFYd3NaTUdsRHJ3cEhHMl8xQXFwN0l2SG5mOHN3?oc=5",
-   "source": "Crypto News",
-   "type": "news",
-   "published": "2026-12-08T08:30:00+00:00",
-   "first_seen": "2026-12-08T12:00:37.453091+00:00",
-   "topics": [
-    "SEC",
-    "CFTC"
-   ]
-  },
-  {
-   "title": "ECB to Aid France Only in Market Panic, Says Chief Economist Lane",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSjVOY0pCU0NRaG9ta3ZPcDJzYnR3MmFXRnl5bE1Ibmp3c3dLcTJDZGJEWGJkQ0FCZEhoN2pvY3Vybzl0Y3dpUExNZ0xCN2Vxb1ViWFNYcWJ5OVBkaFBwbG1KZlNuVHFTcHNsWjV1YXBYeXcxcnhnU3RORC1tNldFZEYyZ3Q?oc=5",
-   "source": "Global Banking & Finance Review",
-   "type": "news",
-   "published": "2026-12-08T08:16:26+00:00",
-   "first_seen": "2026-12-08T12:00:37.453091+00:00",
-   "topics": [
-    "France"
-   ]
-  },
-  {
-   "title": "DBS launches tokenized physical gold from as little as 1 gram",
-   "url": "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224",
-   "source": "The Block",
-   "type": "news",
-   "published": "2026-12-08T08:15:56+00:00",
-   "first_seen": "2026-12-08T12:00:37.453091+00:00",
-   "topics": [
-    "RWA"
-   ]
-  },
-  {
-   "title": "ECB would only help France if market panics, Lane says",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUFdQNDYzcGF0bFhzSUxlTkxod1czQXBHSVVUNk04VzdheHNwbHpTeU15MU44S0Nid2RtLVZBbjBMT3g0Unc0clVCU0VaUlNURk9LUHhzYnB0dzhMT3VwdVoyc1ZUVnJFMy1UaG9rM3QxNUkzYnYtczM4eHVqakY3akFn?oc=5",
-   "source": "Yahoo Finance UK",
-   "type": "news",
-   "published": "2026-12-08T07:54:00+00:00",
-   "first_seen": "2026-12-09T07:13:00.299205+00:00",
-   "topics": [
-    "France"
-   ]
-  },
-  {
-   "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
-   "url": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "type": "news",
-   "published": "2026-12-08T07:43:49+00:00",
-   "first_seen": "2026-12-08T12:00:37.453091+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
   }
  ],
  "stories": [
   {
    "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
-   "outlets": 18,
+   "outlets": 21,
    "topics": [
     "Ethereum",
     "Qivalis",
     "Stablecoin"
    ],
    "items": [
+    {
+     "title": "Qivalis Launches EURqi Euro Stablecoin on Ethereum for Selected Institutional Partners",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ1l1VDAwQmlSS2lUOFZBOVprTXZkLTVERkJGODZ3SmxwVWZrWmIwbmpCQXAxVmVWMzQxVjZSdEVENTRTcklTcFVkdFFZY0x1eWtEWGNXUFlxVHJiU1YzbnZoMUV4TjNYNkMxNTQ3dTJMSnJIemVER04zU1RmNGZIUkFDWQ?oc=5",
+     "source": "Wisevoter",
+     "type": "news",
+     "published": "2026-12-09T10:31:00+00:00"
+    },
+    {
+     "title": "Qivalis Launches EURqi Stablecoin on Ethereum Backed by 37 European Banks",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wS0VRb2JiUHFNUEZKZzZ3cmFqMEJnb0VJZ1JqMEJkaXFpczQ1TmRtbmJuMFFfcUVrTTJidEdaYXlScEo2bWhKUF90YXRYUEFURTdIUWRGZjJuQ0U?oc=5",
+     "source": "FF News",
+     "type": "news",
+     "published": "2026-12-09T08:41:36+00:00"
+    },
+    {
+     "title": "Qivalis Begins Issuing MiCA-Regulated Euro Stablecoin on Ethereum",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVVZ0RElqWG5xRGd2ekxQRmJ1X1o4ZXRPVU52MzJzTXFLcXNodkxRTldaUWZmZWNzOGt1WVJXVnduektTaHY1YTdoazNrNzRIM09LYkNNQzNQVXV1a2llb1J2cThnVElVS1RMS210eTRnSXBRcjlTZThrNEZxMzdIeWxtUXctUXZPbkFPdzJqVGtLYkoza0llVzNyWVNhWXR4NXgwUVhR0gGrAUFVX3lxTE96eWdwb3lTVm9oR0JNTmhWZmdNOS1tS0p3LVBsNUpxU2wyT3pkdjM2cXpzS2dSNDI4aTFQT2NiamxWN3JUbzRQcjJ4ZzM0RjhLanhhbHp1RmNVTmxOZks1ZDZ5ZWlnbEo0VDZVcDV6WW5ZRF9EVThWeGo3T19GY2J5bXllTndBTVBhRnNzQXctT1kyUmxBT1N3QXo3Y0E4Z29TZkRVdkJJTmhCbw?oc=5",
+     "source": "CoinTrust",
+     "type": "news",
+     "published": "2026-12-09T06:47:01+00:00"
+    },
     {
      "title": "STABLECOINS | European Bank Consortium Begins Ethereum-Based Euro Stablecoin Rollout",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Yc2g2dDZvdDloRktleFpTRDBic3NGT3RabkM2VVpHVG9JSHhPNFI0cXBZbTV4MEJib1QtNG1HQWF0b0F1Vzk5ZEpXM2ctZ2NWMHlqWE5iUmdhTnJ4eFRTWWxjbFdUOWIwTEE?oc=5",
@@ -2527,113 +2898,8 @@
    ]
   },
   {
-   "title": "Tether plans Ethena Labs investment to bring USDT, USAT and tokenized gold deeper into DeFi",
-   "outlets": 13,
-   "topics": [
-    "Bitcoin",
-    "DEFI",
-    "Ethena",
-    "Ethereum",
-    "RWA",
-    "Stablecoin"
-   ],
-   "items": [
-    {
-     "title": "Tether Is Buying DeFi Distribution Through Ethena While Its Own Supply Falls",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4ySm5qSmJEbDc0Vk1ZYmYzVFVfc3EtUm9UZVdOazI2R1U0WmEtRm40MlFUMmVjQW93TTBjSjRlMXpoMXg3X2pVUF9WUkhvX3E5ak9PaA?oc=5",
-     "source": "Cryptonews.net",
-     "type": "news",
-     "published": "2026-12-09T02:41:00+00:00"
-    },
-    {
-     "title": "Tether Announces Planned Investment in Ethena Labs to Expand USDT, USA\u20ae, and Tether Gold in DeFi",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZXJ4WmVnVzl1OGttMXU0Ym9uckVfdkhCcDV3aTBEa2lnemlQVlg4OVQtbjRCSFJoUnUyd0RDOEZHWGJIeG9KYzJVdGlNNy05Y0hkMndVYS1ocHlGSEVfNklka05RTDNfSGg2UVo3TFc3U20tZ2hYdTgxUDlGZ3FlVl9ObUNkLU1hQmxCZEthcXBnS3dSeHBPQjgtdHdNMXo5RTVVVXpvbkt6RVVicC13c0dVaXBEdXg2T3RJRlhScFY3eWFhVG5pWTY2RU5YR3RTTFNMMDQ3ZWtMeXRVbG5OOF9aUGNUU01nVnc?oc=5",
-     "source": "NewsCord",
-     "type": "news",
-     "published": "2026-12-08T23:22:08+00:00"
-    },
-    {
-     "title": "Tether Plans Investment in Ethena Labs to Spread USDT, USAT in DeFi",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ1BiTDFMUGo2blZLd2JuY3BiSURTTHhicEpScFBoLUJaSjdCX2h3VUpwcmhEYTI1OGZZSTNESmZCRGg3Y2wzQ2NiVTNpdUl4U1lUcHlyQjJiUmt5cUxSMzhtQ2tPQW54T1l5R1daZG5WRWZOdmlGTGZYY3M3ellPWVJUV3l4UDF3WVhWTnBmNA?oc=5",
-     "source": "CoinMarketCap",
-     "type": "news",
-     "published": "2026-12-08T20:52:16+00:00"
-    },
-    {
-     "title": "Tether Pursues Ethena Labs Investment to Expand DeFi Distribution of USDT, Gold Token",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kN1pnajN6eThhMjVmblRxNU4tWE45UktjWFJPMmstWWhLeGtTZXNRRk4ydlpOVndYbzlCcm1aLWFKa2pDbU90aElFOEdXTmZ5YnY0Vw?oc=5",
-     "source": "bloomingbit",
-     "type": "news",
-     "published": "2026-12-08T20:01:04+00:00"
-    },
-    {
-     "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
-     "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "type": "news",
-     "published": "2026-12-08T19:36:24+00:00"
-    },
-    {
-     "title": "Tether Plans Strategic Investment in Ethena Labs to Boost DeFi Liquidity",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZnU0UFd3Tmg4ZTlIN0pnN3puU0pPXzNmTVNGajdzelJtbkRqR2ZzSWxfQmpzSnJuLWpvVlpPenRKQTdrNUtCTnNBVFdfTnhtNGs4aW9TRjdCeXRISXZhNE40N1NVZUpCeU9SYWtjdGtmOWlJWDhrMEZaNnpKelZORGJDdFBaaE1JSEQ1OUlrV0F1cmVucVUxWk5R?oc=5",
-     "source": "CoinGape",
-     "type": "news",
-     "published": "2026-12-08T17:36:29+00:00"
-    },
-    {
-     "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeFJQaFlFSVZ4c2pENXVscVh3WHNxX1BseE1HdkdqNHRqM1kwbk4tY3FVMHJzaVJxU1Aydk1qVXRRMDEtdExBaUJ3QXBVSUhUY2NNeEhwZWZPdExhVlJHTzV1cDVMTHp6TkxSbjlQLWFuNm15RXNueEFIb3BMMTZpY0ZEVEMwY05lTDd5N2VpcUZSUlBHclJkdUVja1VUQ1h5NGJndFVTeGdONVhtNUFYbFZmMnhETmU0TFVfZUZjOGdINzlqbS1wN3pSckZkd21VYURz?oc=5",
-     "source": "CoinDesk",
-     "type": "news",
-     "published": "2026-12-08T15:58:54+00:00"
-    },
-    {
-     "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
-     "url": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
-     "source": "The Block",
-     "type": "news",
-     "published": "2026-12-08T14:43:16+00:00"
-    },
-    {
-     "title": "Tether Invests in Ethena Labs, Pushing USDT and Tokenized Gold Into the Heart of DeFi",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWSFBXdVBYYkYxNkJmRlZ4TlFOUWdIbjdJMDBwV1F5SGM3ZGlhTjZxQjhKTXdNRk9fa0tqNkNBUFBVbUwzMDFON1BzWnhhX1BSWHVYNmZHcHk4aVpsTU9yc0VhTm1Ncl9kLWFFNDhzYk9kLXpXbHc?oc=5",
-     "source": "BigGo Finance",
-     "type": "news",
-     "published": "2026-12-08T14:35:00+00:00"
-    },
-    {
-     "title": "Tether plans investment in Ethena Labs to expand USDT and USAT adoption",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOFJ0SHFoemp6Z09rWmYyV1hPUnBjRFByVmlLSmFib0ZGZEkyalQzUERaSmZ0RElUTTJMWXk1WjhmWlFWRUkwdUtxVFNKd0I1Y0lPYzVIME1mWlVtMUJlTFlGelNFY1pDdWtuWGs4el9aUDJZN3ItX09zZlREbXdzOEx5MHJTRzEwbTRlRFlTTzBDRGJ1b2dN?oc=5",
-     "source": "Crypto.news",
-     "type": "news",
-     "published": "2026-12-08T14:29:35+00:00"
-    },
-    {
-     "title": "Tether plans Ethena Labs investment to bring USDT, USAT and tokenized gold deeper into DeFi",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTVhwSnRaaG5TR2JyY3pyQVZCMDA2dmc2UngtTkFPVXpNc0swWUFsMjNmYktabFBwdDJvMmN1OFd6OHJmSk5UWWFKeGZYRXdDMFZNbkJZZElyclUtS3YtUTdKcE5lR2psYWlOVGUxcVRIWV9oMWpndkN4MXhuekwyS3pva1c3ZzZTRnVHTlBNV1ItQ0tFODBLYUxiaU9FYkJnSjhvNXp3RkFoNGs?oc=5",
-     "source": "PrimeXBT",
-     "type": "news",
-     "published": "2026-12-08T14:02:36+00:00"
-    },
-    {
-     "title": "Tether plans investment in Ethena Labs to expand DeFi liquidity",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nZHltRm9GWXcxemtjeWVWSjBNeXc4cEp1RjN2a0hEb3BxUlJlTkVMMzJ6TGdpZnRqTlc2X0plVjJSMUYyUGNrSkJuazRZTHM4ZDZuWVRReHNZeENZOWJXVnpaNFlNdTZ1amJ1dXptNTgzYXEzX0E?oc=5",
-     "source": "Crypto Briefing",
-     "type": "news",
-     "published": "2026-12-08T13:20:49+00:00"
-    },
-    {
-     "title": "Tether Backs Ethena Labs in Push to Expand Stablecoin Adoption Across DeFi",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONWlJRkgwV2FQcGtzTHVTdnR6U2tjdXVtMDJNTkpuSWFITnVfOV83bW15aWEydUx6c054MllfMG5tR3FnRUZnR2lKVnRWb3dWVHB1UXZzR216WnVBNDh3eVN4c05neVEzVnR3c011QmxxSGp2cnRTWDQ0a28tekFfbTNNdEdQMlpGSkhwV3lJNF9iMTZLaFNfR2VB?oc=5",
-     "source": "Yahoo Finance",
-     "type": "news",
-     "published": "2026-12-08T13:20:00+00:00"
-    }
-   ]
-  },
-  {
-   "title": "SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks",
-   "outlets": 12,
+   "title": "SEC Proposes Crypto Custody Rules for Broker-Dealers",
+   "outlets": 14,
    "topics": [
     "Bitcoin",
     "Ethereum",
@@ -2642,18 +2908,18 @@
    ],
    "items": [
     {
+     "title": "US SEC proposes amendments to broker\u2011dealer financial responsibility requirements for crypto assets",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CZ29qUUxfR2ZTM2VobE1pYXBfNENtSklDMDFhdmZXcW9mM0dQcGxZeWpySHZ5WDZDUldDTkJRTUJaWWVKWFI1bkJtOUxQMi1URGFqZl91S1BYb2Z6WHB6dXVnMlJZN2FsUlZTV2hzdHpqeGNjbTBCbHpsQ1c?oc=5",
+     "source": "Digital Watch Observatory",
+     "type": "news",
+     "published": "2026-12-09T10:02:35+00:00"
+    },
+    {
      "title": "SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks",
      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNc2w2MzZYcWpkMjlfZTBoMzB6TmdKbW95cTJGVXQwTHZXLUs0M0dqY1VsUkVhWTU2VkhXQ3Fhd3RWRldLVG9Tb0hWVzZ5MmIzZEdfRWFMbWpNMzZiV1hFWmRyTXJOdTFoUmR4VmFyTzF3VUIxT0lpLTRfdWV0OU9Bejl1a3pOT2VpSnNKZlByYldFcDRRQUNPV0IwaE5vVDVOa1pTcnNzcmh6SEZHcUlvQUpJVlRWeFJLLV9kNU9JVGFGZFV3NVdXak1aZ3lrY0Y0RWpuTE42QnFWeWdGQVBpQTlPVzVSaWlLTkZxYjlYZ3M?oc=5",
      "source": "TradingView",
      "type": "news",
      "published": "2026-12-09T06:41:00+00:00"
-    },
-    {
-     "title": "SEC Proposes Sweeping Crypto Custody Rules for Broker-Dealers",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcUxIRkMtWVkwX3BfelRPUXVCS0RTeUdkNlZ2LTdtRF9yYzktTHVEQnMwODFoZW03NTNVODVLbm93NG02OEFqNXlrVFFNNTNEeEdpaFR1eWVQYlN5ZlFZQnNuQUJadmNYaGluUnhVNUY2Vm1hTGxzakhXODNmTnVrRkFkRHdCX1VEWXlNZmh0SlpBM0F6X1ZfM1ZGbW9PQ0FKazA0VmRZdy1TV0lm?oc=5",
-     "source": "Bitcoin News",
-     "type": "news",
-     "published": "2026-12-08T23:30:00+00:00"
     },
     {
      "title": "SEC floats changes for broker-dealer rules related to crypto",
@@ -2677,11 +2943,32 @@
      "published": "2026-12-08T20:15:05+00:00"
     },
     {
+     "title": "SEC Proposes Crypto Custody Rules for Broker-Dealers",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUlByTFpwMGJ4ek51VEI4a1dpbXZOVXRFQ1R4WTY2ZmVrZ0lXaGpETEdwbXY5NEpFaDRneExlZW0tLWl3MVlUYktrTTNpRWNmdElBZmR1REVTejdwUV9leDd4MGVpNmQ0ajM0blQ2OHBUNV9feVZRVEVQQW1nZ094RTQ4M3owbGVHZU9ONC04Zm9NVGFGU0ZMX2J3?oc=5",
+     "source": "The Defiant",
+     "type": "news",
+     "published": "2026-12-08T19:53:54+00:00"
+    },
+    {
+     "title": "SEC gives brokers path to custody crypto",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUjV1eE9oNjlVblA0UlN2NElpV0JubEl3R0RFYnB6Zm1FblpRalZIdjc5anhxRm1qOWdwYy1KdzBkQXVrV3BsTXQ4cTg2LWhwM0RQMXplOGsxa3Y5NkY3dUJHeE04X2pGUmNNYVBLNlhIU255aVhmNHBxdk1FZVRyOGp3bmZmdDk0VkYwUUd5NGxTN2VKMXF3aw?oc=5",
+     "source": "Investment Executive",
+     "type": "news",
+     "published": "2026-12-08T19:52:22+00:00"
+    },
+    {
      "title": "SEC to Allow Broker-Dealers to Custody Non-Security Crypto",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOenRVaDJ3S2Zmanh3WWp1NE1UNkVielpRbHc0aUF2ZlVfSUpwZWtaRVI1WHRYX0NuYnFfV3plaGRBYklSNF9XZXRzdVNsWXhEb05KODMwbWRvM3dJR1gyaVpjV1podUFwelMyQVBWRmI4NTZmV2hvSXFUdVpJZlF2UHp2VDlqN2pETGtXQWotWmRzXzVGVWxIdl9WTUxYYW9lcXc?oc=5",
      "source": "Markets Media",
      "type": "news",
      "published": "2026-12-08T17:33:29+00:00"
+    },
+    {
+     "title": "SEC Proposes Tweaks for Brokers to Custody More Cryptoassets",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRnYyNUJJSW9iNU52RklDV0VINF83eWNyZFY5cng4eVJvbURuLWRJNkNqcDVnTkVwaTlYQi1MZzR0VVpCdHZjUmVPRmk1U2R6NzFQQm12QWZNRzhjRDVGcy1rSUJiTkp0QVY4eEVGLWZnUldCYmdmQjR0dDRCN055aDdTV2tjUUtRbkRlY21mQU01VUt5TjlMWUZFcGZXSWpXVjNTVEhtU19MZmcyVU9Ldw?oc=5",
+     "source": "Bloomberg.com",
+     "type": "news",
+     "published": "2026-12-08T17:05:35+00:00"
     },
     {
      "title": "U.S. SEC proposes framework for broker-dealers handling non-security tokenized assets",
@@ -2717,22 +3004,200 @@
      "source": "Bitcoin Magazine",
      "type": "news",
      "published": "2026-12-08T15:47:50+00:00"
-    },
-    {
-     "title": "SEC to set criteria for 20% haircut on non-security crypto assets",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zWWlvVVl2WEhrQnlYUllZUVl5aW5TVnhhT2hCZ0V6Q3Fob1UwOWMzSWhhdURVbWtHVVBkS3VKM1F2UmkxUlU2VGZTTUE1NmllbTJ0aDRMYjRFcUJxeHpDYnFYcVJlQWdJUFBIU1JEaUZWWDZz?oc=5",
-     "source": "Crypto Briefing",
-     "type": "news",
-     "published": "2026-12-08T15:32:10+00:00"
     }
    ]
   },
   {
-   "title": "ICE plans to accept USDC as margin collateral f...",
-   "outlets": 10,
+   "title": "Tether plans investment in Ethena Labs to expand DeFi liquidity",
+   "outlets": 12,
+   "topics": [
+    "Bitcoin",
+    "DEFI",
+    "Ethena",
+    "Ethereum",
+    "Labs",
+    "RWA",
+    "Stablecoin"
+   ],
+   "items": [
+    {
+     "title": "Tether Is Buying DeFi Distribution Through Ethena While Its Own Supply Falls",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4ySm5qSmJEbDc0Vk1ZYmYzVFVfc3EtUm9UZVdOazI2R1U0WmEtRm40MlFUMmVjQW93TTBjSjRlMXpoMXg3X2pVUF9WUkhvX3E5ak9PaA?oc=5",
+     "source": "Cryptonews.net",
+     "type": "news",
+     "published": "2026-12-09T02:41:00+00:00"
+    },
+    {
+     "title": "Tether plans strategic investment in Ethena Labs",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZW5GVktCQTdaeWFSNG9zS283OUd4eEpqeGphZ285cmI0bTJ3dWNwcWxGclBNQV9GWkRBVW5nU2sxU3duaS0tcVFUaGZOMUlXaFI0akNSSGUtT2RTaGtrNlExckk3Sk5TblpKR1hFazRzV3gtTEE4UHhjV0xhamRiZzh5QWdVc19y?oc=5",
+     "source": "grafa.com",
+     "type": "news",
+     "published": "2026-12-09T02:12:08+00:00"
+    },
+    {
+     "title": "Tether Announces Planned Investment in Ethena Labs to Expand USDT, USA\u20ae, and Tether Gold in DeFi",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZXJ4WmVnVzl1OGttMXU0Ym9uckVfdkhCcDV3aTBEa2lnemlQVlg4OVQtbjRCSFJoUnUyd0RDOEZHWGJIeG9KYzJVdGlNNy05Y0hkMndVYS1ocHlGSEVfNklka05RTDNfSGg2UVo3TFc3U20tZ2hYdTgxUDlGZ3FlVl9ObUNkLU1hQmxCZEthcXBnS3dSeHBPQjgtdHdNMXo5RTVVVXpvbkt6RVVicC13c0dVaXBEdXg2T3RJRlhScFY3eWFhVG5pWTY2RU5YR3RTTFNMMDQ3ZWtMeXRVbG5OOF9aUGNUU01nVnc?oc=5",
+     "source": "NewsCord",
+     "type": "news",
+     "published": "2026-12-08T23:22:08+00:00"
+    },
+    {
+     "title": "Tether Plans Investment in Ethena Labs to Spread USDT, USAT in DeFi",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ1BiTDFMUGo2blZLd2JuY3BiSURTTHhicEpScFBoLUJaSjdCX2h3VUpwcmhEYTI1OGZZSTNESmZCRGg3Y2wzQ2NiVTNpdUl4U1lUcHlyQjJiUmt5cUxSMzhtQ2tPQW54T1l5R1daZG5WRWZOdmlGTGZYY3M3ellPWVJUV3l4UDF3WVhWTnBmNA?oc=5",
+     "source": "CoinMarketCap",
+     "type": "news",
+     "published": "2026-12-08T20:52:16+00:00"
+    },
+    {
+     "title": "Tether Pursues Ethena Labs Investment to Expand DeFi Distribution of USDT, Gold Token",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kN1pnajN6eThhMjVmblRxNU4tWE45UktjWFJPMmstWWhLeGtTZXNRRk4ydlpOVndYbzlCcm1aLWFKa2pDbU90aElFOEdXTmZ5YnY0Vw?oc=5",
+     "source": "bloomingbit",
+     "type": "news",
+     "published": "2026-12-08T20:01:04+00:00"
+    },
+    {
+     "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+     "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "type": "news",
+     "published": "2026-12-08T19:36:24+00:00"
+    },
+    {
+     "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeFJQaFlFSVZ4c2pENXVscVh3WHNxX1BseE1HdkdqNHRqM1kwbk4tY3FVMHJzaVJxU1Aydk1qVXRRMDEtdExBaUJ3QXBVSUhUY2NNeEhwZWZPdExhVlJHTzV1cDVMTHp6TkxSbjlQLWFuNm15RXNueEFIb3BMMTZpY0ZEVEMwY05lTDd5N2VpcUZSUlBHclJkdUVja1VUQ1h5NGJndFVTeGdONVhtNUFYbFZmMnhETmU0TFVfZUZjOGdINzlqbS1wN3pSckZkd21VYURz?oc=5",
+     "source": "CoinDesk",
+     "type": "news",
+     "published": "2026-12-08T15:58:54+00:00"
+    },
+    {
+     "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
+     "url": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+     "source": "The Block",
+     "type": "news",
+     "published": "2026-12-08T14:43:16+00:00"
+    },
+    {
+     "title": "Tether plans investment in Ethena Labs to expand USDT and USAT adoption",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOFJ0SHFoemp6Z09rWmYyV1hPUnBjRFByVmlLSmFib0ZGZEkyalQzUERaSmZ0RElUTTJMWXk1WjhmWlFWRUkwdUtxVFNKd0I1Y0lPYzVIME1mWlVtMUJlTFlGelNFY1pDdWtuWGs4el9aUDJZN3ItX09zZlREbXdzOEx5MHJTRzEwbTRlRFlTTzBDRGJ1b2dN?oc=5",
+     "source": "Crypto News",
+     "type": "news",
+     "published": "2026-12-08T14:29:35+00:00"
+    },
+    {
+     "title": "Tether plans Ethena Labs investment to bring USDT, USAT and tokenized gold deeper into DeFi",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTVhwSnRaaG5TR2JyY3pyQVZCMDA2dmc2UngtTkFPVXpNc0swWUFsMjNmYktabFBwdDJvMmN1OFd6OHJmSk5UWWFKeGZYRXdDMFZNbkJZZElyclUtS3YtUTdKcE5lR2psYWlOVGUxcVRIWV9oMWpndkN4MXhuekwyS3pva1c3ZzZTRnVHTlBNV1ItQ0tFODBLYUxiaU9FYkJnSjhvNXp3RkFoNGs?oc=5",
+     "source": "PrimeXBT",
+     "type": "news",
+     "published": "2026-12-08T14:02:36+00:00"
+    },
+    {
+     "title": "Tether plans investment in Ethena Labs to expand DeFi liquidity",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nZHltRm9GWXcxemtjeWVWSjBNeXc4cEp1RjN2a0hEb3BxUlJlTkVMMzJ6TGdpZnRqTlc2X0plVjJSMUYyUGNrSkJuazRZTHM4ZDZuWVRReHNZeENZOWJXVnpaNFlNdTZ1amJ1dXptNTgzYXEzX0E?oc=5",
+     "source": "Crypto Briefing",
+     "type": "news",
+     "published": "2026-12-08T13:20:49+00:00"
+    },
+    {
+     "title": "Tether Backs Ethena Labs in Push to Expand Stablecoin Adoption Across DeFi",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONWlJRkgwV2FQcGtzTHVTdnR6U2tjdXVtMDJNTkpuSWFITnVfOV83bW15aWEydUx6c054MllfMG5tR3FnRUZnR2lKVnRWb3dWVHB1UXZzR216WnVBNDh3eVN4c05neVEzVnR3c011QmxxSGp2cnRTWDQ0a28tekFfbTNNdEdQMlpGSkhwV3lJNF9iMTZLaFNfR2VB?oc=5",
+     "source": "Yahoo Finance",
+     "type": "news",
+     "published": "2026-12-08T13:20:00+00:00"
+    }
+   ]
+  },
+  {
+   "title": "Ethereum Foundation targets early 2027 for quantum security upgrade",
+   "outlets": 11,
+   "topics": [
+    "Ethereum",
+    "Quantum Security"
+   ],
+   "items": [
+    {
+     "title": "Ethereum Hegot\u00e1 Upgrade Targets Q1 2027 for Quantum Security",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTWpFenBObFpPWTdWa1JZX0VFU1lXOTQxZzI1N2pRYUZIZGp5NXRYN2ZJeU9LUUE3VWZMZ3BUcTBIYmtuZ2NrZVRQUm1WNmlPZnkyNUplVjA5STlDQXU5T0JYSXg3SjV1akxYZWJoQ0VNZ2pVbl9kOGlyVUNoVTBVZ3M1RDZTNmJUQXlRRDFUZUJSRF8xUjgyNGNBREwtalE1blNIQ243aW4?oc=5",
+     "source": "Bitcoin Foundation",
+     "type": "news",
+     "published": "2026-12-09T11:46:49+00:00"
+    },
+    {
+     "title": "Ethereum Foundation Enters \u201cWar Mode\u201d to Accelerate Hegot\u00e1 Post-Quantum Upgrade in Q1 2027: 8 outlets compared",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcXhFM1lGTVpQbS1vclh0eUpVNTNmR3RrMjJ2bkVTb1RSaFBmLWZxUy1vTFQ2N2Y3VE5UUENJVF9NMjBtY0dtaXJGZFd5aTZOSDk5MVgxWGVmcU1vVkV6dUZVMU15RklQZHc4R0Yta3YwLXg4ZWF0S2N0a0ZuZDlKVjdoaFp4aGNLd29kRlVOazFURjRHeVRmR0hJWGtwd0dSQWVoOVRraWh0VVJvV0pmZ0NORUxTVm5sQVpCaWVZSlhLdlQ3N0FrZldjd2pBcGp0ZnB6RHNSUjZhWWp0dlFYbDFyQmhBWFdG?oc=5",
+     "source": "NewsCord",
+     "type": "news",
+     "published": "2026-12-09T11:31:04+00:00"
+    },
+    {
+     "title": "Ethereum Foundation makes quantum and AI security every staffer's top priority, favors Q1 2027 for Hegot\u00e1",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VQkw3WHZtZC1JV2xaNXU3ZGo0MGZiUG8tNGlHSkxFSUxVUXRDajRHQlZUZHNmckxCU1czaDZiZHI4SUswVzdMVmRWQ09EQTN4bEFuTGxYYTFRX2t4cThyN3YzZ1QyLWN4YXZINWp6TXp3OUw2ZHg3OUxNY09jS28?oc=5",
+     "source": "Crypto Briefing",
+     "type": "news",
+     "published": "2026-12-09T11:23:24+00:00"
+    },
+    {
+     "title": "Ethereum Foundation Has Made Post-Quantum Security Its Top Priority",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSDF3RHhiYTNKWlJWSXpjY2c1VUJQNUltWHl3WlAzb0pyYTJwT1gtRXB0a2RiOE9vZzNrSWJUeTlpdDc0SVNwMWFNY1NlMktQczRsTW5OQnAyQ3VUWnNHa1pvbkh4MmQ2SV9qcWFxRnJVNFI5ZDE4RDh1X0hQQk1EUWJlZHdKZWYtRWd1ZGVBd3pVNjNacjdXaA?oc=5",
+     "source": "Incrypted",
+     "type": "news",
+     "published": "2026-12-09T10:25:20+00:00"
+    },
+    {
+     "title": "Ethereum Foundation Enters \u2018War Mode,\u2019 Backs Q1 2027 Quantum Security Upgrade",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbndrVXVJb0ItUzdfa1FBS2lGbXN2Nm5BNmlaaEhHTDJkVmJqaUhUbVc5ZkRrZ3NhSUpPd2RkQTFRMm9wU1pycHlqMnRLcHVSM240ang0VVdmaXhOVWpMdTF2aHZsOElPclMyNFhOX2ljU1Q3M1dtLUNaWm9wbnFoa190NG1ZUWZHSDFJLV9BckFzckZqRFQxRnRvRXJFTDNGQUs2STlkVnRRdlpVUGExNHJ5VnJnQ3M?oc=5",
+     "source": "The Quantum Insider",
+     "type": "news",
+     "published": "2026-12-09T09:33:36+00:00"
+    },
+    {
+     "title": "Ethereum Foundation eyes Q1 2027 for quantum security upgrade",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmthTDJkMnBJWW55Z29qMWpCaHcxcFJBdlZDeHZtMXFTXzJLWUlhNk5POFJMaWlyOHVNY3pQdjVvRlBQMUpHN1ZqY0dpVlhIamlHNlJKazgyR0VfbmhueTJNbUV6MUtHNTJndVhhRy1ULWJWU0wxMXlhWmc0UlZvV09NR0NuWGlmN0tNTHEyUnluOTB5YlJkV0JtMFBhZXQwc0gw?oc=5",
+     "source": "Tech in Asia",
+     "type": "news",
+     "published": "2026-12-09T09:27:00+00:00"
+    },
+    {
+     "title": "Ethereum Foundation declares \u2018war mode\u2019 to fast-track quantum security",
+     "url": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "type": "news",
+     "published": "2026-12-09T08:56:39+00:00"
+    },
+    {
+     "title": "Ethereum Foundation Makes Quantum and AI Defense Its No. 1 Priority: Are ETH Wallets at Risk?",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTmJRbzcySmREWlE0UmQ0YWxOWTk0OXphZlFaX2VIUGw0U0dUYllvLWY0TVliYWdpanFjQ3NSMks1TVVMRUpMMHpLN3BfMjNoZkRac3hQRE90bVU4aXBjcHhKY2pNa0NEaWVKUUdPN1NHaEk4VExzYjA4VnVDZDMyRW5OeTFyWkQyYk4tcmVmUkF0R2dkbUlsczFNN2N6TW9xTlpORE11cEV5R3VyVG9Jd2lURW02UlJ1b3hfYjF0MWVuemxkQWxFc3lEQWVycEgwbk85SXpKV0RLN2VLeDFVSk1B?oc=5",
+     "source": "TradingView",
+     "type": "news",
+     "published": "2026-12-09T08:24:21+00:00"
+    },
+    {
+     "title": "Ethereum Foundation puts quantum and AI defense first, targets March 2027 for wallet protection",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd2w3T0JPOGtNZy1RTFBhTHpqdUk5YnVvRHNyLWhvVzZiSkNYYXBrYmptN0VvR1g2NlFCN2FPTmhNOUI3RUFVQ0E1cVQyVlJ5SGdkTTdCT3RVMjQyOVpaUXZ3cDNNam1aUUJweHlpX0Z4aTRXLWdQRmtnNGJaZjFBLXY1NE9UWVE1WWVEQkQyVzlhXzdjWHRlSkdZVC1GMmVQM09kMlM4cGhRMjQ?oc=5",
+     "source": "PrimeXBT",
+     "type": "news",
+     "published": "2026-12-09T08:01:54+00:00"
+    },
+    {
+     "title": "Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV1V3cjV2M2hwdDdlU2xKLXEtNGNMMDBFSE91T0FmMnRTSFFfUS02UlZwU0ZMdW5yTTJNT3VoQVVhSWJHN2dZb05hQWx4Vk81Q2tWZTF2cXBMQ1p5N05Sb1ZsdnZWV2NRLThHUUFnUHFacGpIbnJpeXpwZGhJOVhQd3hNUUZxRkhlQjlwWFczNm50SEtfaUJieWQ2OHZsQ0NEMU04XzdUMW1TLWV4aXBwVDNqSVRsaTJIVHJSZ2F6cGVFeFFk?oc=5",
+     "source": "CoinDesk",
+     "type": "news",
+     "published": "2026-12-09T07:22:00+00:00"
+    },
+    {
+     "title": "Ethereum Foundation targets early 2027 for quantum security upgrade",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMElCN2hWT204ZU5wWWJDMWtKMVA4WTQxMl9vMEM4NnJaQkFmMUV2bV9EbUtiVGJFQWZFaUhFYXMzalg1VUVwa3hvbXM0STlFXzdtZzFISTlBODlMRHYwTVNtTXNqd0tyZGxlelk5YzRzVmpFUGVOUnNPUGl6aVhCLUZlLXRLTXQyM3VUZG44TE1WZnJGdmY0SnBRclUxT3NTb1JEZzg4T0IyV0s3ekdB?oc=5",
+     "source": "Reuters",
+     "type": "news",
+     "published": "2026-12-09T01:35:35+00:00"
+    }
+   ]
+  },
+  {
+   "title": "ICE will accept USDC as collateral for crypto f...",
+   "outlets": 7,
    "topics": [
     "ICE",
-    "NYSE",
     "Stablecoin"
    ],
    "items": [
@@ -2749,6 +3214,13 @@
      "source": "Yahoo Finance",
      "type": "news",
      "published": "2026-12-09T03:17:00+00:00"
+    },
+    {
+     "title": "ICE eyes USDC as futures collateral \u2013 A lifeline for crypto\u2019s liquidity drought?",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWDdBSmg1RjU4eXY5czhnekFFXzNLRWNkN1pBd2YtcnN4bjVlc0tWYlRfYjFlRGJaTjYyZzVpRUtqWWdOeTRBUGRWTGhOWUFmbnEyZTFOTTl2OEFDS3lkdm45LVcycjRoSDN6eVdSXzJHcWlva3E0Y3YxR0JXRFV3Rk84WTBaWjlSRHplOWFUeG1aOVhYMF9wS3VDYnpvWUlw?oc=5",
+     "source": "AMBCrypto",
+     "type": "news",
+     "published": "2026-12-09T03:00:43+00:00"
     },
     {
      "title": "What Could Intercontinental Exchange (ICE) Gain From Accepting USDC For Crypto Futures?",
@@ -2779,13 +3251,6 @@
      "published": "2026-12-08T15:45:01+00:00"
     },
     {
-     "title": "NYSE Parent ICE Will Accept Circle's USDC as Collateral",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00aTdFSk9yVjFWdGRGa0JKX1Z5NG5pWEcyZ00yYml2VEYtNXp3RENYTGdKQnBpS19RQzhjbi02Q3l4c0RnMFUwbDh0cVRoRWhsSWw2SjM1Mk1sUjlCcFVSa0lPZi1jbFpKNzh2ZjlR?oc=5",
-     "source": "Altcoin Buzz",
-     "type": "news",
-     "published": "2026-12-08T15:29:09+00:00"
-    },
-    {
      "title": "Intercontinental Exchange To Accept USDC Stablecoin As Collateral",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZWhwaDd0YVVmNHNqMWhYeGZUa3U5dEZjOFFDQkV1U2YyUURQaWJYSGhyeEV3SHpCR2l3d0RmVVAwN0xaUEtJY1NXckhscmpfZ1N3U1dGTC1DZXR3Nl9CdmhxZHRLTjFHbkRiX1hDV0JsTWhqV0Jic0JPRmM3SWlORHc5ZVAxcWpkS0syb0JBQUJFUWlmeTJmUXNuM1M3b0R6dzlVZFBNeHJTeWdDQjN3VllUbw?oc=5",
      "source": "Yahoo Finance",
@@ -2812,89 +3277,23 @@
      "source": "CoinMarketCap",
      "type": "news",
      "published": "2026-12-08T13:51:31+00:00"
-    },
-    {
-     "title": "ICE Futures US will let brokers accept USDC as margin for crypto futures starting Dec. 21",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kWldfaUZHQURiZllrdGtpOGhtd05INnJLb05qQnZTMG9qRmN3TEJfZ09YaElGVGFRSzNGNDEwWXpkazBKZERpSUc0ZjZKNDR2TUFsNy1hdHNwR2o5OUF4ZmNNWkQ4aEQ3czhTcUxaSTNCdlZNSFVCeQ?oc=5",
-     "source": "Crypto Briefing",
-     "type": "news",
-     "published": "2026-12-08T11:53:34+00:00"
-    },
-    {
-     "title": "Crypto Futures Traders on ICE Will Be Able to Post USDC From Dec. 21",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWTlHUGJwTHNuZllkeHVpUERtTm1tU3pHalc2Unc3SlhxM0Fwd01HbHBja21wbmtQeU5qeWxfblNwUmxoRVRPelI0U1NmTll1OXB1ek1mVkdTSnpYazVZYVczMlRXdGJpc2RMWGczVTVxZDBGekphLW9yZThmcjNaeVFobllQSVJacmNkUXFyYkFWRXdpbEFvQmxVaDI?oc=5",
-     "source": "Yahoo Finance",
-     "type": "news",
-     "published": "2026-12-08T11:45:58+00:00"
-    },
-    {
-     "title": "NYSE Owner to Allow Crypto Futures Margin Deposits in USDC",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS184UHZaOUdBeDdsWUhtWW5YVTBCU0hNMk9wQUZ0LWRQTjhTY0J0dmFVRGlqZTVTYTROTmdWZDdob296ZWVNSDVoZThkNy1BdDZFOW5rbzlBbkhXOExwV2VhRDQzT1hoakd0cjROcVR3blptbm1TVDlOc21ZaF91cXVSeVJBVXBZM3c?oc=5",
-     "source": "ForkLog",
-     "type": "news",
-     "published": "2026-12-08T09:05:00+00:00"
-    },
-    {
-     "title": "ICE Futures U.S Files to Accept Stablecoin as Collateral",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTloeVdRMjVIa0lTUWFvUEt2Ql84NjFzaGJ1SVJneUM5dnp0QlFXTnk0QTV1S0pCOTJkR1JQVDRMMnFrRWNBalBDalZsbkNpdGNld1ItNG9PVmdKSU51ZmJjWGZ2ME82NEpFTmNFbGhIakZKcEQ2MWdUakpfZWdpd0FmeHJpRmxiYUY3VUJnTQ?oc=5",
-     "source": "Markets Media",
-     "type": "news",
-     "published": "2026-12-08T09:03:29+00:00"
-    }
-   ]
-  },
-  {
-   "title": "On-chain capital markets 2026: Rise of tokenized real-world assets",
-   "outlets": 4,
-   "topics": [
-    "DEFI",
-    "RWA"
-   ],
-   "items": [
-    {
-     "title": "What Is RWA in Crypto? Real-World Assets and the Tokens Behind Them",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83YXNvZmVhTXE2VGNuNlBkcjVoQWEyUjhzVl9fby1qb1BPZ3czTjlMVExjWGYzaDV3QWdzc2pkTW9VMmF1UkxYOGhzcjcyemJpWXp5SWV0UW1UWmRPeU05UFB6VDU4YWhwNEVweWpKMHZVVGhZYUV3d0RoRi1iakk?oc=5",
-     "source": "Tekedia",
-     "type": "news",
-     "published": "2026-12-08T17:33:03+00:00"
-    },
-    {
-     "title": "OpenEden Bridges TradFi and DeFi Through Compliance-First Tokenization of Real-World Assets",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdzZ1UDVSbENEQ2taa3FHTFZGd1k3RlZaaHNHSlNDV1RJNlRjSllUcTFtVFB4VDJZdWlyLUFyQVd4NmhwMWt4QVFXczV4N1FvMzVCTGFrakRxNzZXNEt4eHREV0VTMnpVU082R1NpUW5adnVIaUkzZk1zaENDZ3lldFRaMDB3UG5HUHZB?oc=5",
-     "source": "OneBullEx",
-     "type": "news",
-     "published": "2026-12-08T11:41:31+00:00"
-    },
-    {
-     "title": "OpenEden Bridges Traditional Finance and DeFi Through Tokenized Real-World Assets",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSnVqVXZlZTVGR3k5ckN5cFRiYktQcllDd1BOUXlhSllyM1FSa0pfT2otNHc1RE5KblJTZUcwQmJKMTUzM05ESThVdEVjRDJNQWlEZDZ6WTBBSFNmSThidXpqSG5ra1ZudVdrYTVCT2RGdExVY2JpM2pNdnhPYzRtMGI1SFpKUFhfM3FONzBmY2FGRG9VMVBmSXBNcW16ZXg0aklMWmRR?oc=5",
-     "source": "OneBullEx",
-     "type": "news",
-     "published": "2026-12-08T11:41:29+00:00"
-    },
-    {
-     "title": "On-chain capital markets in 2026: Tokenised real-world assets gain ground",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSGcwOV9FeGJsVkw0X19OYjMtclpLRG4xNDJTTmlfcTBaSHY1cl94dmZmbm1rZVhaUUJkY3dFRW1OMGw5V05Ib3JLak4wZDFaMFlaZ185bmZpUDY5MnU4N2VBdVdsdDAwc3A4b3hjVndwdGZyQ3NvT2Q3MndLQ1dydS1QZmp5bVotVWFEQ2dFdXoxQUpjdUwyV0pfWVRJMXVvQmgzS1FBcnRQX2dta3dMVWJYLURnWmtjVDREMkd2R3Frb3pVMTM4b3Y5bHFrNTg?oc=5",
-     "source": "www.tmgm.com",
-     "type": "news",
-     "published": "2026-12-08T09:53:34+00:00"
-    },
-    {
-     "title": "On-chain capital markets 2026: Rise of tokenized real-world assets",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYXBpU1NiblF6VVc3c1hhaWVVb3U0enM1RUpmMjBpcF9TWURhVkV2akN6bkV0UFpXN0NiWHBRT0tFRFVVQTVEWDhOTnZJLWVvUklIaDU0LUhxcmR5QW05eGtDcnlLRVdXWU1GY1NmMGNVUHJ0b1FjQk1nZjlCdU9QNEpoQUp3WXdCdjZDcDdpUmY2ck12QlJWRUh6SmdqSlNzQlhMWTJTSDVoM1NaWEVyQXhObm9DWXZNbFFxWFJoQV9pMEk?oc=5",
-     "source": "FXStreet",
-     "type": "news",
-     "published": "2026-12-08T09:00:00+00:00"
     }
    ]
   },
   {
    "title": "SEC Closed Inquiry Into Trump-Linked Crypto Firm World Liberty Financial Shortly After Inauguration",
-   "outlets": 4,
+   "outlets": 5,
    "topics": [
     "SEC"
    ],
    "items": [
+    {
+     "title": "SEC ditched World Liberty probe after Trump\u2019s White House return",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbnVsU0xvMURaQXBVZEV0R0RnMEROa3MxWlRQcW5UOGF2cFFqUVBxY01qeXhfdjBjVnc1ZFZnMnJqWlNhTmhkUW9HY3dxNGNUUWFwLXQ4Yk5udmJQY293WkNHWklFZ2RuTGxGRGRIaXZoMkFRel9nMFVjek9CbXhQYWNoOE5qRlhSVWJ4dQ?oc=5",
+     "source": "CoinGeek",
+     "type": "news",
+     "published": "2026-12-09T10:00:00+00:00"
+    },
     {
      "title": "SEC Closed Inquiry Into Trump-Linked Crypto Firm World Liberty Financial Shortly After Inauguration",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZUUxVXFXTm5oN2FnMXdaWVVIUVJYVzZnekp6ZlpqYVlmWjJmdmZkZU1XRmdtMzZ1RGRPN192UjY5SDdBVkY2Ty1kelhqVVlQN3RPOGViYndtX0pqVTU1YUVBY0RwVU94Z1Zjb3NWRGxIZHp0cF9pelRNLVd5UnRxUWJVMHNvOFNxMHR1QUZ0SmlTc3RJTU5QMkMyYlN1NUFvbjRuT1M1bUx0WWZmVUdpcHlyYVUwXzV3VXZUbjRSWlNYU1h2eTI0YXFR?oc=5",
@@ -2926,103 +3325,105 @@
    ]
   },
   {
-   "title": "Lecornu forces France\u2019s social security bill through parliament as RN signals backing",
+   "title": "Strategy Expects Bitcoin Developers to Agree on Quantum-Security Upgrade Within Weeks, But Full Migration Could Take Until Mid-2027: Report",
    "outlets": 3,
    "topics": [
-    "France"
+    "Bitcoin",
+    "Quantum Security"
    ],
    "items": [
     {
-     "title": "Lecornu forces France\u2019s social security bill through parliament as RN signals backing",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYlRKNDFHcXBWS1dueC1KamtGbVBVSUgwMUl4SjVUaGVpZmNtQVB1T2ZSVHpRTGQ2SDNVeFp0YmloYk1ZYm1iSm1FZzZpZzZpRVN1SVpJbVlJMlFVLXVaTkp0dHlSTlI1dnlXVnE4MXNycktyRlg4RTh3TU9xYkZmQWNUazVUYldxMEVoR2xTX1Fpajg5NTZDWV9LRzNkaS1jMWpBUElGZ2ZKWFE?oc=5",
-     "source": "PrimeXBT",
+     "title": "Strategy Expects Bitcoin Quantum-Security Upgrade Consensus Within Weeks - Strategy (NASDAQ:MSTR)",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbEhzdHlWNmxuaTlFamNyV2dCNWxZSDJfSFAxRXA1Y25vVVNlM0xZT0dFeFJLcHhIeDF1TTBHUnhkTC1mVFhVekpHV3FOX0pkdlJkVEhsaDE3LWNuVml5ek41ZG9pbUVGek10ZFVIVEVCOEVBY1l6aEYwOFplRlZ3aFBaaVZvYlBNSmsxZ2lZcVd1REJlMjAyOF83aXdIWEtvVFlJTkZn?oc=5",
+     "source": "Benzinga",
      "type": "news",
-     "published": "2026-12-08T23:02:16+00:00"
+     "published": "2026-12-09T08:42:18+00:00"
     },
     {
-     "title": "France\u2019s Lecornu bypasses vote on social security bill, faces no-confidence motions, Bloomberg reports",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93alROaEpCWEpYWXhfeWpRbnpsbXNrMC1zdmZtSHNCczFiQ0JtQ1BOMnVFRUJrM2xZNFFZSko0ejJoZHFnS2RRYWNYVHlCTGRfWWc?oc=5",
-     "source": "Digg",
+     "title": "Strategy Expects Bitcoin Developers to Agree on Quantum-Security Upgrade Within Weeks, But Full Migration Could Take Until Mid-2027: Report",
+     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNR0FLMldVQnRmYnNDWEhSZDhTc3RDd3RjTFBSRno4TWlhajZ4RTJOTFQxYzd1X3lULVFkcXJMZkRpbGVmWXg4UFF5OEVqNlFxelQzMk1fSGtDWFQwNWlBaEUxQzdoWlp2dUtzbnlGSVNrQW5mb0xuYmxmOFRtN2VPMWgwRG15Y0pNOWphNDdtbi1kQjVSaGxYSGh5RTk4N0pvNF91TE4zN3c4bDlZM1paRVZCUEdZZ1FoZ1U5QTlnU1dxc2xTY3RpdGJXZDFMZHE0VEZLT3M3eWNHcTVPZWFUeV91dDZIcmVYS0pYQjJpakVkcGJWMjhUNnVvWUVpUTg4eDlscml0bHRkbEtfb1VILWFKUjhzdUZEd2g2STAtNVo5QQ?oc=5",
+     "source": "TradingView",
      "type": "news",
-     "published": "2026-12-08T19:10:12+00:00"
+     "published": "2026-12-09T08:42:18+00:00"
     },
     {
-     "title": "France rams social security bill through parliament as Le Pen's R",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ0xKY3ZKUlVxZVJfNGw4NFAyZWYwMEFZSnREWW1GN1gzb2R1NHpWWlUzcF9oMVVGMHRnOElIdWNhQ0J5MEVPLWJoOWJ6N0VQVTRLQmNTelhaRDhEVEQ5Q2c5QUxFZmtLQmNrbG9JV2VEVWNkelFPYnhHZE5WU3hlWnE4c1N5aUQtdXItaHJDZzZPZTBJSE90d1doQlhwVjQ?oc=5",
-     "source": "Global Banking & Finance Review",
+     "title": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
+     "url": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+     "source": "The Block",
      "type": "news",
-     "published": "2026-12-08T15:01:39+00:00"
+     "published": "2026-12-08T22:16:53+00:00"
     }
    ]
   },
   {
-   "title": "DeFi total value locked falls 17.2% to $56.3 billion in six days",
+   "title": "Tempo Forms Post-Quantum Readiness Group with Stripe, Coinbase, Uniswap",
    "outlets": 3,
    "topics": [
-    "DEFI"
+    "DEFI",
+    "Quantum Security"
    ],
    "items": [
     {
-     "title": "DeFi total value locked falls 17.2% to $56.3 billion in six days",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaVZpeTloOVZBc01GWmd4b2xSZXVMa2VlS25sVXEzYnNRdjRkV09YNjR6ZHpGdGlNbFlQZ1BpTmo3Qlo3NjVFZkdhUjR6OG9sOUgtN1l1WldibmE5UHNxRTZMSzRRMHJfdnhTMWo2MndQMFE3S3p0WVdLd3pRYzJQMHVUekVLeWJOM09ZeWtDeU5UMW8?oc=5",
-     "source": "PrimeXBT",
+     "title": "Stripe, Coinbase and Uniswap lead 28-member quantum security push",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZmdoWU1ybWlMX0RpcldfOXJvY29zQkFlM1RpSHBVMWttV0lXeDJGTXJkMmxVWGtZZVVDVkZ2NkdWMnJVNmpUWkFhV0FKQ1F3QS1EblBUYjNqRUZ6bjR0MlNKX3psc1hDczZucElqX1VXSGJrYVhabXA1NnVtM2xBRTJlY0JMUnF0Skt2dlVDS2VPb0xZWFRCOVhuVzEyRFY4QzEyRw?oc=5",
+     "source": "CryptoRank",
      "type": "news",
-     "published": "2026-12-08T18:01:54+00:00"
+     "published": "2026-12-09T06:07:14+00:00"
     },
     {
-     "title": "DeFi value locked falls 17% to $56.3B in crash week",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTeXY5Z1JJWXZlTW5yLUs2ekQxd2hxelZhWUtjSE96Qml2eWpILTlRdWx2NnptRnRGaEpLUUp3MFhxNUxGTVUwS1ZybG9vTlJtYjlXaVQyTGdaTUNoV3lIQmpLVTA0alB4NTZyRHNGLVcwQQ?oc=5",
-     "source": "Crypto Briefing",
+     "title": "Tempo Forms Post-Quantum Readiness Group with Stripe, Coinbase, Uniswap",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSjluSENOM0F1YzFsaE1ZQk9kNURlX0dfMUNtS2NSeXhPR0xGdEhfMi1BY29uVWp2VFVpTzRnaFZBa0NMRl9CajZFbUo1aVNUVklhdEhGVlUtMjg4VnBCZlc2cVNydWdPX2hMQ205ejdnbXBIdGc4YldwMXMycHFxNmdiaVE0RXpzTUpxRVJXVkxsZw?oc=5",
+     "source": "Briefs Finance",
      "type": "news",
-     "published": "2026-12-08T17:57:12+00:00"
+     "published": "2026-12-09T01:00:00+00:00"
     },
     {
-     "title": "DeFi\u2019s Total Value Locked Falls Below $60 Billion",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX2VFWHhCN2plREZHdVFhc0F3V0k5cGt5TW80S3puSWNkbEM0TVdpSllIYmdpMEdsWnBZLVM0M1BtdUpGNVJyc1dxc2xEeEg4VFBhMnA0dXE5VXhFTzZyUXpscHBBV05YeERNWmNnR2FMM1hyblZUeDhYZ0s2Um41NjF4cUNUT3c?oc=5",
-     "source": "The Defiant",
+     "title": "Stripe-backed blockchain Tempo launches post-quantum security group",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa0VYY08teXFsSUhWVUMtV3BjZ3hrS3ppQ1B1UENSOVd2d3JZNmhEdTFldUxPbXBhZlBCemZud1psR1VCZVBKdk94RU12TE1HWFE3ZUpxQ09zc2VlREItc1lCam1Nb2Rnc0VON0JYNVlpYmVOOV9zWE1WWE9KbDJaZ2U5UWhpd21GRUxJOW9QbC04RUZ2eUtZYmtfNTNLNGdrZm9YT3poam1nTG80dmdJ?oc=5",
+     "source": "Finextra Research",
      "type": "news",
-     "published": "2026-12-08T12:38:48+00:00"
+     "published": "2026-12-09T00:01:00+00:00"
     }
    ]
   }
  ],
  "events": [],
- "headlines_served": 21311,
+ "headlines_served": 21396,
  "trend_candidates": [
   {
    "key": "ethena",
    "term": "Ethena",
-   "count": 11,
+   "count": 10,
    "sources": [
     "CoinDesk",
-    "CoinGape",
     "CoinMarketCap",
     "Cointelegraph",
-    "Crypto.news",
+    "Crypto News",
     "Cryptonews.net",
     "NewsCord",
     "The Block",
-    "Yahoo Finance",
-    "bloomingbit"
+    "Yahoo Finance"
    ],
-   "baseline": 1.27,
-   "ratio": 4.84
+   "baseline": 1.6,
+   "ratio": 3.85
   },
   {
-   "key": "ethena labs",
-   "term": "Ethena Labs",
-   "count": 7,
+   "key": "labs",
+   "term": "Labs",
+   "count": 9,
    "sources": [
-    "CoinGape",
+    "BeInCrypto",
+    "BigGo Finance",
     "CoinMarketCap",
     "Cointelegraph",
-    "Crypto.news",
+    "Crypto News",
+    "MarketWatch",
     "NewsCord",
-    "Yahoo Finance",
-    "bloomingbit"
+    "TradingView",
+    "Yahoo Finance"
    ],
-   "baseline": 0.93,
-   "ratio": 3.64
+   "baseline": 1.45,
+   "ratio": 3.67
   },
   {
    "key": "sec",
@@ -3035,11 +3436,24 @@
     "The Defiant",
     "TradingView"
    ],
-   "baseline": 0.8,
-   "ratio": 3.33
+   "baseline": 1.01,
+   "ratio": 2.99
+  },
+  {
+   "key": "quantum security",
+   "term": "Quantum Security",
+   "count": 5,
+   "sources": [
+    "Bitcoin Foundation",
+    "Cointelegraph",
+    "CryptoRank",
+    "Reuters"
+   ],
+   "baseline": 0.81,
+   "ratio": 2.76
   }
  ],
- "baseline_days": 8,
+ "baseline_days": 7,
  "sources": {
   "CoinDesk": "error: HTTP Error 429: Too Many Requests",
   "Cointelegraph": "ok",
@@ -3047,8 +3461,6 @@
   "Decrypt": "ok",
   "Bitcoin Magazine": "ok",
   "CNBC": "ok",
-  "MarketWatch": "ok",
-  "Google News: Bitcoin": "error: HTTP Error 429: Too Many Requests",
-  "Google News: NYSE": "error: HTTP Error 429: Too Many Requests"
+  "MarketWatch": "ok"
  }
 }
