@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T07:09:43.468174+00:00",
+ "generated_at": "2026-12-12T12:05:23.440287+00:00",
  "first_run": false,
  "topics": [
   {
@@ -14,7 +14,7 @@
     "Tether",
     "GENIUS Act"
    ],
-   "item_count": 33
+   "item_count": 34
   },
   {
    "name": "RWA",
@@ -31,7 +31,7 @@
     "tokenised",
     "tokenisation"
    ],
-   "item_count": 18
+   "item_count": 21
   },
   {
    "name": "Ethereum",
@@ -52,7 +52,7 @@
     "BTC",
     "Satoshi"
    ],
-   "item_count": 48
+   "item_count": 81
   },
   {
    "name": "DEFI",
@@ -71,19 +71,7 @@
     "yield farming",
     "lending protocol"
    ],
-   "item_count": 14
-  },
-  {
-   "name": "FDIC",
-   "kind": "trend",
-   "aliases": [
-    "FDIC",
-    "FDIC Finalizes"
-   ],
-   "first_seen": "2026-12-11",
-   "count": 10,
-   "ratio": 4.08,
-   "item_count": 23
+   "item_count": 11
   },
   {
    "name": "ETF",
@@ -92,9 +80,21 @@
     "ETF"
    ],
    "first_seen": "2026-12-12",
-   "count": 7,
-   "ratio": 2.99,
-   "item_count": 7
+   "count": 9,
+   "ratio": 4.34,
+   "item_count": 22
+  },
+  {
+   "name": "FDIC",
+   "kind": "trend",
+   "aliases": [
+    "FDIC Finalizes",
+    "FDIC"
+   ],
+   "first_seen": "2026-12-11",
+   "count": 5,
+   "ratio": 3.72,
+   "item_count": 24
   },
   {
    "name": "Ledger",
@@ -105,7 +105,18 @@
    "first_seen": "2026-12-11",
    "count": 6,
    "ratio": 4.81,
-   "item_count": 6
+   "item_count": 22
+  },
+  {
+   "name": "Act",
+   "kind": "trend",
+   "aliases": [
+    "Act"
+   ],
+   "first_seen": "2026-12-10",
+   "count": 9,
+   "ratio": 2.9,
+   "item_count": 13
   },
   {
    "name": "Fed Raises",
@@ -116,10 +127,465 @@
    "first_seen": "2026-12-10",
    "count": 5,
    "ratio": 5.0,
-   "item_count": 0
+   "item_count": 6
   }
  ],
  "items": [
+  {
+   "title": "Analysis: Bitcoin Sell Pressure Around $52,000 More Than Halved",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rQWdWUzhqR0VZRlhVR3JXUXF2bUFEOGd0TDg3S05NNHY4SnNiZHBMcGh4NzYzemk4cFNZVXB3elRsTzBhTXg3N0EzQ2NCZ3UxcW5LRg?oc=5",
+   "source": "bloomingbit",
+   "type": "news",
+   "published": "2026-12-12T12:00:59+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50RHg2VExTSjEwQ3JWMS1GOGFoLW5mbGFQY0xKYVcxT0RSM0NGQ1JnbU9TR0lmeHFISnR0T2FMYW9OOHZ4UV9VaU1SaHl3TGVPUUk4azB2cGZEdWdzRTkwcjdXdnJ5SktiU1BLeUp3N1hyMVYwX2ozTVhXVjZJdEk?oc=5",
+   "source": "The Hacker News",
+   "type": "news",
+   "published": "2026-12-12T11:48:00+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Ledger"
+   ]
+  },
+  {
+   "title": "Bitcoin at $50,000: Is AI a Real Threat to Its Encryption?",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDktNHc0Yzc1ajVldkc1SUJkelpvdHFlQXlSQmJwV2gwbElGNGk1VHVOMkktckc5cUhESlN1NjhYV3BhVG05NTRLYnkxa2RldEFXcFRXLU8zblc5NGxfSUVVWGZZRFVlNDNjZWJLZUswdGFCbTJUeWV3T2xzamwwNlpxNU5lV0FJWVI5bnpBS0lNdFY3ekZCUEh5QktmT2lNYUtB?oc=5",
+   "source": "The Motley Fool",
+   "type": "news",
+   "published": "2026-12-12T11:47:02+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Fed Raises Rates as Job Losses and Inflation Keep Bitcoin Under Pressure",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5INTg2WHI3SzN5LWliaktFd05GMlA4QzdBU0QyaEJ3RmRBU3JqbVpURzFqT1N0b1FiMUZRYm1zS3V2T3hpNTVNX2ZrUnhrQTNIS2FGX2kwSEZSZw?oc=5",
+   "source": "www.tokenpost.com",
+   "type": "news",
+   "published": "2026-12-12T11:36:39+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin",
+    "Fed Raises"
+   ]
+  },
+  {
+   "title": "Vitalik Buterin says \u2018cybersecurity apocalypse\u2019 makes encryption backdoors a worse idea",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNFZ4UjJqQmk4YldEOEtOeWRnR19Xa0Z3TERSWWNNSGRVMzBwdHdCSlYyU3BNYVRuenc3RGp5YnVRNXVjSVNCUXo2bjl4NnBhSW03Wjl5b2s0dmtXUlNYUzhZMTc2bW1kYlZPQ2VPTEdyMGtySGcwMUdxb1FxWU5QVXczZ1ByX0djaGc?oc=5",
+   "source": "Crypto Briefing",
+   "type": "news",
+   "published": "2026-12-12T11:35:27+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "Bitcoin ETF Inflows Return as Small Wallets Add $800M in BTC, Analyst Calls the Rebound a 'Nothing Burger'",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wYzVUUFJVODlBcHdUckRqSk01VEpaVWc4Wkp4RGcydEViN0ozSHIzOEl6VEFMVFFNR20tMFRING9JbjBnWXk2NFBJcGwtNGlXRXE3bzhPX1VDcEljWDdVTS1paHdxQUpYWjFKR29EVzdIb0N5NHc?oc=5",
+   "source": "BigGo Finance",
+   "type": "news",
+   "published": "2026-12-12T11:35:00+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin",
+    "ETF"
+   ]
+  },
+  {
+   "title": "The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZHpocEFyVGdKZ25SRktmUjlsSWI0UzlfMXZ3WUlNakFVcUJnMUhtOG1nME5qVVcxM3FzbTlNS1hoaXYtTUFJT1doc1RfcTNwODJuRDlxTjZzaU5RSkx3QWQ4SUswTWdraml6TWFFQXB2MF8zMkVHSFBaYzM4MW1UXw?oc=5",
+   "source": "CryptoSlate",
+   "type": "news",
+   "published": "2026-12-12T11:30:40+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONTZKWi01TDBZX1Y0cExzNHVoOTJQSURtTm1pU1gtN2NDSXBZUF9DdzVKV3VXekpQamN6VUljWi1hWk5MTTdYMXN6WWRtUTNaOWxxNnUwMDV3SnBkZXZWMlk1YW5HUnVKc1VrOWZ6Y3hlUUVvMzdZUUdUR1lVa0d1djhzbTdPV05NOTJCQ1RFcGtOdng3bmN0OA?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-12-12T11:18:01+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Ethereum",
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "BitGo CEO Says Bitcoin Would Recover Quickly Even if Satoshi\u2019s Coins Were Stolen and Sold",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ycDFadzlkOGlUOE13YXBhbHRsRko3MGZKTjhoQlJfY2g4TDBjck5hZlFiZUs2NG5WcmM5Q2dhLThQYnJMYkt4Z0d6VmNDa0YteUNHa2hHVXU5b3ZSOXI1dHdlUkNRdjVMVlpIMUJwZVFDUENiemRUejI4bE53ZUE?oc=5",
+   "source": "Kriptofoni",
+   "type": "news",
+   "published": "2026-12-12T11:14:00+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQXBuOUtGb0lpOEV6bUhmTmgwS2lUdFhTNXp5VnZNTTRrMzNGNjdSQXJnWC1wTE5pN2JZTmt6NGFsaU5wNG1kNThmZ0lZR05ja1Y5OFBaTUZKWjk2eUJPcUV3bVowZGlmekEwOGlfRW52UGljVnp2Z0ZLbzVkMzBZNkFXVkdDckJmVkgyYWczVGU3U0otS3FySW1PY21qVjBwWUJtNXMybXh6ejYtNHlGNDBGcWN5X0RGRk0wOFJtck0ybmpiX2llQUpPYlkzQnB0b2lBOGlVR09hbjlIQjF4WHhQaUYxLURaUS1fNlBjS3o?oc=5",
+   "source": "TradingView",
+   "type": "news",
+   "published": "2026-12-12T11:08:51+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin",
+    "ETF"
+   ]
+  },
+  {
+   "title": "Ledger fixes private key flaw: Are user funds safe?",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5MVBBLUxjVExMd0hmOFd5NmRUVEg4aW5CRTh5UEhYZTYxR2FLanRuR3o3T0tzcTZfUDFzU3Q0aWxRdGcyS0dKY2xtZTYyVjJiY2dkdURxaW1oM2V1cHZUU01NMHNJOHpSSUpKcGI1R08xVEFsbV9wd1RMX3hNRlU?oc=5",
+   "source": "Crypto News",
+   "type": "news",
+   "published": "2026-12-12T11:04:56+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Ledger"
+   ]
+  },
+  {
+   "title": "Bitcoin falls nearly 7.5% in a week as death cross puts $37,500 in focus",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWmV0S0UwbW1kWVZjRWc4U2MyeUY0VFU3WUd4LXlVR2QtZVpQMXR3LVVqQmNvaVZ1QTZJNDBlQld2Z2RpX1VkRmROQWZSZkVuUXpGNjI4STNFQ0p0TDE4V20teDByRzRYdlFELUhiYU80WnIxRVNpZGhvZWtRemN5MVRLVFU2czM4XzdMNlNTSGF3Rzl0SFNLcjJqWDk?oc=5",
+   "source": "PrimeXBT",
+   "type": "news",
+   "published": "2026-12-12T11:01:41+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "ONDO Price Eyes Recovery As RWA Assets Top $4B",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDQUNGbUxFblZMZXB1STVTeFRpZ0FfSk9QajBsalBsTmFiS0g1X2hZakJNN2pwRTNQMDBEaG9sZ1VkSk9rQmFKQnJRa3hBOHVJOWxKQ0k2V2VKZWhTek0zemdINlllckFydzRBMTN3ZWhWVllHSVZ4d0lFcFZLdw?oc=5",
+   "source": "TronWeekly",
+   "type": "news",
+   "published": "2026-12-12T10:54:30+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "RWA"
+   ]
+  },
+  {
+   "title": "Bitcoin Developer Says Future Crypto Overhaul Should Include Stronger P-521 Elliptic Curve",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqX0E1NDZsaC1ILVBrbnh5eXFoOTcwcHN1VUYzcWVIS1dfcGE2RkVqUE02OXE4N1dIcmhqcnJHTklsUjNxWUlfLUZjTzVQRGVtSnJEcQ?oc=5",
+   "source": "bloomingbit",
+   "type": "news",
+   "published": "2026-12-12T10:40:58+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qYnBLRjdSWXFjU0xDUE1pZkd0UGY1Tm5TTUJCcG83Vm8xN2hNZXM1ZXBTX0RxM2JUWGRIRWZBWk9ldzNrMlBBajZlUGJvR3NyM3UzSmFaZDNqN282MTdXTEVhdHBybTNkdHUzV0dzRQ?oc=5",
+   "source": "BeInCrypto",
+   "type": "news",
+   "published": "2026-12-12T10:26:45+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin",
+    "ETF"
+   ]
+  },
+  {
+   "title": "Solana DeFi Protocol Hylo Loses $9.86M in Flash Loan Exploit",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVWFnNzVSMnhlams1UEFYOEdEaDdmcWJ4Z0ZpTlBkVlZQUWdUSDA4STEzTUJrYkozZzNkVFVjS2piVTVaMUZDSVhJVEFZOXJ2RlBlbU53Tksyd1A4VFJHMGpVeUNKZlp5YjJNcnplYVYwYnFXcVh1ZW9iQUJ2R2hqZy1RcW1iczFE?oc=5",
+   "source": "CoinGape",
+   "type": "news",
+   "published": "2026-12-12T10:25:39+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "DEFI"
+   ]
+  },
+  {
+   "title": "Fed Raises Target Range to 4.00%\u20134.25% and Signals More Hikes in 2027",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQRmhKQnFLaGR2dTdNR3RXcGhyN2w4SmFfQ0tSV3I0S1Vwa1VLNGwyUHJ0TDdUOG9SQWlOUTIzZzFkWnUzUUdySmZBRmJWN0NIblB3RG1aSlVXNzQ?oc=5",
+   "source": "www.tokenpost.com",
+   "type": "news",
+   "published": "2026-12-12T10:21:37+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Fed Raises"
+   ]
+  },
+  {
+   "title": "Fed raises rates, signals more hikes in 2027 to fight inflation",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOczU2bDdSQjFyRHFFRXBzWEQ1d3FfSGJENlpWZmdhRFhqTW1OUGdaRGcxN1lINjJhZjY4YldvVTZnOUhidTJXOUpjZHM1RGI1U3IzREhaV0NidWVXZ1pkYkxwdE55OFZDR3pXV1ExNkFkeEh5Wi0weDJxN1Y2VTNlQzFod0g3Q3ZSdTdHSk9hdUZPa0p2?oc=5",
+   "source": "Crypto Briefing",
+   "type": "news",
+   "published": "2026-12-12T10:19:51+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Fed Raises"
+   ]
+  },
+  {
+   "title": "Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)?",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbjZPV1NTQXpuY2xaRy1pTXp2M3h4bW1uS3dURUVwTEs1MzBOcE9vdWNTaDFPeURNQ1dNUnozblVlYkpzdkViRkZPbUdNVFl1anEtYS1BaTBQbFNYc3EzelQzMVhLa0ZWYldFSG5pVXRXbmtfS2toTDJMYTdCRnpvV0U5ZEwzWnh2WVh1YVl5aEFMUGtRZFN2ZG1saw?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-12-12T10:13:16+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Ark Innovation ETF buys AMD, SpaceX and CoreWeave shares as all three fall",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2s5V3FueWdFaEtEaXBITHVyWUpGdmFCLUhqbXlwdFo0Q3h2OFgyanNVUXFxakZDMFgtX3FPNEpENnlGVWVGcHpzUG92OEZuTHpZU19JWEVGWUhXVnFiNXhXUTRqd3hRRF9ZaXIzLTFWVkQxdlRMT0w4cm1xSU1tb0VERTNLT3RKU0htTm9DLWJrajNvNjlRVW1ibS04N0xpZmc?oc=5",
+   "source": "PrimeXBT",
+   "type": "news",
+   "published": "2026-12-12T10:02:14+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "ETF"
+   ]
+  },
+  {
+   "title": "Scaramucci says Bitcoin may drop into the low-$30,000 range",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZzhEVmdHQjRzZVZuZGNYWXlqdjg5MUo0N1dtOHRZMWZlR1dNeHd3WkV1VEp4Y0o4bUpaYXRWeUI2azR3eDNVU3dJWG02V0tmZFdORG9xcVVlRkV1cjI3ZWdSb0U5VnhzNGhOVDlVTzhzdmZvLXYtQkZ4aHJGblFGUTJiZ1FhRTFINWlFVw?oc=5",
+   "source": "PrimeXBT",
+   "type": "news",
+   "published": "2026-12-12T10:02:10+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Ledger Completes Probe Into Security Flaw, Says It Will Support Users",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54bGhSeWNyTFV5QXRWS1ZlQ1d0QmtnMGFtTDc2M3BsYzZRZ29LcElzM3FfbUZVbWlqR19zWGlEcHBZYkh6V1VxWlFBSzg4QWxGTkZYSw?oc=5",
+   "source": "bloomingbit",
+   "type": "news",
+   "published": "2026-12-12T09:46:52+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Ledger"
+   ]
+  },
+  {
+   "title": "Arthur Hayes Doubles Uniswap, Hyperliquid and Other Crypto Bets on Liquidity Expectations",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UdVAzOHQzd0JXZ1Ryc3MyYnVON0dRYkFPcU8xNlVsOWVDT2lCaGVuTkZXcnZ4UlJ2SkVSMzdZRzB6N0REWFpyakx3d0F5TXd6VUJRTQ?oc=5",
+   "source": "bloomingbit",
+   "type": "news",
+   "published": "2026-12-12T09:32:41+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "DEFI"
+   ]
+  },
+  {
+   "title": "FDIC finalizes GENIUS Act rule letting state banks issue stablecoins through subsidiaries",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjJla1dHV2ZGWmhxWnFoX3BocVBRM1pXSU9SN3JtcFVDQ29OY2lGeHBSQjlIcHpMa29Gbjc1Z1daN0hLTkJWZzFhTHlIOTJsaHBRYnJuR2ZnTC13WjVuOU5lZlVqNlBMWkRyUmlYZkhDMVhiOWNTeG5VSUlFZzhwdUVUTXE2cDVnT29wLTlsMGRJMHhyR2ZQUF9LWG0tbVZ3LXVyNDNoU1FVemxQWEJNRElVRTFJMWZM?oc=5",
+   "source": "Startup Fortune",
+   "type": "news",
+   "published": "2026-12-12T09:27:22+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Stablecoin",
+    "FDIC",
+    "Act"
+   ]
+  },
+  {
+   "title": "Scott Melker: Solana DeFi protocol Hylo pauses after exploit drains 9.86M HYUSD",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYXptaHJweEtfQXdkMmFHZ24zcEF2THZ3SmdIendZdUpfN2tBeFJvaFpxYU1LQzh5OEtFampROUIzNUpoZzZCX2ZjM0I3bGNRZnZLdWlnMnVBRUtRSTkwZVEtT2NOMnNtX1lfQU1OT05NUjQ3Mk03M1JuMGc4dTVVUDFMYw?oc=5",
+   "source": "Traders Union",
+   "type": "news",
+   "published": "2026-12-12T09:26:10+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "DEFI"
+   ]
+  },
+  {
+   "title": "UAE, Jersey and BVI Emerge as Top Tokenized ETF Issuer Hubs With $724.6M Growth",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR0RkdUF1emdXTUc2RXc0cTRPRi03SDNNdHg2U1NPdHZNdUdFR24wZUtJaEdlY1VuSjlUQ1RERGNiS0kzdFZjdGM2RXlhMXJxQUg5SFoyNEFZVm90OEZlSU43STlXamRTZS1BQWl4ckx5VE00ZE42clhSNmFLa0ZCRVZiM0dWRUhkQ2lON2hvbWRBS3p6?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-12-12T09:23:24+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "RWA",
+    "ETF"
+   ]
+  },
+  {
+   "title": "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report",
+   "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "type": "news",
+   "published": "2026-12-12T09:13:00+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Vitalik Buterin warns US encryption push could make data less safe",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtOWFhMWVIS3VUQndkR1BBdjZJSnN6d1FBR2h2UDB2Tk1mVmhleDI2WFRQclVqMlEydHF2TmxQMURtUFJ4SDhiV2Y0dWg5a1dxR2I4VU02dHBrS2hjbkV2ejZTQjVtNlpyVGI4akNON29TQQ?oc=5",
+   "source": "Crypto News",
+   "type": "news",
+   "published": "2026-12-12T09:11:45+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Ethereum"
+   ]
+  },
+  {
+   "title": "ARACORE and Rudiq sign MOU to explore RWA tokenisation and settlement",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNEdFbmZFZXNVUFpjX3FoTzd3MElHSXBtOFQ4Yk4wQmlVaS1SVmJ3ZHFqQzZZOEhjbGNNc2lFNVZmc0syeHVwWWQxazktLUlsd2lWOTV0Y0xUNkVINnp5VjZOdkppY29YeGFmZTVpMjRHRFVjZlRpS1ZiZm5ubEE1Q2ZFdndsLWN1NFN1Ujk4WWowMGtPZnd0SDZZb1dtaVZFdFRKUDhtTjd5dVJobUQ3U0E0enk3NEk?oc=5",
+   "source": "The Fintech Times",
+   "type": "news",
+   "published": "2026-12-12T09:02:02+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "RWA"
+   ]
+  },
+  {
+   "title": "Bitcoin falls below $47,000 after Fed rate hike as SEC proposes crypto custody rules",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeFlBbzMwTVI5VS01WW9oTm1jVHA0MHdGODdLQ0JPb1JrY1BVWnhSWHZQR3Q3ZkxwZDlvSEJZakttUVF5Smk0aWREMS1vTEdvRmxGaTUtUjNTQ21TeXhzZ090djNvLTg0Undtcjl1MUVpRTBITnk3Yzh0OXVYT0lSbWtFeWduRW5LMEpVaUI4Sm9YeExLNXVrcHZrd3Nnd1dLbzlXMFMtVnFlZjA?oc=5",
+   "source": "PrimeXBT",
+   "type": "news",
+   "published": "2026-12-12T09:01:51+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "1 USDC to SOLVICULAR - USD Coin to Solvicular Live Exchange Rate",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5taU80ZlVUSXpNM2V3dHNHemU3aTR6di1FOThZV2NXOVFmejYyNkR0VVdxdkpkTFJvQ0FBUjBzZEZldDBua1VSa0RWV3NianNob05pOXVhRktXbHlZcF9tQUZxVTZHVGZFWE5jRk03NkZsSkdNYmo4Z255MFE?oc=5",
+   "source": "Bleap",
+   "type": "news",
+   "published": "2026-12-12T08:49:26+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Stablecoin"
+   ]
+  },
+  {
+   "title": "Scaramucci Says Bitcoin and Ethereum Could Beat Traditional Finance on Security - Apple (NASDAQ:AAPL)",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWEVHVU5QZE8xakkyblkzaXJnVmFpUTRsMS1JZkJLeFpzU2xncG16RmJrWVFtNlVJVy1xWUxGT1hLZHVsOFJUeTVCbGdIOGh3a25HRm5sbGV6SVlaRUtFYWJpUHk2RDRKbV9MN0FtaUFUaDc5WmlKQ3ppMnVpaDA4SU1zT0FHckx6bGZXWWxvWHExUTYtaGMtOGhzQVpEUzJnYVEtVzZtbUlPUQ?oc=5",
+   "source": "Benzinga",
+   "type": "news",
+   "published": "2026-12-12T08:26:23+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Ethereum",
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Anthony Scaramucci Says Bitcoin, Ethereum Could Become Safer Than 'Legacy' Banking After Quantum Transition: 'Greatest Cybersecurity Risk Lies...'",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPRWVWQ0NVcFZtd3dSTkdQWlh3QjFja2VCeGdNTU13UU5jT3V6UG1xLXQtNzhwd0Y2YzhVNDFDZlZPNk9xaFg3a0J6eHRfVk4tcTMxWDRxblhSSmtSd0ltcUpSa0VDdWh0QlliMWloOHdXLVI2Y28tdGNwd1FqbWlCaERHVXVIM2RhbEZwblRIVTdBSXlvbFlKS3V5czY1dFJ0UklnNFlfRnc5blJsMlVveWp6NXd3RVlQRC1KZTZtVV9xWmR2VV9pZEN3VlNGNFdWRnQ1ajlqd1dLN2R5dWpVQU0xQkF4VmpmaTdQTXJRNHVlVU41eDhVenVMbmJTTDFBS1RRMXVoei1oZEptc3Q0Z3RKZEszV0FLcFU0M0hHal9iUQ?oc=5",
+   "source": "TradingView",
+   "type": "news",
+   "published": "2026-12-12T08:26:23+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Ethereum",
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Ether ETF Flows Turn Negative as Fidelity\u2019s FETH Sheds $43.0 Million",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdUhlX1dIMEYzMkwyWFEya2tlMnBJV3JnQk9KdVh3RF81NS1IRjItRm91cjExNndHVk00NXdCcmxoY3AxZ3ZGUHN1TTRXMXNXUUktcEh2SGhQcTVneTYzcVFQUmQ1eTVMUjhYaDQ1UjEyRURQN3Z4dmVFTzRJUFVvM2lJOTE1NHdwSUpGTUJYLU96dllqcHVIVw?oc=5",
+   "source": "PrimeXBT",
+   "type": "news",
+   "published": "2026-12-12T08:02:04+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Ethereum",
+    "ETF"
+   ]
+  },
+  {
+   "title": "Goldman Sachs Pulled Bitcoin ETF Plan After Buying Manager of Similar Fund",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOdmpSWWhNTVF5NnhEWlB6WWNueWZ1T004aTR3U0JnWGl2MWJpUUhXWTFuaFRUNnlNakpFNm9uVjNPd3dWM21MNFlLTzNZbkM5OXN6LQ?oc=5",
+   "source": "bloomingbit",
+   "type": "news",
+   "published": "2026-12-12T07:46:09+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin",
+    "ETF"
+   ]
+  },
+  {
+   "title": "Goldman Sachs Abandons Its Bitcoin Premium Income ETF, Says \u2018No Plans To Proceed\u2019 \u2014 BTC On Track To Post Second Worst Month This Year",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPUHQwQTUycnQ1MzVLX1haYmYyTzkyMlhVTnJ2YzFXMVdhOGZEYXFIYnJZaVBTSG44NDNsVzVtRXRxS2hPVmhmcFZvT3R5RFU0dDlGclUyM0hMZXlZVFJfb3hTS0plaVpwRDdKaWI3WllzOGtDOFQ0QkkyUlFRdUZqdVZtVkpKWlNnaXNvVDVKTENVUmZ6SDVXUE1Ra3R1U2J5SFRXVW5LaGZneTk4Ui1pOFZ6dTY3YVl6bEthdVc4d1puTWtRVEFfSkdPZXlWcGtoV2d1bkdjdGFaRWx4dW4yWnhjQzdTdzBXMEJFZHNIelZNckNZSWp6WGxLVXRoUDJteVRnd21RQ0RadkNmdnZTRFVSNVNfRzhm?oc=5",
+   "source": "TradingView",
+   "type": "news",
+   "published": "2026-12-12T07:38:00+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin",
+    "ETF"
+   ]
+  },
+  {
+   "title": "Hylo Loses $9.86M in Stablecoin After 12-Second HyloSOL Pricing Attack; Offers 10% Bounty",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZY0FMcEdWSWhCNGtkSEY1bGNjVC1kVGFLdnJENVoyTXNNNkVoaGFlNmg1TExvd0ItNzR5QXMxcGJwby1WZ3FCbEZzMXA0R2gySGlFb0lwdTE0Nm5TdlZoQXBnZEZWVEltNjVSUi1fbW5TVmdhUWc?oc=5",
+   "source": "BigGo Finance",
+   "type": "news",
+   "published": "2026-12-12T07:35:00+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Stablecoin"
+   ]
+  },
+  {
+   "title": "Ledger Users Warned: Older Firmware May Expose Bitcoin Taproot Private Keys",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVDBleHlSX0lxYUtja2tNODRVXzYwZGJ6bFhYUXBqRzg0aThGaUVrV3ladi1RRVQwMTFUQzJ1RzBSdnd1OThqS3c3V3JuS3pKa2xqWW92VkpydnpKS0MzVU9jMnpfMVRYQnRDU2QwdVI0ZGRsTGU3SUozM2pKWGQyUnpXS1B2MGRrT1JJMW1ZakZxbUNsTzlCUDZxRVp0MmRkalo3Mnd5SmY2TWFWd0tRUG5B?oc=5",
+   "source": "CryptoRank",
+   "type": "news",
+   "published": "2026-12-12T07:20:36+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin",
+    "Ledger"
+   ]
+  },
+  {
+   "title": "1 USDC to ZHONGJIB - USD Coin to Zhongji Innolight (bStocks Tokenized Stock) Live Exchange Rate",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xV0xMa0d0Q1ZMb2NrYXdrU1hmN1FtZXBWZ2gybFh4YnMtNk4zd2luakJUYTZiQVF2enp6b044Vkd6QlRKTW51ZWxZQUlQV1lHVUQwX3JSRzFjNFFNNGtvT2M2TWU3R1BvN1F1UnhSWGRCUjhic056LWpB?oc=5",
+   "source": "Bleap",
+   "type": "news",
+   "published": "2026-12-12T07:14:25+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Stablecoin",
+    "RWA"
+   ]
+  },
+  {
+   "title": "Bitcoin ETFs Return to $571.3M Weekly Inflows as Fidelity's FBTC Leads",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWliazIwZGNnNDBsNWVmUy1KX09xYmV1NXE4UjNqY0ZaN1ZzcXVWcmxCOVQ3d2VDYmFySDdHYW1sWDlnNENJUE5sbVBFMEhfNEN6WTBxVnU4N3h5VFlndkpMdEcxbzdvS0M4NHN6WGNjbzhMaXh0QldubS1UeVpvR3R2bHpMWXJDQmJYaFQwMnkzY19DU0dZR1I3MA?oc=5",
+   "source": "PrimeXBT",
+   "type": "news",
+   "published": "2026-12-12T07:01:55+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
   {
    "title": "MetaMask to end staking services on Jan. 31: What happens to ETH?",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TaTVGQ05Ld0JlVmk5MDlLclVRazNRdFd3cTdSQlJnM2tJeGlaZjBIbjBQRkhmVzhFbE9UMmZXTVc5cjhYSFVHeWE3Nk5vdnlmVUNSaTNTUEFRN3hxNUhQbmZ0UHBOSm9JYjk5akY4eVVjVndNa1E?oc=5",
@@ -129,6 +595,76 @@
    "first_seen": "2026-12-12T07:09:43.468174+00:00",
    "topics": [
     "Ethereum"
+   ]
+  },
+  {
+   "title": "Why Bitwise Is Publishing Its ETF Addresses",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSVZyNzJ1OHRjV195LTdyXzFfMXgzMjk4bXl6cmRwaTJoeFo2TlNtY2UxOFFDQjloM2J2VWVNSExINVFnXy1VNWctdEVPdlllQld1a2FkcUFFWmtCd0Z1RzNEdHFzcklab1BEbHlWaGhOMUdHYmZhSndYbGpHX3RzYlJRQWRRc1Jia0tGY2VB?oc=5",
+   "source": "CoinDesk",
+   "type": "news",
+   "published": "2026-12-12T06:59:12+00:00",
+   "first_seen": "2026-12-12T07:09:43.468174+00:00",
+   "topics": [
+    "ETF"
+   ]
+  },
+  {
+   "title": "FINANCIAL INTERMEDIARIES\u2014FDIC adopts GENIUS Act rules and reporting forms for PPSIs",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQM0k3b3pPYXRZQl9aSDQ0NTZrZUNwc25tZ2UzM0FBUFhqUzdIakx6eVRWczc4QVJEY0Y0Sk5RMWtLZWIzZnZaS1F6OEtaQ2tFdzlYTU9DeVVNV1JMMU1wTXRWNkFjbm9hMm5kSzh1cE43TnR0TVVSWGVXbGRrRnJtWi1iV3BBQ1pjUVE4WU5KV2EyT0ZwWlpJYXBPU25JQXpydlhoOFVVa2NVVWdRS0h0TVlxUHp1eThPaUE4dWRDbjRQU01QOVJ6bDVGbVlYcTVMX1NJYnJQMVI2c24xYkJEdF9BZDZtUQ?oc=5",
+   "source": "VitalLaw.com",
+   "type": "news",
+   "published": "2026-12-12T06:50:57+00:00",
+   "first_seen": "2026-12-12T07:09:43.468174+00:00",
+   "topics": [
+    "Stablecoin",
+    "FDIC",
+    "Act"
+   ]
+  },
+  {
+   "title": "Why Did Goldman Kill Its \u201cBoomer Candy\u201d Bitcoin Fund? A Bloomberg Analyst Weighs In",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSmZJU3BwYVBEZ21VM2pKWXJSQk95cF9lNkJVN3lrY1dOZmpPM19zYnJ5U0QzZ1UxdVczR3lxWWpVMGl2VEFMa0dRTWlLUHAybE80ekoyZGp5SmpUSGtjb2Q3dDNFVkNpdnQxcElaQmkwai1TcFRmMnVHbEZJS1A4clpYWWtZaW1qRU1YejlhakJ5Z1pDVmFz?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-12-12T06:45:00+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Labor Department Safe Harbor Shields 401(k) Fiduciaries Adding Bitcoin Funds",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTkZUajQ2Mm5xNnYtYXZzLVozTl95VEJINFgtS3BhaEdaaTRGRDFMZjg5QlBkSG9TNkdKWDRUdEJuMko3aElQZlZkYTBRYk0wUnpnN1NKU0loblVyM3Y2TjhqNms5UVZYblI1c29CZHFRSTU5b1F3T1JVZnFuX0dfNFBjN2l5V1h2R2RURGQybkxlX0pmeWNkUWNxbXloWFhFcEloQWlfcEpkN3VxQk9MZnU2VGg2UQ?oc=5",
+   "source": "OneBullEx",
+   "type": "news",
+   "published": "2026-12-12T06:40:16+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "FDIC Sets $5 Million Capital Floor For State Banks Issuing Stablecoins Effective January 18, 2027",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZWFMZFdvUlloVmhmRkZzMXFjZkpxYmhvLXV3VUV1QlAxZWxsTjRRMFRyUG0wTjhvVXN5SWlzUjJBOWNJbWRaMmlVdk91UE1JYWxOYjZwb1R5dkpMZWk2dmNPT05mQ0JnM3JRTWpYMXZFWDFoR3cwZmxlWDdUWTV6elFpNlIxWFY5OVJqTFlqSjNaYXNtelVtNDJ3NEl3YlNxRDRlRDh6R3lQVExpVjl3X2xtX2xtbFlqYV9wTHYyRzBORlZSaERTdk5lS2UzWXlW?oc=5",
+   "source": "OneBullEx",
+   "type": "news",
+   "published": "2026-12-12T06:40:14+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Stablecoin",
+    "FDIC"
+   ]
+  },
+  {
+   "title": "Ledger tells Taproot bitcoin users on old app versions to move funds now",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1ZFdmVwcEVwZW9nWldGX3FIcmk5LVpTdGxsMklzSnB2V2w2MWRDM2ljZ2VSTGg4YTVXZUNoZERVZFUxZ1BlOG9NR2FYTmE5Q0tueHV4YzUwbm44QmJvWUtMZkhhZTc2dk4zZU9KZjRHZWs2UmltbHZxNm12Wl9PTGo0ZmVMekJHYkk1REE3dkFUOUY5d2lndg?oc=5",
+   "source": "MLQ.ai",
+   "type": "news",
+   "published": "2026-12-12T06:22:36+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin",
+    "Ledger"
    ]
   },
   {
@@ -143,35 +679,36 @@
    ]
   },
   {
-   "title": "Texas lost half of its $10 million Bitcoin investment",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUko4WmwzVW5YYlgwLVRRU2NvT0ljYkhxcnBXNHpIRnVCOERGU3VET0RBTExZZDJoN0RGMWZJbTNmb2loRFNRbEQ2eGcteS1XRzRVZWFaQjZtb2FlTmZPaHdMbXlVbFk1VnVZclhkbV9iTVRNdW1VOXNDdm9RVjVjS2RGSV91Vkx3U1J1aThhNEdJcUpySUdQWTlmcG5vMmU3U0E?oc=5",
-   "source": "grahamleader.com",
-   "type": "news",
-   "published": "2026-12-12T06:00:00+00:00",
-   "first_seen": "2026-12-12T07:09:43.468174+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
    "title": "Bitcoin rebounds above $47k as miner distress and capital outflows weigh",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLTZWUHB6Wng4ejFNOHhnZ0FmRjQ3QXl4LWx4aGVGXy04emoydVJEQW9GWTdieVZyNTRPWFVxSFpqYjZPUEp4cGpjeUV6V3BPbkVnc2dEYUwxNWpscDhRWlUxeWRib0VzUFl5NE5zYTlPTjlyMHNwS2otTEpySDF4N1BaSDdGVjNaWTBjNjlPai1iZkxuRUF2WlktTnBuWTFzYTA4WVRQQ2Y0MHVLUDBIb1psd1l4d25RU1JaOGNJbTVjYjYyMGs4cXp3?oc=5",
-   "source": "Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPclZVTG1mNXZVaU1TdDJobl9lMWFhSDJRTEF1OVB1TVB2MWd5ZkhRN3JnaUpWLVBfMExRWTdpalN6WGk3QWJxSGU4UWV6Qmlia1R5SUppMVNCZjRjTjFHM3RlMGlWeTZLbnltam9xalBYcDhtSTVIUlQycEFpQnRIZ3VIMVJmZE50SmVmdnNHaE1WUndNM085VXFlN2lCQQ?oc=5",
+   "source": "Yahoo Finance",
    "type": "news",
-   "published": "2026-12-12T05:56:14+00:00",
-   "first_seen": "2026-12-12T07:09:43.468174+00:00",
+   "published": "2026-12-12T06:15:00+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
    "topics": [
     "Bitcoin"
    ]
   },
   {
-   "title": "US Spot Ethereum ETFs See $3 Million in Net Outflows",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wNkkybkxlb0Ewd1R5Y0VzV1lvWVdiVzAzTmFwM3cxSnZQd3BkNlUtZ2ViMDl2dWFuWnZVM1JtTnNzWXc3cXBuN3hRMGdSTWphNlJLYw?oc=5",
-   "source": "bloomingbit",
+   "title": "Hashcover Would Keep Bitcoin\u2019s Current Signature Curve",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ3RnLUwwQkltZUd2RkRHN0hVQmdtSE1MREhWMFVoSDFZcU5TeUl2SjNZLU5BLW5paTNZZVlfNURFNk04WnZlZFRKOEp5MkZBTmxrMG93MG52VWVJZXFFdl9jX25qRGpXQnZxYU9McGthcGtRVzN6WWE3U2ZvWUlhWkZDQjY0dFNiVDE1WHdFQnI5RVNq?oc=5",
+   "source": "The Defiant",
    "type": "news",
-   "published": "2026-12-12T05:49:26+00:00",
+   "published": "2026-12-12T05:56:35+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Ethereum\u2019s Share of Tracked Dollar Stablecoins Falls Below Half",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMGNjcG5NSUtZVWhleXhmR1dpcnRqT2RnUWVubkNTMTdWNkRjNUk2bG5nSWNva3cwZ2ZuclpVMldWY3hNVlEzRDdfRnVxcjdJclFhbF9lclJuQTc0Z1NRQ1NpZjRkNVVGTlBvWk43OGtnaE5EN0NMTUhQMVdSWTJtYndhdUJ3a01RRlUwSWpJblhoMi1Qa3FMbGxCbERwZE0?oc=5",
+   "source": "The Defiant",
+   "type": "news",
+   "published": "2026-12-12T05:41:33+00:00",
    "first_seen": "2026-12-12T07:09:43.468174+00:00",
    "topics": [
+    "Stablecoin",
     "Ethereum"
    ]
   },
@@ -199,12 +736,12 @@
    ]
   },
   {
-   "title": "$Bitcoin (BTC.CC)$",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYalBFUFM5dEdMN0FRS2FUaFRra2JoT2NsMXRPaHRKUHFtNXk3cGRYUGdqSWRFS2ZVaE93TFh3OC1fRUttLXN0YktqTnhobkZpMHVDTkdiNmFMcjRUemg0cVJVSGVTNFdNNDZ0dTB3TEVrcWZwVE5V?oc=5",
-   "source": "Moomoo",
+   "title": "US Spot-Bitcoin ETFs Post $197.19 Million in Net Outflows",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hLXJOZ0dYUHpBR0tra0xrazlDaF8xczRjcjN3cXRpaFdSenI5MWFTWnQ1amZoY2FTSUg0SE8wXzI2SUhtcU1nLTFWTDRfeGRIc2xNcw?oc=5",
+   "source": "bloomingbit",
    "type": "news",
-   "published": "2026-12-12T05:11:28+00:00",
-   "first_seen": "2026-12-12T07:09:43.468174+00:00",
+   "published": "2026-12-12T05:25:59+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
    "topics": [
     "Bitcoin"
    ]
@@ -221,38 +758,36 @@
    ]
   },
   {
-   "title": "FINANCIAL INTERMEDIARIES\u2014FDIC adopts GENIUS Act rules and reporting forms for PPSIs",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQM0k3b3pPYXRZQl9aSDQ0NTZrZUNwc25tZ2UzM0FBUFhqUzdIakx6eVRWczc4QVJEY0Y0Sk5RMWtLZWIzZnZaS1F6OEtaQ2tFdzlYTU9DeVVNV1JMMU1wTXRWNkFjbm9hMm5kSzh1cE43TnR0TVVSWGVXbGRrRnJtWi1iV3BBQ1pjUVE4WU5KV2EyT0ZwWlpJYXBPU25JQXpydlhoOFVVa2NVVWdRS0h0TVlxUHp1eThPaUE4dWRDbjRQU01QOVJ6bDVGbVlYcTVMX1NJYnJQMVI2c24xYkJEdF9BZDZtUQ?oc=5",
-   "source": "VitalLaw.com",
+   "title": "Genius Terminal Price (GENIUS/USD) Today | Live Price, Market Cap & Chart",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxVlFGaFV1R1A1MHo2aVpLd043VldUNUJxeHhqMHU5UmNPVlk5TDdhT3ZiZkRIVk1HQmRvTi1FbWdSbEp4VzFOYUlPODR1UU43NlV4bnN0ajh4dENN?oc=5",
+   "source": "Binance",
    "type": "news",
-   "published": "2026-12-12T04:18:45+00:00",
-   "first_seen": "2026-12-12T07:09:43.468174+00:00",
+   "published": "2026-12-12T04:59:42+00:00",
+   "first_seen": "2026-12-07T17:09:28.909443+00:00",
    "topics": [
-    "Stablecoin",
     "FDIC"
    ]
   },
   {
-   "title": "Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency \u2014 Echoes Elon Musk's Energy Thesis",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZW5tNHdJX21oTzlKS1JEOFFNdDJ2aW5OcERrYnNrbjhmcUl2RzFNN0hDaHZyLTUzeHFBVUQ2XzFBallzY1ZicUFCUk1hWWZFYmNabVBOSFpfWlNEWVRTRlpIcWVlbmlqREV3M0F2Znkwc0NBbDdkMmE4U1FtbWw4ckY2bm04OVhXUXBOektMZFpWOTdqWWpsQVR6bk1vLUE?oc=5",
-   "source": "Yahoo Finance",
+   "title": "Lummis: Regulators May Use Stalled CLARITY Act",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMzRtcHFNdVNzM2xWMDhpbUJ5cV8wM0E0TWprR25hUTZ1TW1WQmx4U3JVZVZRenlYLVNtRVgtVjg2MENUVlBka1Y1LV83UlpFZDFyajJFWTZ4THE2Z25hZXZ4aElKWDZRNTRDWU5DNEUyR29tSzRlS19PYlFUX3RWRlhJdjlqazRUcno4ekxHZjNuZw?oc=5",
+   "source": "Briefs Finance",
    "type": "news",
-   "published": "2026-12-12T04:11:00+00:00",
-   "first_seen": "2026-12-12T07:09:43.468174+00:00",
+   "published": "2026-12-12T04:30:00+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
    "topics": [
-    "Bitcoin"
+    "Act"
    ]
   },
   {
-   "title": "FDIC Finalizes Stablecoin Rule With $5 Million Floor",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQmEyanlKYjEzX2hlUnUzWVd5SmdxanlyMW91N1RCbldpclJZdkRndW1aNmJQclNyUXJpMmxCM19HVEZvYWZwUFNLZVJlLUNJSE0zQXBQRjdRay10UFktTEN1NGtHYkpYVmFIMjRrMWFVM2M5T1FVSG56RlpwR0ZOWDJLNnNhWEh6bGFHX01oY011azBOeERKaw?oc=5",
-   "source": "The Defiant",
+   "title": "Tokenized Markets Must Earn Trust, Waller Says, With Hikes Through 2027",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tYkFfVUR0NmtJSUNZQ0dGeHVudGNOV0JfYjZ5dV9kWUN6Y3lnVHczc1BVWUlSWlMwNVRsSjA5V2hlTjlCSmlkbHRwV2MtVGxqM2tBazJfbXQ?oc=5",
+   "source": "Cryptonews.net",
    "type": "news",
-   "published": "2026-12-12T03:34:34+00:00",
+   "published": "2026-12-12T03:39:38+00:00",
    "first_seen": "2026-12-12T07:09:43.468174+00:00",
    "topics": [
-    "Stablecoin",
-    "FDIC"
+    "RWA"
    ]
   },
   {
@@ -279,6 +814,18 @@
    ]
   },
   {
+   "title": "FDIC Finalizes Stablecoin Rule With $5 Million Floor",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQmEyanlKYjEzX2hlUnUzWVd5SmdxanlyMW91N1RCbldpclJZdkRndW1aNmJQclNyUXJpMmxCM19HVEZvYWZwUFNLZVJlLUNJSE0zQXBQRjdRay10UFktTEN1NGtHYkpYVmFIMjRrMWFVM2M5T1FVSG56RlpwR0ZOWDJLNnNhWEh6bGFHX01oY011azBOeERKaw?oc=5",
+   "source": "The Defiant",
+   "type": "news",
+   "published": "2026-12-12T02:51:31+00:00",
+   "first_seen": "2026-12-12T07:09:43.468174+00:00",
+   "topics": [
+    "Stablecoin",
+    "FDIC"
+   ]
+  },
+  {
    "title": "Breaking Bitcoin requires computing power that doesn\u2019t exist yet",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0w2WGJkaTZ6c2JnOVVzX0xRT3V4TkI2NkpSQ3ZqdzZEX2J4VzhldmxaYU55UGtDSmE3cklOTTRqWmp0QjJkcVZhelVYa2V5V05ibzhRX1JfVnJsTGRIWmZodWs3WEFYa3NwajV5X1BMa2syZ0h4cUtxbnJOaDJWdVNRWHZ6aWJReEhtWTE3VWZMNXlCOFIteDRkeVdwMExqbnE5cThyYWI1QQ?oc=5",
    "source": "Yahoo Finance",
@@ -301,6 +848,18 @@
    ]
   },
   {
+   "title": "Ledger Bitcoin app update changes how Taproot nonces are generated",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83LVpGRXg3Rml6OUJjR3hkREY0UkVhNDRNX2RFeE5CYlM5d0xfMmJvajRUa2w3LVpwbi13RWxUM0g0dEZWWlZEZzdDOXJxTjZhcUc1dHZVTHBVckZ4LXpSV2VZSEVkX0NmUWlKcmw0RVFzNjZC?oc=5",
+   "source": "Crypto Briefing",
+   "type": "news",
+   "published": "2026-12-12T01:49:39+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin",
+    "Ledger"
+   ]
+  },
+  {
    "title": "Bitcoin and Crypto \u2018Belong\u2019 to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRjRGcXA5Nk1vMlBGeDVPY1BWSGN1NzF4YWtUYVVXN0xucVFNYlZHeEtsQkYtckZzR2hpTU52TDV4cmVldjRDaFp0czI1ZFNaOHU4RXFXQXZib3QxRHZVNGR5TlVXXzJ6eXE2aTJVUk1NUWVwZHg3R20xOVhxS0tiaGhQVXNIZzYyc0ZWamotSHV6TGlLSWEzdlRTTDlUNGY5T2c?oc=5",
    "source": "Yahoo Finance",
@@ -310,28 +869,6 @@
    "topics": [
     "Bitcoin",
     "ETF"
-   ]
-  },
-  {
-   "title": "Ethereum (ETH) Price Today | Quotes & News",
-   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQX0U3dDVxMERQN01pemV3Nm1uM3M4MFJRRnZTaFRtS2psci03MWZhODJHU1B2SnI4RmNob2docC1ZdV85cE9aUnJ3XzdBZEhPVlA0VHJRTWZMNlpjU3BQWEx3VEtxamdUQV8zVnVMdjMtamVHQXg2TUFaZVRubFZvZVlkU0VTOHoxaTk1b2Zla3gtVVJ0NE14UkdBZTJyVC1PYXBHVUZ3QkVsM1N3NnV4NUZFVUxZbVRySzBjNXZUS2hpLXg1YmJMRXNWdG8tYl9vakYtTXhKMExDaEwxanN3dWpFcUlwVnA4MnRQU1JRVEhNYWVEb1gwel9XNkpSX01PZkVXdHBzVHRFZk9PNUYtSFg5NzdnVEljeWNHX3NQOEFUdGdaWEtMbnhJTWhjV0VHTzRmS0xjS3E2UQ?oc=5",
-   "source": "Moomoo",
-   "type": "news",
-   "published": "2026-12-12T01:14:25+00:00",
-   "first_seen": "2026-12-12T07:09:43.468174+00:00",
-   "topics": [
-    "Ethereum"
-   ]
-  },
-  {
-   "title": "Tokenized Markets Must Earn Trust, Waller Says, With Hikes Through 2027",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tYkFfVUR0NmtJSUNZQ0dGeHVudGNOV0JfYjZ5dV9kWUN6Y3lnVHczc1BVWUlSWlMwNVRsSjA5V2hlTjlCSmlkbHRwV2MtVGxqM2tBazJfbXQ?oc=5",
-   "source": "Cryptonews.net",
-   "type": "news",
-   "published": "2026-12-12T00:51:00+00:00",
-   "first_seen": "2026-12-12T07:09:43.468174+00:00",
-   "topics": [
-    "RWA"
    ]
   },
   {
@@ -369,25 +906,15 @@
    ]
   },
   {
-   "title": "Why Bitwise Is Publishing Its ETF Addresses",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSVZyNzJ1OHRjV195LTdyXzFfMXgzMjk4bXl6cmRwaTJoeFo2TlNtY2UxOFFDQjloM2J2VWVNSExINVFnXy1VNWctdEVPdlllQld1a2FkcUFFWmtCd0Z1RzNEdHFzcklab1BEbHlWaGhOMUdHYmZhSndYbGpHX3RzYlJRQWRRc1Jia0tGY2VB?oc=5",
-   "source": "CoinDesk",
+   "title": "Bitcoin Price Outlook: ETF Outflows, Yields and $80K Support",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbnVzT0YzMm9YS1YxTGdocktRLVhGQktLZGFPbzhyOEVnNTJkeGRiOW40TWRadjdHdkdWOFh6Qk1PNHFoOWduX2FsdHpJVkhKRE01QTMtVE5aUHU4X25WeWFRRlBRa0lkanl3RUdzd1MyVjlxUXVCa01LUHBVa2QtQ2Yta2NsVFZpbkJRcWYwd08?oc=5",
+   "source": "IG",
    "type": "news",
-   "published": "2026-12-12T00:05:08+00:00",
-   "first_seen": "2026-12-12T07:09:43.468174+00:00",
+   "published": "2026-12-11T23:58:33+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
    "topics": [
+    "Bitcoin",
     "ETF"
-   ]
-  },
-  {
-   "title": "Trump Media\u2019s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins\u2019 Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQmVLRGdmN2xuU1YwX2JWaEl6cmJfN0phUG9rbHZRaU1NcjMwdTN0ZXh5OW1iZUh4b042aEgwYm5pUE90UE1QdGRyQnIzZG15dFlHdGh5YkJSRHU5aUtDRENpX2N1eDJWT3c3ckk5aFY2VVlGSlhBV1ppckhON21iOF9ZeFNYS1RoWWtfakV6ZjVHMmdKVVhEQWFnQlA?oc=5",
-   "source": "Yahoo Finance",
-   "type": "news",
-   "published": "2026-12-11T23:58:15+00:00",
-   "first_seen": "2026-12-12T07:09:43.468174+00:00",
-   "topics": [
-    "Bitcoin"
    ]
   },
   {
@@ -402,12 +929,45 @@
    ]
   },
   {
+   "title": "Gold vs. Bitcoin: Which Asset Is Holding Up Better Against the Fed's Rate Hikes?",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaTNoYm5TNExNc3M2MEMxWmVFV045bHlzU2s3SkR4YVZZcTNrLUxQTmFuOXFUekc2ZFlUcktHRmNQZkpDOVh1a3RSSnVKUHF0aHRJY0w4SmlRaEJBYTZCeUt4ZEp3amJIMGVkNkdqaGdOeHplVnJjWTZIeWNtLVR4YTRvalh6NkQwcDVnQWE3WWxJN1lSWTBuX1A2czVyeU1hbkd4eFhoM28?oc=5",
+   "source": "Coinpaper",
+   "type": "news",
+   "published": "2026-12-11T23:38:15+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "rANT Price | Anthropic Tokenized Stock (Reality) Live Chart",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04OXVhVHljcFB1Q0Q1V240ZGE5V1cxaEVPdU0zM0c2SEdfMUlWMm5ad3dOaTExYlRNdlpPNTRIUnQzQ0xsM3MzQnRZcUxyUjY4MHpwRklJM1dlc29fd3FqaUVTaXJRa3BVMjNCTmlNVQ?oc=5",
+   "source": "Bitget",
+   "type": "news",
+   "published": "2026-12-11T23:31:27+00:00",
+   "first_seen": "2026-12-10T07:00:08.075459+00:00",
+   "topics": [
+    "RWA"
+   ]
+  },
+  {
    "title": "Bitcoin Plunges to 3-Year Low, Fed Spoils Recovery, BTC on Verge of Unwanted Record: Weekly Crypto Recap",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdGFjQlE0QWpBVE1sNTVQSnRlTWFWX3NEN25FZ3lxQWt0S2hqTEpWVFlmMTVlbGRldUpFbGxQWUdVdzg5WTU5UER1RGVrR191OURSdzFOZGwwRmYySXJLMTBac1lscF9XMGp5NHNSTFZpdXZnTG1WalE1RklOMk41Z05WMGh0YVpxVEh4UXg1U3RxWHR5SVNabkxVbWF5cEtYSUpKc0lnR2w1SVdlR3Z2Yk1fd1lhQ28tV1N3WlJ0d2h0Zi1URkRON1k1NHd5b25WOGxKdGh3?oc=5",
    "source": "CryptoRank",
    "type": "news",
    "published": "2026-12-11T23:12:42+00:00",
    "first_seen": "2026-12-12T07:09:43.468174+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin Developers Unveil \u2018Hashcover\u2019 to Counter Future Quantum Attacks",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zTkxmTnU2TnYtbnlDMHZlbEkyWk1FcWNGamZBaHllaDItYTZsN3JTcjhkUU5rSV8zS3FVa0RIZ180X0x3TUVqOEtfV2RYN0htVU1CQg?oc=5",
+   "source": "bloomingbit",
+   "type": "news",
+   "published": "2026-12-11T22:22:40+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
    "topics": [
     "Bitcoin"
    ]
@@ -435,6 +995,18 @@
    ]
   },
   {
+   "title": "Fed Raises Rates Despite Trump's Demands, Sending Bitcoin and Gold Lower",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TLUd3MWllTFlmQ083bzN2UnhmQXdCSXpWTERvbzNaWnlIWVFwUjIzeXlZcnh3VHJwQ3ZxbGt3NjFYMk9OUGdfejNYd04zSVBFVGM0Uk9DQUdpQzNXMW9yZw?oc=5",
+   "source": "BeInCrypto",
+   "type": "news",
+   "published": "2026-12-11T22:00:00+00:00",
+   "first_seen": "2026-12-11T07:11:29.162389+00:00",
+   "topics": [
+    "Bitcoin",
+    "Fed Raises"
+   ]
+  },
+  {
    "title": "Mesh acquires Brazilian stablecoin platform Aurex Capital to gain Pix access",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtRVJlclpVUGZvXzF6SWxueEdyaXVtaW44YTB6cWNEX3laemFGZlBvbjIyMnVzT0l5eWd1bnhOX2NnQUlDSmZNR3htQ0ZLLU9NTGVCOUVPQ04xRUxRbXlaZUNTVVdUeGlCV3lsYklJRUNFR19u?oc=5",
    "source": "Crypto Briefing",
@@ -446,26 +1018,15 @@
    ]
   },
   {
-   "title": "Ethereum\u2019s Share of Tracked Dollar Stablecoins Falls Below Half",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMGNjcG5NSUtZVWhleXhmR1dpcnRqT2RnUWVubkNTMTdWNkRjNUk2bG5nSWNva3cwZ2ZuclpVMldWY3hNVlEzRDdfRnVxcjdJclFhbF9lclJuQTc0Z1NRQ1NpZjRkNVVGTlBvWk43OGtnaE5EN0NMTUhQMVdSWTJtYndhdUJ3a01RRlUwSWpJblhoMi1Qa3FMbGxCbERwZE0?oc=5",
-   "source": "The Defiant",
+   "title": "Ledger Issues Step-by-Step Guide on How to Secure Your Bitcoin",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRzVOTm1QVko1WFpDVkRFNDV2SXlLSUhfS05yUUpEbm5TbGRObk9MQ0gyWmtEelk5QmNrNHViSUtsSlhUd3pGZ2xZbXRIUTNVOW1Lem0xUmwtdzJ1TmIzUHpXUlpVWVNOakRFdndadC00NmJUc19TSENEYjJMMjBja1NJRzRZTk5nREdJcjJoZTJzR0VXVGZsTktPT1ZWTXcwMWpnd1Y5WkxQemZBQm9ZMWRGMy1fZWtZbTd3?oc=5",
+   "source": "TradingView",
    "type": "news",
-   "published": "2026-12-11T21:41:33+00:00",
-   "first_seen": "2026-12-12T07:09:43.468174+00:00",
+   "published": "2026-12-11T21:33:59+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
    "topics": [
-    "Stablecoin",
-    "Ethereum"
-   ]
-  },
-  {
-   "title": "Elon Musk Issues Serious \u2018Debt Crisis\u2019 Warning That Could Trigger A Bitcoin Price Boom",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOelM1Ujlna2k1c3VYTmZtdGVVUWQya2dsMG9mOE9aSWwxbklzd3hVMGhzNmdKdDFBTkh3Zk1vYjJZT0NVcVg5cU9UaVpza0tabUdZX3FMem90NjV4em9iX0ZJWDhMVFBGVF8yaUhOa2lVTm1WRW82U29JWHpyUkVPRGFfQWhrWnJod01qUmd2QU50SVhiQnFwaEM4WmcwV3QyRTBrM3N0Nm4tTlRPSjQxT1dIcUliQ24wZWNwcUY5OTcySlZiVlNSbk5wQVpseEtMMFIyTVdCTlRnTTk2Si1XdjBfRVc5b0ZpbVdaMTFTQWNMRWF4UjVfclJYM3VpOVFoWFE?oc=5",
-   "source": "Forbes",
-   "type": "news",
-   "published": "2026-12-11T21:38:00+00:00",
-   "first_seen": "2026-12-12T07:09:43.468174+00:00",
-   "topics": [
-    "Bitcoin"
+    "Bitcoin",
+    "Ledger"
    ]
   },
   {
@@ -494,11 +1055,11 @@
   },
   {
    "title": "Another Billionaire Investor Just Warned That Bitcoin Could Go to Zero. Here's Why That's Unlikely.",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSTRtOTdPa2NVb28tZ2lEZ3B2NHpvclFRWGUzT2NrTFBlODV5Vk1FR2NPMFd6eHdlWVQzbS1DamRRRG1jNlFzb0E0SWpYQm02eTlUUmZTa3VEakR6NFVUY0VPRjhmbmEwbUVhQmdxTGVCc1hPRWRtc1lfN3RodXFxM3NLQl9uTkptOWktaEtzRDB4VXJMbVNva3VjUHNWMVpVUlhWNlpUN1c5SzlPRGhjN0lJcnM5OWhNOHA0?oc=5",
-   "source": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU3VWbXI1bnRNY05nTlU4dzVMa2RzaXc0MFRmbW9ZQ1VIOGw3NXpzQU1xTFVWVldjSUtkMzhWanEtZElwYVJETF95M2k3bzlZTTgxNkFRWEk2cWY5bG5pREJUUEFkTXNQZjcwd0JQSThvUVNMWXNLWHZ2UVpzWDQ5RHFET0FUbE42dW5xYmpMcE5rSDNYNUprcjJnNHk1ZmZlNmRCejYteHQ?oc=5",
+   "source": "Yahoo Finance",
    "type": "news",
-   "published": "2026-12-11T21:06:00+00:00",
-   "first_seen": "2026-12-12T07:09:43.468174+00:00",
+   "published": "2026-12-11T21:06:53+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
    "topics": [
     "Bitcoin"
    ]
@@ -516,14 +1077,14 @@
    ]
   },
   {
-   "title": "More selling in bitcoin and crypto stocks",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRjJyNVNiRHM0R3Jta2pMeHlyNUJEa1BoaVIyUTFjWnRQdlMxTHhUQlBPZmI0UGliRmNXZlRjQ2ROWnF0YnU1RmtnZUdmQWxDMlk2dUxLNk5iUlM2aGMxRWNsdVdBX0FYVVZ6QkJrOTUxaGhsUUJyR041YlhfX3JzaUtMMXhXWG5QcG4ycA?oc=5",
-   "source": "CNBC",
+   "title": "Bipartisan TRACE Act would require KYC checks for some AI model downloads",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zMmxlT0tNWWJQMjdyT241SE9zXzdldlZnTWJEOHVRanNnUlVjVFBEaFhiZzZncEUyM1Z3YVd0aEQ1dmU4Y2V4X3pmM05SZEtwWXJZRjZNU3N0cklDQ0NCaHJEc3hBMEVqbkRDUg?oc=5",
+   "source": "Crypto Briefing",
    "type": "news",
-   "published": "2026-12-11T20:49:26+00:00",
-   "first_seen": "2026-12-12T07:09:43.468174+00:00",
+   "published": "2026-12-11T20:41:48+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
    "topics": [
-    "Bitcoin"
+    "Act"
    ]
   },
   {
@@ -538,14 +1099,14 @@
    ]
   },
   {
-   "title": "Bitcoin Migrates Onchain as AI/Quantum Threat Looms",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY3pOX3g1OGw4TDlobUl3SktGMVBicURZR2ZrbzhZMlhVUm5DckhDUlo1T0g0cVhmQ2xmTGx0Wk85UGJQUXdJd2hDR2gyV2ZGRVozT21QWDhPYkxOUWl2SmU4ZWRkQ1pfUkE0ZEJtQlAxN0FSSkNiUVhPZHlyVTBxT251ZmRuZw?oc=5",
-   "source": "Galaxy",
+   "title": "Ledger Completes Security Investigation, Releases Fixes for 7 Apps Affected by Private-Key Vulnerability",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOOVFsX29fZGZ5LXdOZDZ1TUt0R2llQmZZbWhqTzBVcEZKVEVwLUMyUEVTcmZmMDJ6QkNFRGdTQXZjRFJjNTRjYlhqNlBubUtFU3RnUkNKLTEyVGU1WUVndEFxX2RPT2NBbFFCeG5ScWZCdTBYUXhJcDF1a2c2cmtVRUZqOHBVNS1rSG1aOW9KbnNfOWp4SExRTVZ2cDRJNEt0cUpfUVBlYURJcmgxelpTczZybnVUTGh1OGgzRkZqYU5iVl9HOGNkNVNsSTNGV3Fzb3lQMHg0aDltWTFuYTRyckR5WktxRm5pTFRmdExXaFJDakw0QTB6cVBn?oc=5",
+   "source": "TradingView",
    "type": "news",
-   "published": "2026-12-11T20:01:55+00:00",
-   "first_seen": "2026-12-12T07:09:43.468174+00:00",
+   "published": "2026-12-11T20:02:43+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
    "topics": [
-    "Bitcoin"
+    "Ledger"
    ]
   },
   {
@@ -635,7 +1196,7 @@
    "published": "2026-12-11T18:40:20+00:00",
    "first_seen": "2026-12-12T07:09:43.468174+00:00",
    "topics": [
-    "FDIC"
+    "Act"
    ]
   },
   {
@@ -650,6 +1211,42 @@
    ]
   },
   {
+   "title": "Ledger finds seven more apps at risk after Bitcoin security alert",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tZWZXYXVhWTZRWkhSd3ZPeVlwRE9wM0ZhY0lGaFdlNmRTeldibm5QOHJHbnZOSkxJNF9NdnM4ZVdQY1BtMWl0aEtVVFhQSEZKaU1yZlRfYWJsY1ZGX0RmSE9jbEYtNVZWYmJwTERxZlhVdXha?oc=5",
+   "source": "Crypto News",
+   "type": "news",
+   "published": "2026-12-11T18:30:34+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin",
+    "Ledger"
+   ]
+  },
+  {
+   "title": "Ledger Confirms Taproot Risk in Older Bitcoin App, Says to Move Funds",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX0FYX0lpOEd1QW5oeXlyTEZ5QmRvQ0NlM0xxbFZoTVhGVlJGU3FuLWVudEE4OW10TTE3VzRScFVONEt3RTZHdldNYjZpdl9rUTVsZFh6WUFGUVg4UE9NTE9NREpBUk9rRWhPX21qQ0tTVzR6TkRaMUVfNXB1THhnMFRsUFNaZzVxMWViQ1VIaWFsQQ?oc=5",
+   "source": "CoinMarketCap",
+   "type": "news",
+   "published": "2026-12-11T18:30:00+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin",
+    "Ledger"
+   ]
+  },
+  {
+   "title": "Ledger Confirms Bitcoin Taproot Wallet Vulnerability, Discloses 7 Other Apps With Same Flaw Now Patched",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jaEsxM1JjdEdFX0ZUYkpmRzNtWkphZkdVSFFRQTBSSGdJX0kzcC1DZGhLTEoxck9FZkpsNjdHN2l2MkVTR0MwOGJ1UnpYT2NNUkdOakQyajZjd2diVjE5dXd6YmY4d3AyUlJGYnR0X2J3cHJ1Z2c?oc=5",
+   "source": "BigGo Finance",
+   "type": "news",
+   "published": "2026-12-11T18:25:00+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin",
+    "Ledger"
+   ]
+  },
+  {
    "title": "FDIC finalizes stablecoin rules with lighter touch than OCC",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUWdROEFuN2k2SkFyd1Z1MHpwU3pzMm1yckh0clpoQnAzNWVrclh3ZzE4d20xWDhmYllHbUFwS0JRZ2ZQbkcwR1lHcnF4dm5mSEFKNWgtbW9tY2NTSVZ0UlpiOXBMX0JDWk5OMnRLM1JzRWNIMm5ud3FjZ3lNVDZqRzhLU1BvSWRYbWxhREw0N01SenR5THc?oc=5",
    "source": "Ledger Insights",
@@ -659,6 +1256,17 @@
    "topics": [
     "Stablecoin",
     "FDIC"
+   ]
+  },
+  {
+   "title": "Ledger Patches Seven More Apps After Taproot Warning",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZU94S0VBTzJocUhpOVluUmhmSml5VlBFakF2dFNSR3FSSjdaY2tjR3B6WEtfUFVORmEtVTBaU0ZYNmpXdDFFalBYdTRFQ3k5c2x4anFxWDZhdDZsckRhQW5ONXJ6c3NEb0k1dVJWUEpvT21TUlVEVGJQRDJkc2t4R0pYeUtMY3NVbVBhVy1heVNmQQ?oc=5",
+   "source": "The Defiant",
+   "type": "news",
+   "published": "2026-12-11T18:16:28+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Ledger"
    ]
   },
   {
@@ -704,7 +1312,31 @@
    "first_seen": "2026-12-12T07:09:43.468174+00:00",
    "topics": [
     "Stablecoin",
-    "FDIC"
+    "FDIC",
+    "Act"
+   ]
+  },
+  {
+   "title": "Ledger Patches Seven More Apps and Asks Some Users to Move Funds After Taproot Warning",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZHd5NHdfeVY3dU1LOFlQa1FCX04tY1RFY0pkclYyUFktRE45QW5STkZIbVA1bWdXT3VzLXM3SU5mMGxjX3VIM2JVVjFRZGIyU3ZNRWczREdyT0NlSUtUNU9TSzlqWGFIUE92THJfZ2tTY19Kb0FuR1dmcjU0WlpZc3F3TzFRN0xLQmxLWERFQjc0Y1RjazQ1NGhJUHBwLTVPWWRhemlrS3dmSUU?oc=5",
+   "source": "PrimeXBT",
+   "type": "news",
+   "published": "2026-12-11T18:02:21+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Ledger"
+   ]
+  },
+  {
+   "title": "Simplify Exchange Traded Funds Simplify US Equity PLUS Bitcoin Strategy ETF (SPBC) ETF Price and Holdings",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMmNtZXIxUzlzc0FQRU1aSEdkajh3dkdMTVBSNTE5MnB6ai1GXzBSYmgtVV95XzA4MndyU0NmZWU2cXd0T0I0WFJreVM5Q3NiVDNjUHR1NDJ4c09Lcm9vZmZqLWVfbWNnMDd3ZXB5NWx2VmlEck5oNWY5XzhKWHp6RWRpRms1aE9ZUkhPTEtkRUd2MVF3dTJtOHYzWVFhdWRNZzFfVw?oc=5",
+   "source": "Business Insider",
+   "type": "news",
+   "published": "2026-12-11T18:02:00+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin",
+    "ETF"
    ]
   },
   {
@@ -730,6 +1362,29 @@
    ]
   },
   {
+   "title": "Affirm Gets FDIC Approval for Bank",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xTWRLRjNmQzIwYzRXSUxOWV9ZY0F2RHFWVnBSN3FaVUhQWDR4SFpuY0FqQjJNajRwNTNLSXlfUkxueWt3NkVMLWRNdWtXekdNVDY0NVczeVJmdkF2OF9qT1QxdVI1NHcyS2xXYm9IWnV3dkhScXZLQlhSalUyOEk?oc=5",
+   "source": "Briefs Finance",
+   "type": "news",
+   "published": "2026-12-11T17:55:00+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "FDIC"
+   ]
+  },
+  {
+   "title": "Goldman Sachs scraps its Bitcoin ETF before launch",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaUdZLUNUQ1FYS2JUWFdEcE9EdW8wUGxQQjJZdWc5NUxEeEo2MDdNTHpjaHB6Z3RocGQzZ0h4RFJOYXlQbG0wbkllTnNJQWJTRkEtblFMT05QY2IxYXdKUERobXR2a1NkR3V5UjdHZ3oycEtmVFg0SHU5cDhuQWk0QVFhNTEtUQ?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-12-11T17:52:22+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin",
+    "ETF"
+   ]
+  },
+  {
    "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
    "url": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
    "source": "The Block",
@@ -747,17 +1402,6 @@
    "source": "Cointelegraph",
    "type": "news",
    "published": "2026-12-11T17:43:44+00:00",
-   "first_seen": "2026-12-12T07:09:43.468174+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Are Investors Starting to Pull Their Money Out of Bitcoin and XRP ETFs?",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZlRGWmhkaUY4RzVzVUZGODlNQ2dkT2RzVFJhaVdCUjVkUnhaTldSV2doeVpYdHdaQlBWM2lRQkRkaUpTejlHcnhOSGotR2FNSU1NNEVteUItMXZyNTZyUGxqRzlRbnF5YTFyX2VRWFdHZkxEX1pmTHVrY18ya1Axd24tbHJqWUt3Q1hhaTVQWVRPMXhWNHJ3YUJkeEJzTjVyTGM5Tw?oc=5",
-   "source": "Yahoo Finance",
-   "type": "news",
-   "published": "2026-12-11T17:43:33+00:00",
    "first_seen": "2026-12-12T07:09:43.468174+00:00",
    "topics": [
     "Bitcoin"
@@ -799,6 +1443,40 @@
    ]
   },
   {
+   "title": "Crypto News Today: Coinbase Sets Quantum Date, 3x Bitcoin ETF Sinks",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15bUZ6RUtQNGNIX1FmWFdrMTd2czdIckh6bGU5WXF4VDNVMHpKajR2eDZsTEhYY1p1QVVoWFZsZ3BWSEtRdFFTTTNyZVJ4Njh1d29YRDRmVlRYVHVuXzdUWEFnQmt6SkFLcDBEWUtSa1hXSDl5czNWTnVpZw?oc=5",
+   "source": "CoinMarketCap",
+   "type": "news",
+   "published": "2026-12-11T17:29:44+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin",
+    "ETF"
+   ]
+  },
+  {
+   "title": "Could XRP Face Another Setback With the CLARITY Act in 2027?",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQmlQR1pSWkRMTXRqRGVNZE1qdFlGaE80ZmVUVTVkWkx4N1BEby1yMTRUajd1WlF4bUR4LUVzeXJJdXhrazZ5d09KWUdtZmVZXzVSc1B6TUpXUEViUjByZ05ET1VpT1kyM1pwMUgwZ19rejU5eWhxV2xvS1JUNTRleGlEWGRfUGJuN08wT1VQa3FHOXRHTHZUQ2IwUkdBM0l0TE9jSE9hRDluNDR6M3AwQ1JPRVJXcFR0Smc?oc=5",
+   "source": "24/7 Wall St.",
+   "type": "news",
+   "published": "2026-12-11T17:27:00+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Act"
+   ]
+  },
+  {
+   "title": "Ledger patches seven more apps, tells some users to move funds",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xZ0g3Tlg0QkpBa0FJNW5iUHM0VWlJeUVIY21nRTZvM3dwaXFib3hzb0puWUx6YWFLdTF1MXlUSHF0THJOZEp3aWxWd3pZbHRTQ2Q1dVRhQkhkeGFHWUQ2eFpzT25XWDh3WnhUYVFNby1PUQ?oc=5",
+   "source": "Crypto Briefing",
+   "type": "news",
+   "published": "2026-12-11T17:24:29+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Ledger"
+   ]
+  },
+  {
    "title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch",
    "url": "https://bitcoinmagazine.com/news/goldman-sachs-gs-withdraws-planned-bitcoin",
    "source": "Bitcoin Magazine",
@@ -824,6 +1502,19 @@
    ]
   },
   {
+   "title": "GENIUS Act Jan 18: When Stablecoins Can't Count as Cash",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYVdsQmdod2hZdUF4ZWl3X2p3V0x3VWdueDJ3YXdNYkNFZEUtVHI0Wmh0WUdtckdCV1NCeHhha2t1UzUyVjFrU2FSS0wwM19iVFBEZk1oamFPdnl1TGVzTkxFcWc4NkJfMHVjWVV3dnNTWEtnbld2Z2toU19NUWxHQm1pbGc4Y2ZNVjh0aWl1UDdYdw?oc=5",
+   "source": "OneSafe",
+   "type": "news",
+   "published": "2026-12-11T17:10:54+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Stablecoin",
+    "Act",
+    "FDIC"
+   ]
+  },
+  {
    "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
    "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -833,6 +1524,28 @@
    "topics": [
     "Bitcoin",
     "ETF"
+   ]
+  },
+  {
+   "title": "Bitcoin retail buying hits its fastest pace since FTX as 28,000 BTC leave exchanges",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbm5FU0Eyc0VzR2pwZ2RHVG1SdUlvRTEwd3UxNXh1al9uM3FvQWhEUjk0TmdMQTdhYXZfTXZ0NG9oUVlsU2hCWDh2OWZNMFJabnFOd3c1YkpvMk5acWV3RS0wN3p4M3JvN0F6UW5NYjlETEdzVkVZQkg2b19fQ2J1YTM2RE5CUVdVVmJOVEc3bFozMjQwUldCa2xTWGozQkVkUjVMZkwxWFQ0NkE?oc=5",
+   "source": "PrimeXBT",
+   "type": "news",
+   "published": "2026-12-11T17:02:58+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Fed Raises Rates a Quarter Percent: How It Affects Your Debt and Savings",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWEI2eWVqTGFsMzBubjI1ejFiNzNHbE5BS19QNXA0X1FyRG1oR1V2b0dYTVYtZnpMb3FiOWJ3OG53eElSenEzS21ueVBrYXI3ZlVkOWRwRHVNeU1oeWRUZGw3MEtCZnNFNkxyUGhYUXVKb0NxbDhfTk1Yc0NfYWR4ZzBfX0Vpc0RfNHl0RFhOYTVBYUdsQXJCM05EdDZEZw?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-12-11T17:00:49+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Fed Raises"
    ]
   },
   {
@@ -870,15 +1583,37 @@
    ]
   },
   {
-   "title": "What Coinbase\u2019s Quantum Upgrade Means for Bitcoin, Ethereum and XRP Holders",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOThYTEZRai02Mk05RkIzcURWQ29feWozVnVpLWVMT1FKdkhKdjRHci11cU1wSmFNNEJIbmpQU3F3NVBFdW1YMWlnU3lEUHF3aUhRUUp5bVVHN1FQdzlmRHY2MFBDRExWUkZPNmg4MWdKRHBTRmFGcnM2OHZSeUVFQUFnTHloT1B5T2tzMVhtckJtODVhdW56OGp1dkgyNk4xd2tvZFJVQnAwQTExb3JPOGw3eGE4TTEwVHNhb2dnaFZpYXhLdWJYenFaQlQ5WFBncm03SHFfY05yWXJ0OFV4Sm1IYXdXRTVyeXlZYW1mVQ?oc=5",
-   "source": "The Globe and Mail",
+   "title": "Bitcoin Drops to $46K as Fed Hikes Rates and Dollar Hits 21-Month High - News and Statistics",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd19BVzJ6YTJ6N0xfNEwtaW9STlNqNEpCYmx2ellZck5CeGhhblo2ampxUlFvMUx0RThNV3NIVnoxclJsTnJ1NGl6dEljUTRoNExYRHgwckx6YzFhcDRFU05GTk81RDlDUWxjVnVWMmZ6Y3dmeHptNnMzMXV6bEdKcFNXUWR0SEtpLV9QbUdHMGpJa0lVSHRjTTJaa0NHWmc4MnF6LWhZX05naEhSQnp4QXppYmZmNGszeHZ2YU1mT2ZPeF96SV81Qw?oc=5",
+   "source": "IndexBox",
    "type": "news",
-   "published": "2026-12-11T16:23:18+00:00",
+   "published": "2026-12-11T16:40:33+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Bitcoin retail buying hits four-year high as 28,000 BTC leave exchanges",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WWW83ZGVRdEIzMUpTci12cXU0QTdteHpmNkdHTDFRYXRTSVhsTWFTZjFDWWJlM2NJa0laSEVHZDB2Z3ZnZU1wMUQteU9JQnRZWXJrYVU3NUlYY0tvTjhxR3d0YWNLdlBqanUzWjhabFhSTzZSSHZkR29Sbm1rX2c?oc=5",
+   "source": "Crypto News",
+   "type": "news",
+   "published": "2026-12-11T16:30:23+00:00",
    "first_seen": "2026-12-11T17:08:01.375618+00:00",
    "topics": [
-    "Ethereum",
     "Bitcoin"
+   ]
+  },
+  {
+   "title": "Ledger hardware wallet flaw could expose 1,211 bitcoin: Galaxy",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYWpIME15LVlaM1FYU3NJdjJNUTBBekstMFpvajUtanRNS3FNUVhhZUdqcjRJeG1odHJYVW40TjYtYlBBNHoySnFONlJmZzdiRDdHWTVFNXZBb0JRQ2tPNmF2ZUMtd2JVOUpuZDM2QUx1Ym05WDN3cjdqQmtvT1RLd0pDeE5QbWc4dGd6aUJOSEpZeThCc1ZIU2RoT1R1SC0zeXhQVUJtS3U4TmM?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-12-11T16:22:04+00:00",
+   "first_seen": "2026-12-11T17:08:01.375618+00:00",
+   "topics": [
+    "Bitcoin",
+    "Ledger"
    ]
   },
   {
@@ -890,7 +1625,8 @@
    "first_seen": "2026-12-11T17:08:01.375618+00:00",
    "topics": [
     "Stablecoin",
-    "FDIC"
+    "FDIC",
+    "Act"
    ]
   },
   {
@@ -916,25 +1652,37 @@
    ]
   },
   {
-   "title": "Vitalik Buterin wants 51% of Ethereum staking held by solo or distributed stakers",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmNjZWSmhCQXFYUmZwZ25EOHh3MWZXRzlIR3JfTlcyNERIMmhlWlRqXzB3aHMwQ1JqdldfZVpQaVFhaTVOMnlTbVVlUzBWV3M0NEZkVmNwZFN0Ym90QVBtVmw5TlNlVTFiTUk2MmdhT2lKSWExYlE?oc=5",
-   "source": "Crypto Briefing",
+   "title": "Fed Raises Interest Rates As Inflation Persists - Wall Street Tumbles And The U.S. Dollar Strengthens",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVlhfb1NGOUc0eXdFY0xxVXpQbmV6TTYwMDZFX2JjUmZGQXlyWjRwYU5ZRk1JdzduNThnLThSYWRPQ2ZXZU1TYnZvS2pvdzhaWlNvN3otd1BVNXY2a3FYTDdEQTVZUkFjT3lGa2ZtQmhXTG56U21DVDBZZWZYaW55ZG1zUkRGTksxRHp3X2JEa1BRQURBN2JwUU9fQWg0U1d4bFBFUElxZVI1YV9seC15NVBKUUtiZ3ZuYmdOWHhLQmpwcTRubndXNlF3?oc=5",
+   "source": "Seeking Alpha",
    "type": "news",
-   "published": "2026-12-11T16:05:12+00:00",
+   "published": "2026-12-11T16:05:00+00:00",
    "first_seen": "2026-12-11T17:08:01.375618+00:00",
    "topics": [
-    "Ethereum"
+    "Fed Raises"
    ]
   },
   {
-   "title": "USDC and EURC enter as settlement assets in the UK sandbox",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0RWZGJiSkVmVFJhOFVISWlXcGlYRk5tYjRjd2JBX0p0YTBDWUdaZ2x0bUNOWGE0ei1ZZlVrSkZMRjY1R3h3RE51Q0NzZ1RETm0yYWZkNGFzcWtBbS1hS0I0SnhYbGVSV3hUVFE2OUtIbVl0b2cxeWw4Z0luRmNKMzA0Qlo3NjZ1MHNZcFBINm01dlpmbllHY1V3NlpPR3RWWC1KSC1B?oc=5",
-   "source": "Observatorio Blockchain",
+   "title": "Bitcoin Cash transactions expose public keys tied to nearly 130,000 BTC",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeEplSUp0S2oyM0tVaG9tZmM4TkVYWlNSc2o3dTM3aGw3eEh0RzNObUVhMGVBdGozaFV2ZS1rTHhIUE1IWXVQWk9iTDFBLW54U25vUGw0eDF6cFhoM3ltZFhuUWxwTGVpQmFSNnVtM1FsTDE2ZE5MX05WVngzSXdXcHJTcXhocFpoRDM5b3llMmZxdUthSXVvOGdzWWswUQ?oc=5",
+   "source": "PrimeXBT",
    "type": "news",
-   "published": "2026-12-11T16:00:00+00:00",
-   "first_seen": "2026-12-12T07:09:43.468174+00:00",
+   "published": "2026-12-11T16:02:09+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
    "topics": [
-    "Stablecoin"
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Before the bell: Goldman Sachs hits pause on new Bitcoin ETF",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbjZycE1uZW1KRzB5LUhBRE9POUtVZ3UxNE5YT0lYWDBkM25hQlpyTlFPMnNoUTNUQzVsenVUQi1SbEFWV3J3dWRvUVktZElWU2VacExNN05iUlBUZ2pvZEtaVEhXNElzMVpTVnhBdF80TU4yZmJmVVJBZ21mQWx6RXRCaDBab01Na0NBWVk0c0xkOUFYLThqenZ3?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-12-11T15:58:23+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin",
+    "ETF"
    ]
   },
   {
@@ -957,7 +1705,8 @@
    "first_seen": "2026-12-11T17:08:01.375618+00:00",
    "topics": [
     "Stablecoin",
-    "FDIC"
+    "FDIC",
+    "Act"
    ]
   },
   {
@@ -1029,6 +1778,17 @@
    ]
   },
   {
+   "title": "Bitcoin Inflows to Binance Explode to 2-Year High Amid Brutal Market Selloff",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQm1ORm9ORWxDVTFXRGtlcm00dWV5QUs1aVd3eEVlSzhjbEdibU1zeWdMcUUwVWJOZTdSbDdmRkhnQmJxUGJFc2p0Z05tNUx3WGpENS1yTEtkVjEwd0cwWGktTDN5TkVTQTRDVkY0Y1NqMHVqQjlPZlgwcWZuWTNNY3A2TmVaNEtmYVlBTFU5ZUlfZXZraHRsVnlaVG1zQm9ROGQxNG9zTnhMNmtHaFRuNGxGUzI?oc=5",
+   "source": "CryptoRank",
+   "type": "news",
+   "published": "2026-12-11T15:12:39+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
    "title": "Bitcoin Outlook Divides Analysts: Bitfinex Warns of $36K Bottom While CoinShares Sees $90K Rally",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTGQxaWl5VlRoV2JlTEJKcnVYWGg0MHlvQklCUGM2ZUJHeVh6cHlhdk1Ed1czY1N3NUNWbWpFZ1ZNekZKblNONHh4dTJabXFDZHdxRE50TGdlUGd0WXczQTVEOTVUNVFKUHRGanNMQU5KVTRHb1FYak9aSktLWVNrS195NV9wTTVxNTJkNi1JN3l6UVBqOHp0OE14RUdPdk01bUs3Um1Jc3U1LUN6ZzUxYzJMT243WWJCNXBWNU12QTRVRlJWd0pwdXF4SQ?oc=5",
    "source": "CryptoRank",
@@ -1045,6 +1805,17 @@
    "source": "Decrypt",
    "type": "news",
    "published": "2026-12-11T15:03:37+00:00",
+   "first_seen": "2026-12-11T17:08:01.375618+00:00",
+   "topics": [
+    "Bitcoin"
+   ]
+  },
+  {
+   "title": "Quantum Headlines Rattle Bitcoin, but Upgrades Are Underway",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcGZjNng5Z2x3N2tKc2xLWklsQnFLNGpfSXJxZ21ka2hmanRuSnpmM3RYUjR1MEl1U3VEOXhsejJIUjNpRzcyai1zMThFRTZYaEZSVGZ5ZUxld0hkSmFMTmtBcExwVTZtTG5uU3lSUWEtTE1mQ3BFR2hDdFZaSi1SZmVYd29OQmotMzlxX0ZLVFRBNHdaX0IzYlpncmw?oc=5",
+   "source": "ETF Database",
+   "type": "news",
+   "published": "2026-12-11T15:03:36+00:00",
    "first_seen": "2026-12-11T17:08:01.375618+00:00",
    "topics": [
     "Bitcoin"
@@ -1085,14 +1856,14 @@
    ]
   },
   {
-   "title": "Ledger Confirms Taproot Flaw, Tells Users To Move Funds",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WcFNqczhQNmdZbGdYbnhpM3RVcXI4YmJ4T0I1RFRIVTFJWW9RTDNxQzkyUkhMby1mQXVkYWlPUEFWWmExUnhXeDc0d1JuZ0ZFZmdBa0hMUDE0NFdVVnN5a0ttNEp6N3RkNEZBaE1xMFJVNy1aMVdIbER3?oc=5",
-   "source": "Bitcoin Magazine",
+   "title": "33 advocacy groups back bipartisan SAFE AI Act, Axios reports",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RUnJwRkJCTHVpOTRnT3hkMWJxNVZsOFV0WWVMVF9IQU50blpKaENyZEFSZm9fR2ZpeWhJXzRtcnByOEZYLWdyQVRDNHpfTEVSczFJTTR0VllybXlFYXM4S0Z4WkIxQ0NNSW1SYQ?oc=5",
+   "source": "Crypto Briefing",
    "type": "news",
-   "published": "2026-12-11T14:30:05+00:00",
+   "published": "2026-12-11T14:39:17+00:00",
    "first_seen": "2026-12-11T17:08:01.375618+00:00",
    "topics": [
-    "Ledger"
+    "Act"
    ]
   },
   {
@@ -1105,6 +1876,30 @@
    "topics": [
     "Bitcoin",
     "Ledger"
+   ]
+  },
+  {
+   "title": "Ledger Confirms Taproot Flaw, Tells Users To Move Funds",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WcFNqczhQNmdZbGdYbnhpM3RVcXI4YmJ4T0I1RFRIVTFJWW9RTDNxQzkyUkhMby1mQXVkYWlPUEFWWmExUnhXeDc0d1JuZ0ZFZmdBa0hMUDE0NFdVVnN5a0ttNEp6N3RkNEZBaE1xMFJVNy1aMVdIbER3?oc=5",
+   "source": "Bitcoin Magazine",
+   "type": "news",
+   "published": "2026-12-11T14:26:59+00:00",
+   "first_seen": "2026-12-11T17:08:01.375618+00:00",
+   "topics": [
+    "Ledger"
+   ]
+  },
+  {
+   "title": "FDIC\u2019s Final GENIUS Act Rule Drops the Stablecoin Yield Test Banks Wanted",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4ejNmcDF6aU9nNHp5UFhIejNFMlp3S184QW95S0N2VGk4bFNkWjZPZzNncVZJWkVQY21UN2ZnMGRfLVlqc3RYLXN6X3gxYnM3dW04MUM5MEFyTjRVTFNRd0RqMDVJempCdnVLOVoyYnFfRTJzUmZsMA?oc=5",
+   "source": "FinanceFeeds",
+   "type": "news",
+   "published": "2026-12-11T14:26:45+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
+   "topics": [
+    "Stablecoin",
+    "FDIC",
+    "Act"
    ]
   },
   {
@@ -1129,6 +1924,30 @@
    "topics": [
     "Stablecoin",
     "FDIC"
+   ]
+  },
+  {
+   "title": "Goldman Sachs Cancels Bitcoin Income ETF Before It Launches",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU09iVkh0cEFoUmxFSXdNTmtfUHZIbFUtQllwa29HSFRlbFRTRlJRQnZTc05mb2JoNENiQ3pKLXIwMlhuX2dNVlBoYXFuZnRGbXRRV0FNc1RSRFB0WHBFQjV4ajA1WkNqSEgyVnZSdlNEb0F4WXp5SkFzdXV1OXFVOTMxRmczTzlRYm9sbWJJU3ZiRzR4Vi1HREpMcnRISTktQ2ww?oc=5",
+   "source": "Yahoo Finance",
+   "type": "news",
+   "published": "2026-12-11T14:12:00+00:00",
+   "first_seen": "2026-12-11T17:08:01.375618+00:00",
+   "topics": [
+    "Bitcoin",
+    "ETF"
+   ]
+  },
+  {
+   "title": "Ledger Confirms Taproot Key Flaw, Urges Bitcoin Users to Move Funds",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nWFNBNGRaSDdSMGt2RTlwNlpTWWVuY3N2bl9BMzNmWnZSbzdNUlFiRXRKcjRyV3hSd2NtTEFRaWQyWVIxN05PWE9IM2h2TmQyb0w0UGkzS0dzRUx5WFladW9RS0gxTkdBTkVLQ1c2OU4?oc=5",
+   "source": "SQ Magazine",
+   "type": "news",
+   "published": "2026-12-11T14:01:37+00:00",
+   "first_seen": "2026-12-11T17:08:01.375618+00:00",
+   "topics": [
+    "Bitcoin",
+    "Ledger"
    ]
   },
   {
@@ -1226,14 +2045,28 @@
    ]
   },
   {
-   "title": "Satoshi\u2019s $52 Billion Fortune Looms Over Bitcoin\u2019s Quantum Fight",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMFRGVHhKWHhkYUlTNWR4ajFEeUxFWGhnbXhKLWVuNGFmcUgyTS1KWjNLWnEtRGNXODlYUkNhd1Ywc0dmWTVRODVrOXhGcVctMlpKYlpfd0pMT3BmUnVib0tVZXdnSXg2dDYzUlE4RUZNSTBKcUpCbEQ1TEZZNlB3NmFXRHE0dnV4VlhpLWhDV0hIamRjdm9PeS1MZW9RRVNkOFpkMTZNMjAyc3l1V3d6Q0ZIX2g?oc=5",
-   "source": "Bloomberg",
+   "title": "FSOC Endorses GENIUS Act Stablecoin Rules, Casts Light on AI and Cyber Risk for 2027",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrM2x0MWt6TmlrNGI1RUhEYWZZY01wX0tDSTRJRThkenlXZjkxalFTY1dYdVBuMGY2cjhWQUFHZlF5d3hMR284R214YklHX1U3ZHpWME9qZTFHdFRhN1dqanJqVkxKdllWN0Z2ME5rdFJ4QVZlQmc?oc=5",
+   "source": "BigGo Finance",
    "type": "news",
-   "published": "2026-12-11T13:00:00+00:00",
+   "published": "2026-12-11T13:05:00+00:00",
    "first_seen": "2026-12-11T17:08:01.375618+00:00",
    "topics": [
-    "Bitcoin"
+    "Stablecoin",
+    "Act",
+    "FDIC"
+   ]
+  },
+  {
+   "title": "Ledger Urges At-Risk Taproot Users to Move Bitcoin",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQnZqX040NDVnUmM2b0o4X0RfNmU0UVdqQ1NOSTkwTnFjYThRaHpWdVB0VHJKTGRVUUpHODZTVkNha2Rnazd5UkpnMXdFRWlHaG1GdWo5aC0tbGxhZDBkLUhpNXg2RjZabVhtdkt3RHgxd1JBWDNNdmlPN0RRQmt2Y2hhRkRVUHF6bzZGTE5lRQ?oc=5",
+   "source": "The Defiant",
+   "type": "news",
+   "published": "2026-12-11T13:01:36+00:00",
+   "first_seen": "2026-12-11T17:08:01.375618+00:00",
+   "topics": [
+    "Bitcoin",
+    "Ledger"
    ]
   },
   {
@@ -1246,17 +2079,6 @@
    "topics": [
     "Stablecoin",
     "FDIC"
-   ]
-  },
-  {
-   "title": "MetaMask brings stablecoin pay to Brazil and the US",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONVpTZUFxQlhRSEE1cFBQX0tlVlpWa28yRzNKalZ4WkJLQVVaR1FCa2JpYkxsZkh2bXJJc0pBTW9weHNaTjRYVjg3Q05UMEhRMU9kaUdadVNuQnBQZ2RscWVmUlhpN2tpWHpQQmRTV3pWTkdtZ3hMM21nczFOdjV4dWhqTDBvSTY4S3NTUDl5MWprOUVoMTNnRG90MmhUeUFCcmdHOUdMcEw2Y3l6c3k4TlBfZw?oc=5",
-   "source": "The Paypers",
-   "type": "news",
-   "published": "2026-12-11T12:38:31+00:00",
-   "first_seen": "2026-12-11T17:08:01.375618+00:00",
-   "topics": [
-    "Stablecoin"
    ]
   },
   {
@@ -1284,238 +2106,148 @@
    ]
   },
   {
-   "title": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON215M2FXSVY3bVcydHNPVHV6YlNMNVJUT3NuSG5MTHF3NTZFeGduYlRQX0RSNzJQMnVCYmhGNlFNYnc0OU5HT3hxTks1UURFbU9Xa2R4ZWE4cUg3d2tpWlFhY0JadmI0NXE5QTcyTXFsMjBHd2tuMjlVU1RRSjh4cU1RYnBodmZhSE5BcHgxNDRMSkVOZWE1YWRRVy1DTHpjeDZ0YUF4TFhkQThQWC1GUWVhN1RPTXg0LWJmaDJOb3c?oc=5",
-   "source": "CoinDesk",
+   "title": "Global digital assets: November ETF and ETP review",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRnZBbWFXYUlvNlUxME9DcVA3SWdsM1BLR2c1bHJDY1hVZDdaLTktRXZIYnNEckduZDMtZ1pYNThGOGMxQk9LNDkxaHpVbGhyQk5kaUp3dF9fZmRua1gwWklWczhvcUFoN3ZOUUs2dzFYS1NlOEhKS1BnZnNjbXZ0cHZ4d0Q5Mldqd3VMeGV3OA?oc=5",
+   "source": "ETF Express",
    "type": "news",
-   "published": "2026-12-11T12:15:38+00:00",
-   "first_seen": "2026-12-11T17:08:01.375618+00:00",
+   "published": "2026-12-11T12:10:21+00:00",
+   "first_seen": "2026-12-12T12:05:23.440287+00:00",
    "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Ledger says Bitcoin Taproot flaw was patched in November",
-   "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "type": "news",
-   "published": "2026-12-11T11:52:08+00:00",
-   "first_seen": "2026-12-11T12:06:31.382288+00:00",
-   "topics": [
-    "Bitcoin",
-    "Ledger"
-   ]
-  },
-  {
-   "title": "The GENIUS Act has opened an unexpected opportunity for banks issuing stablecoins",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZjl2WnNCLS1ENS16QnoyWUVoSnVfUDZydEZTVEprd0NReWpONTk4eXhvLURHS0Utd2NZbjZUbUJXMUZpTllSVkRPQ2N3Z3hyUUl0QnpXQW9NbEw5VWtkaHRsQkptRS02VjdHQkVwUUtvRnB2WkYzaUtkMGxEQ0ZNT2U4VlhmemEyX0J6NGU1RFV2aWUwRkI4TEtaLVNuVG9FRWNKYThvdkQ4Zw?oc=5",
-   "source": "CryptoSlate",
-   "type": "news",
-   "published": "2026-12-11T11:50:20+00:00",
-   "first_seen": "2026-12-11T12:06:31.382288+00:00",
-   "topics": [
-    "Stablecoin",
-    "FDIC"
-   ]
-  },
-  {
-   "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
-   "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
-   "source": "The Block",
-   "type": "news",
-   "published": "2026-12-11T11:45:59+00:00",
-   "first_seen": "2026-12-11T12:06:31.382288+00:00",
-   "topics": [
-    "Ethereum"
-   ]
-  },
-  {
-   "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
-   "url": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
-   "source": "Decrypt",
-   "type": "news",
-   "published": "2026-12-11T11:35:15+00:00",
-   "first_seen": "2026-12-11T12:06:31.382288+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Quantum Crypto Reckoning: Chainlink's 2027 Shield and RWA Boom",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdmdhaEs5al9xMXBnRFRfcGhlZVMyV1J3NlpBdTZhRE9XTmJPNENJLWNIdUhKYTg5blpqcFJIaWc0UXRhajc1OVJuamdMb2EyLTBQTGotUmw2QkhremdnOGY5NXk4RFJlQzM4RmtJRWxYa1gxLUtzdnVzY1lZZHMyVEo4VTM3dnpEMTBMV0Fhekdhdnp3czFWTHF5S2dZQkJxMUJBajlSQnZmQ2tLT1ZhNHY1aEo1Q2s1aXRqV2hzZDk3WkZoaXBxX3lYLXlhaXg5?oc=5",
-   "source": "FinanceX Magazine",
-   "type": "news",
-   "published": "2026-12-11T11:14:09+00:00",
-   "first_seen": "2026-12-11T12:06:31.382288+00:00",
-   "topics": [
-    "RWA"
-   ]
-  },
-  {
-   "title": "Bitcoin, Ethereum, DeFi, Stocks. All in One Place",
-   "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFAwUWQ4VXhya2VKRjJRQ1RDcXBaOERyM1BGU2xqcE01ZGFwb3ZnY3UtcHBBSkdDUlR5WmdjbXlB?oc=5",
-   "source": "Paribu",
-   "type": "news",
-   "published": "2026-12-11T11:11:23+00:00",
-   "first_seen": "2026-12-10T07:00:08.075459+00:00",
-   "topics": [
-    "Ethereum",
-    "Bitcoin",
-    "DEFI"
-   ]
-  },
-  {
-   "title": "Bitcoin is close to setting a record 10th straight weekly loss",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZG9NRkl5ZXQyY0R4OWItckFzQUo0d2hyOXpXckNEWW9MMm13ZU1MZnJTWFlBdDlVZ1ZJem9qZEVUZTB4MGNGTGdWUF9hMFhzeFp0RUdzZFF4R0VlV0F3WUxXVjdaV3RCQnhvbngwclBMZ21FNEk4eThWQV9heVFFSUc3SjFoMDNpT3RiQkMyYmFVaDF1NWFlc0dnV3VydFlKd012RXR5Qy1jQTlmV0Q2anU1WkVFczExcDg5YUxhZVBteU52?oc=5",
-   "source": "CoinDesk",
-   "type": "news",
-   "published": "2026-12-11T11:02:33+00:00",
-   "first_seen": "2026-12-11T12:06:31.382288+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Stablecoins Are Not FDIC Insured, Final Rule Confirms: Issuer Reserves Share One $250,000 Limit",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWVlXYTQtWGR3d3VPOS1pYzRZRkU1WHl2NThZeFlidnJBc2ZRUjVjWXgzX3BHRmFTLUhZRHhZRGU0cGdZSEdnWVZwck9JUEVJYS05NHRTUDgwTktfNHdaUzlDM21GZ21lT0Y4YkROSnczMzNrZ0RnSUZ6c1ZQWFZ1bUZNTWp4Q0dFRXBLTTZkMy1uSFRKaWtuNGtHRTNyVWtjVHgxYlJTZF9iYW43aUxldXdhLTZBLUhrZnA2SExkcW1SWGJGbVhLenFFY3JRcGlGZDRybUMtWHVqR3pJQ0Zr?oc=5",
-   "source": "Tech Times",
-   "type": "news",
-   "published": "2026-12-11T10:47:30+00:00",
-   "first_seen": "2026-12-11T12:06:31.382288+00:00",
-   "topics": [
-    "Stablecoin",
-    "FDIC"
-   ]
-  },
-  {
-   "title": "DeFi Capital Markets (DCM) Stock Chart & Technical Analysis",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90TGlsck83aFFoRWtwY0pSandhTFcxOGxNdDdVM1JmVTdmV2xCMUZCUE8yQ3dYZmpGRzNVSDJIaGVYQzIxQThBZ3dwc2lXODg?oc=5",
-   "source": "StockTitan",
-   "type": "news",
-   "published": "2026-12-11T10:07:29+00:00",
-   "first_seen": "2026-12-11T17:08:01.375618+00:00",
-   "topics": [
-    "DEFI"
-   ]
-  },
-  {
-   "title": "Uniswap votes on Proposal 104 to raise protocol fees on some v4 swaps",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSWk2R29haldnUEdsa1FKcG5XUU8wR3NyZHVsLTc5bU81ZEhOd3FFY0JsNGh4eGF0ZzZ5Zzd6SXJIemUyTGxKLURJazRLZDRoaHJSeFdmbTNEMXBXM21KbFA0Sld6am01V2hxYm1NeW42TXdoTmVmRFdHQVkySUEyUm1TcFJqZDBOaXBYa2Vvdl96Yk5TTFBYY0JycWY?oc=5",
-   "source": "PrimeXBT",
-   "type": "news",
-   "published": "2026-12-11T10:02:10+00:00",
-   "first_seen": "2026-12-11T12:06:31.382288+00:00",
-   "topics": [
-    "DEFI"
-   ]
-  },
-  {
-   "title": "Uniswap Seeks 2.5-Fold Protocol Fee Increase on Some V4 Trades",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qSEVNVTBBVWFrRlZuVVladDg2Nzlfb2daNHM0V3E0LWFnOHFuSFNoRXBpWHg0S3NZb1RuMlRKSTFrUGhrMkdvdFYzQnRnS2xCVzhpRQ?oc=5",
-   "source": "bloomingbit",
-   "type": "news",
-   "published": "2026-12-11T09:33:51+00:00",
-   "first_seen": "2026-12-11T17:08:01.375618+00:00",
-   "topics": [
-    "DEFI"
-   ]
-  },
-  {
-   "title": "XRP Holders Can Now Borrow Ripple's RLUSD Without Selling as XRPL Leads RWA Market With $3.2 Billion",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiX0xjaE1rbHdNUER1cnpyNzNoYWFSWHl4TlZlNzV2YlZGV3o0SkJsLVJsdlc4NFFiVkpZTDlzTjVvMVZwZi1xV0ZkUUZkYmd0RkgwWg?oc=5",
-   "source": "Cryptonews.net",
-   "type": "news",
-   "published": "2026-12-11T09:23:17+00:00",
-   "first_seen": "2026-12-12T07:09:43.468174+00:00",
-   "topics": [
-    "RWA"
-   ]
-  },
-  {
-   "title": "Uniswap votes on a 150% fee hike with uncertain benefits for UNI burns",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd0xYYmRjc0YtOVVsTUN5ZjltRWRkeFN5YWdpZktkV0tpekF2RlBvUTRrY1FxTTVTV3JpSHVGdmtLUUwzd3JXS0toSWo3Vm54VEx2NUlKZy10VjFlVS1obGhKeGRzOElHck1GWlBzQmQxblJQVTZIUmFaTUJPazZTbnVzangwNDRUQzJzeGhDcGtMWXl6ZlVreDZB?oc=5",
-   "source": "CryptoSlate",
-   "type": "news",
-   "published": "2026-12-11T09:10:48+00:00",
-   "first_seen": "2026-12-11T12:06:31.382288+00:00",
-   "topics": [
-    "DEFI"
-   ]
-  },
-  {
-   "title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
-   "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
-   "source": "The Block",
-   "type": "news",
-   "published": "2026-12-11T09:10:43+00:00",
-   "first_seen": "2026-12-11T12:06:31.382288+00:00",
-   "topics": [
-    "Stablecoin",
-    "FDIC"
-   ]
-  },
-  {
-   "title": "US FDIC approves GENIUS Act rules for bank stablecoin issuance",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GbjJRV0JGM19Fbm55eTZJOEluQXNPUmd4U3VIcEJGR2l3SDZtbW9PT09TaVpfckJhRVNxQllZMXZLVlVKa1BtckJpZ3RTUTVCSTdnZzJkMkN4TFpFempyaWZuZTQ1TG9RSlE?oc=5",
-   "source": "Digital Watch Observatory",
-   "type": "news",
-   "published": "2026-12-11T09:09:00+00:00",
-   "first_seen": "2026-12-11T12:06:31.382288+00:00",
-   "topics": [
-    "Stablecoin",
-    "FDIC"
-   ]
-  },
-  {
-   "title": "FDIC Finalizes GENIUS Act Rule For Bank-Subsidiary Stablecoin Issuers",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMXp3M3ZvX1R1M3daWXVuN1J4MG5kdHRfYTAwVnFXY0Y4UGwzRXBDRmcxSGQtODBfcnFnTlBiSUNtVEIzdVBkVC13T1dFeHZTcW56dUJHdENfQkdnRXNlRDhKV0JlVVJTNXFoZWY5cEx6cEU2SGNHT2lPSEhFXzhleVpYSTA3cDVCWGtIZUJBdkJOWEI3aVg4azkwQUMwXzJURVp1OVJVeW92c2V3Mi0zV2JjN0VZcnpudlZ0aUFaQ21aQXVac3phQ0tBRktOOE5EMHRrZElUcjg?oc=5",
-   "source": "Legal 500",
-   "type": "news",
-   "published": "2026-12-11T09:03:42+00:00",
-   "first_seen": "2026-12-11T17:08:01.375618+00:00",
-   "topics": [
-    "Stablecoin",
-    "FDIC"
-   ]
-  },
-  {
-   "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
-   "url": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "type": "news",
-   "published": "2026-12-11T07:58:36+00:00",
-   "first_seen": "2026-12-11T12:06:31.382288+00:00",
-   "topics": [
-    "Bitcoin"
-   ]
-  },
-  {
-   "title": "Aave Proposal Would Raise GHO Swap Caps, Burn 54M Tokens",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd0pkVjZrVFhVZFFidUR0ajZSQ3V3VmVxY0p2d2o2NTJBRVpQV2JDdTh1SjRVYjJuMTh5NFd6NkNnZXoyRnVMamFiWUcxZUdiTzlkRzJUcFhHajJrdHZJTFhhT1BBdGJBejBJS01HT2xCdjJsenRXSzVNRWpONm5GSTFJcEw0dUJEZTI3N1NyNTQ?oc=5",
-   "source": "The Defiant",
-   "type": "news",
-   "published": "2026-12-11T07:26:23+00:00",
-   "first_seen": "2026-12-12T07:09:43.468174+00:00",
-   "topics": [
-    "DEFI"
+    "ETF"
    ]
   }
  ],
  "stories": [
   {
-   "title": "US FDIC approves GENIUS Act rules for bank stablecoin issuance",
-   "outlets": 10,
+   "title": "Ledger Confirms Taproot Key Flaw, Urges Bitcoin Users to Move Funds",
+   "outlets": 12,
    "topics": [
+    "Bitcoin",
+    "Ledger"
+   ],
+   "items": [
+    {
+     "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50RHg2VExTSjEwQ3JWMS1GOGFoLW5mbGFQY0xKYVcxT0RSM0NGQ1JnbU9TR0lmeHFISnR0T2FMYW9OOHZ4UV9VaU1SaHl3TGVPUUk4azB2cGZEdWdzRTkwcjdXdnJ5SktiU1BLeUp3N1hyMVYwX2ozTVhXVjZJdEk?oc=5",
+     "source": "The Hacker News",
+     "type": "news",
+     "published": "2026-12-12T11:48:00+00:00"
+    },
+    {
+     "title": "Ledger fixes private key flaw: Are user funds safe?",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5MVBBLUxjVExMd0hmOFd5NmRUVEg4aW5CRTh5UEhYZTYxR2FLanRuR3o3T0tzcTZfUDFzU3Q0aWxRdGcyS0dKY2xtZTYyVjJiY2dkdURxaW1oM2V1cHZUU01NMHNJOHpSSUpKcGI1R08xVEFsbV9wd1RMX3hNRlU?oc=5",
+     "source": "Crypto News",
+     "type": "news",
+     "published": "2026-12-12T11:04:56+00:00"
+    },
+    {
+     "title": "Ledger Users Warned: Older Firmware May Expose Bitcoin Taproot Private Keys",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVDBleHlSX0lxYUtja2tNODRVXzYwZGJ6bFhYUXBqRzg0aThGaUVrV3ladi1RRVQwMTFUQzJ1RzBSdnd1OThqS3c3V3JuS3pKa2xqWW92VkpydnpKS0MzVU9jMnpfMVRYQnRDU2QwdVI0ZGRsTGU3SUozM2pKWGQyUnpXS1B2MGRrT1JJMW1ZakZxbUNsTzlCUDZxRVp0MmRkalo3Mnd5SmY2TWFWd0tRUG5B?oc=5",
+     "source": "CryptoRank",
+     "type": "news",
+     "published": "2026-12-12T07:20:36+00:00"
+    },
+    {
+     "title": "Ledger tells Taproot bitcoin users on old app versions to move funds now",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1ZFdmVwcEVwZW9nWldGX3FIcmk5LVpTdGxsMklzSnB2V2w2MWRDM2ljZ2VSTGg4YTVXZUNoZERVZFUxZ1BlOG9NR2FYTmE5Q0tueHV4YzUwbm44QmJvWUtMZkhhZTc2dk4zZU9KZjRHZWs2UmltbHZxNm12Wl9PTGo0ZmVMekJHYkk1REE3dkFUOUY5d2lndg?oc=5",
+     "source": "MLQ.ai",
+     "type": "news",
+     "published": "2026-12-12T06:22:36+00:00"
+    },
+    {
+     "title": "Ledger Confirms Taproot Risk in Older Bitcoin App, Says to Move Funds",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX0FYX0lpOEd1QW5oeXlyTEZ5QmRvQ0NlM0xxbFZoTVhGVlJGU3FuLWVudEE4OW10TTE3VzRScFVONEt3RTZHdldNYjZpdl9rUTVsZFh6WUFGUVg4UE9NTE9NREpBUk9rRWhPX21qQ0tTVzR6TkRaMUVfNXB1THhnMFRsUFNaZzVxMWViQ1VIaWFsQQ?oc=5",
+     "source": "CoinMarketCap",
+     "type": "news",
+     "published": "2026-12-11T18:30:00+00:00"
+    },
+    {
+     "title": "Ledger Patches Seven More Apps After Taproot Warning",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZU94S0VBTzJocUhpOVluUmhmSml5VlBFakF2dFNSR3FSSjdaY2tjR3B6WEtfUFVORmEtVTBaU0ZYNmpXdDFFalBYdTRFQ3k5c2x4anFxWDZhdDZsckRhQW5ONXJ6c3NEb0k1dVJWUEpvT21TUlVEVGJQRDJkc2t4R0pYeUtMY3NVbVBhVy1heVNmQQ?oc=5",
+     "source": "The Defiant",
+     "type": "news",
+     "published": "2026-12-11T18:16:28+00:00"
+    },
+    {
+     "title": "Ledger Patches Seven More Apps and Asks Some Users to Move Funds After Taproot Warning",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZHd5NHdfeVY3dU1LOFlQa1FCX04tY1RFY0pkclYyUFktRE45QW5STkZIbVA1bWdXT3VzLXM3SU5mMGxjX3VIM2JVVjFRZGIyU3ZNRWczREdyT0NlSUtUNU9TSzlqWGFIUE92THJfZ2tTY19Kb0FuR1dmcjU0WlpZc3F3TzFRN0xLQmxLWERFQjc0Y1RjazQ1NGhJUHBwLTVPWWRhemlrS3dmSUU?oc=5",
+     "source": "PrimeXBT",
+     "type": "news",
+     "published": "2026-12-11T18:02:21+00:00"
+    },
+    {
+     "title": "Ledger patches seven more apps, tells some users to move funds",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xZ0g3Tlg0QkpBa0FJNW5iUHM0VWlJeUVIY21nRTZvM3dwaXFib3hzb0puWUx6YWFLdTF1MXlUSHF0THJOZEp3aWxWd3pZbHRTQ2Q1dVRhQkhkeGFHWUQ2eFpzT25XWDh3WnhUYVFNby1PUQ?oc=5",
+     "source": "Crypto Briefing",
+     "type": "news",
+     "published": "2026-12-11T17:24:29+00:00"
+    },
+    {
+     "title": "Ledger hardware wallet flaw could expose 1,211 bitcoin: Galaxy",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYWpIME15LVlaM1FYU3NJdjJNUTBBekstMFpvajUtanRNS3FNUVhhZUdqcjRJeG1odHJYVW40TjYtYlBBNHoySnFONlJmZzdiRDdHWTVFNXZBb0JRQ2tPNmF2ZUMtd2JVOUpuZDM2QUx1Ym05WDN3cjdqQmtvT1RLd0pDeE5QbWc4dGd6aUJOSEpZeThCc1ZIU2RoT1R1SC0zeXhQVUJtS3U4TmM?oc=5",
+     "source": "Yahoo Finance",
+     "type": "news",
+     "published": "2026-12-11T16:22:04+00:00"
+    },
+    {
+     "title": "Ledger Confirms Flaw in Older Bitcoin App Can Expose Taproot Keys, Galaxy Says 1,211 BTC At Risk",
+     "url": "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+     "source": "Bitcoin Magazine",
+     "type": "news",
+     "published": "2026-12-11T14:26:59+00:00"
+    },
+    {
+     "title": "Ledger Confirms Taproot Flaw, Tells Users To Move Funds",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WcFNqczhQNmdZbGdYbnhpM3RVcXI4YmJ4T0I1RFRIVTFJWW9RTDNxQzkyUkhMby1mQXVkYWlPUEFWWmExUnhXeDc0d1JuZ0ZFZmdBa0hMUDE0NFdVVnN5a0ttNEp6N3RkNEZBaE1xMFJVNy1aMVdIbER3?oc=5",
+     "source": "Bitcoin Magazine",
+     "type": "news",
+     "published": "2026-12-11T14:26:59+00:00"
+    },
+    {
+     "title": "Ledger Confirms Taproot Key Flaw, Urges Bitcoin Users to Move Funds",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nWFNBNGRaSDdSMGt2RTlwNlpTWWVuY3N2bl9BMzNmWnZSbzdNUlFiRXRKcjRyV3hSd2NtTEFRaWQyWVIxN05PWE9IM2h2TmQyb0w0UGkzS0dzRUx5WFladW9RS0gxTkdBTkVLQ1c2OU4?oc=5",
+     "source": "SQ Magazine",
+     "type": "news",
+     "published": "2026-12-11T14:01:37+00:00"
+    },
+    {
+     "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+     "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+     "source": "The Block",
+     "type": "news",
+     "published": "2026-12-11T13:14:57+00:00"
+    },
+    {
+     "title": "Ledger Urges At-Risk Taproot Users to Move Bitcoin",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQnZqX040NDVnUmM2b0o4X0RfNmU0UVdqQ1NOSTkwTnFjYThRaHpWdVB0VHJKTGRVUUpHODZTVkNha2Rnazd5UkpnMXdFRWlHaG1GdWo5aC0tbGxhZDBkLUhpNXg2RjZabVhtdkt3RHgxd1JBWDNNdmlPN0RRQmt2Y2hhRkRVUHF6bzZGTE5lRQ?oc=5",
+     "source": "The Defiant",
+     "type": "news",
+     "published": "2026-12-11T13:01:36+00:00"
+    }
+   ]
+  },
+  {
+   "title": "FDIC finalizes stablecoin rule for banks under GENIUS Act",
+   "outlets": 11,
+   "topics": [
+    "Act",
     "FDIC",
     "Stablecoin"
    ],
    "items": [
     {
+     "title": "FDIC finalizes GENIUS Act rule letting state banks issue stablecoins through subsidiaries",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjJla1dHV2ZGWmhxWnFoX3BocVBRM1pXSU9SN3JtcFVDQ29OY2lGeHBSQjlIcHpMa29Gbjc1Z1daN0hLTkJWZzFhTHlIOTJsaHBRYnJuR2ZnTC13WjVuOU5lZlVqNlBMWkRyUmlYZkhDMVhiOWNTeG5VSUlFZzhwdUVUTXE2cDVnT29wLTlsMGRJMHhyR2ZQUF9LWG0tbVZ3LXVyNDNoU1FVemxQWEJNRElVRTFJMWZM?oc=5",
+     "source": "Startup Fortune",
+     "type": "news",
+     "published": "2026-12-12T09:27:22+00:00"
+    },
+    {
      "title": "FDIC Finalizes Stablecoin Rule With $5 Million Floor",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQmEyanlKYjEzX2hlUnUzWVd5SmdxanlyMW91N1RCbldpclJZdkRndW1aNmJQclNyUXJpMmxCM19HVEZvYWZwUFNLZVJlLUNJSE0zQXBQRjdRay10UFktTEN1NGtHYkpYVmFIMjRrMWFVM2M5T1FVSG56RlpwR0ZOWDJLNnNhWEh6bGFHX01oY011azBOeERKaw?oc=5",
      "source": "The Defiant",
      "type": "news",
-     "published": "2026-12-12T03:34:34+00:00"
+     "published": "2026-12-12T02:51:31+00:00"
     },
     {
      "title": "FDIC approves GENIUS Act stablecoin rules, but token holders get no deposit insurance",
@@ -1530,6 +2262,13 @@
      "source": "Banking Dive",
      "type": "news",
      "published": "2026-12-11T17:33:39+00:00"
+    },
+    {
+     "title": "GENIUS Act Jan 18: When Stablecoins Can't Count as Cash",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYVdsQmdod2hZdUF4ZWl3X2p3V0x3VWdueDJ3YXdNYkNFZEUtVHI0Wmh0WUdtckdCV1NCeHhha2t1UzUyVjFrU2FSS0wwM19iVFBEZk1oamFPdnl1TGVzTkxFcWc4NkJfMHVjWVV3dnNTWEtnbld2Z2toU19NUWxHQm1pbGc4Y2ZNVjh0aWl1UDdYdw?oc=5",
+     "source": "OneSafe",
+     "type": "news",
+     "published": "2026-12-11T17:10:54+00:00"
     },
     {
      "title": "FDIC Stablecoin Rule Clarifies the Scope of Deposit Insurance",
@@ -1553,6 +2292,13 @@
      "published": "2026-12-11T15:54:18+00:00"
     },
     {
+     "title": "FDIC\u2019s Final GENIUS Act Rule Drops the Stablecoin Yield Test Banks Wanted",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4ejNmcDF6aU9nNHp5UFhIejNFMlp3S184QW95S0N2VGk4bFNkWjZPZzNncVZJWkVQY21UN2ZnMGRfLVlqc3RYLXN6X3gxYnM3dW04MUM5MEFyTjRVTFNRd0RqMDVJempCdnVLOVoyYnFfRTJzUmZsMA?oc=5",
+     "source": "FinanceFeeds",
+     "type": "news",
+     "published": "2026-12-11T14:26:45+00:00"
+    },
+    {
      "title": "US FDIC Approves Final Stablecoin Regulations; Deposit Insurance Does Not Extend to Holders",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwc21HUkEwTWltMllBQjhtR3B6UWptbkZQX3luQTJ3bkI1ZlZSY0tjRmxlcDFCd01jWU8tMjJTM2dJZHJGMXl5Q2x1cE16anhldnRxVQ?oc=5",
      "source": "Iolite\uff08\u30a2\u30a4\u30aa\u30e9\u30a4\u30c8\uff09",
@@ -1565,37 +2311,37 @@
      "source": "ForkLog",
      "type": "news",
      "published": "2026-12-11T12:26:59+00:00"
-    },
-    {
-     "title": "US FDIC approves GENIUS Act rules for bank stablecoin issuance",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GbjJRV0JGM19Fbm55eTZJOEluQXNPUmd4U3VIcEJGR2l3SDZtbW9PT09TaVpfckJhRVNxQllZMXZLVlVKa1BtckJpZ3RTUTVCSTdnZzJkMkN4TFpFempyaWZuZTQ1TG9RSlE?oc=5",
-     "source": "Digital Watch Observatory",
-     "type": "news",
-     "published": "2026-12-11T09:09:00+00:00"
-    },
-    {
-     "title": "FDIC Finalizes GENIUS Act Rule For Bank-Subsidiary Stablecoin Issuers",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMXp3M3ZvX1R1M3daWXVuN1J4MG5kdHRfYTAwVnFXY0Y4UGwzRXBDRmcxSGQtODBfcnFnTlBiSUNtVEIzdVBkVC13T1dFeHZTcW56dUJHdENfQkdnRXNlRDhKV0JlVVJTNXFoZWY5cEx6cEU2SGNHT2lPSEhFXzhleVpYSTA3cDVCWGtIZUJBdkJOWEI3aVg4azkwQUMwXzJURVp1OVJVeW92c2V3Mi0zV2JjN0VZcnpudlZ0aUFaQ21aQXVac3phQ0tBRktOOE5EMHRrZElUcjg?oc=5",
-     "source": "Legal 500",
-     "type": "news",
-     "published": "2026-12-11T09:03:42+00:00"
     }
    ]
   },
   {
    "title": "Goldman Sachs Scraps Bitcoin ETF",
-   "outlets": 4,
+   "outlets": 6,
    "topics": [
     "Bitcoin",
     "ETF"
    ],
    "items": [
     {
+     "title": "Goldman Sachs Abandons Its Bitcoin Premium Income ETF, Says \u2018No Plans To Proceed\u2019 \u2014 BTC On Track To Post Second Worst Month This Year",
+     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPUHQwQTUycnQ1MzVLX1haYmYyTzkyMlhVTnJ2YzFXMVdhOGZEYXFIYnJZaVBTSG44NDNsVzVtRXRxS2hPVmhmcFZvT3R5RFU0dDlGclUyM0hMZXlZVFJfb3hTS0plaVpwRDdKaWI3WllzOGtDOFQ0QkkyUlFRdUZqdVZtVkpKWlNnaXNvVDVKTENVUmZ6SDVXUE1Ra3R1U2J5SFRXVW5LaGZneTk4Ui1pOFZ6dTY3YVl6bEthdVc4d1puTWtRVEFfSkdPZXlWcGtoV2d1bkdjdGFaRWx4dW4yWnhjQzdTdzBXMEJFZHNIelZNckNZSWp6WGxLVXRoUDJteVRnd21RQ0RadkNmdnZTRFVSNVNfRzhm?oc=5",
+     "source": "TradingView",
+     "type": "news",
+     "published": "2026-12-12T07:38:00+00:00"
+    },
+    {
      "title": "Goldman Sachs Scraps Bitcoin ETF",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc25kTWdha3BvdFA4RnRVdXQtM0ROWDl6T2ptajZfemVMejBxamlFTmRjT3RiR2xNSno5MFNpLUxfV3ZOLXZidXA4azNkUjNYaUFfckNGenpQZjZNVTIzSFAyM2Nza3FUOGY1RHE1NlFCYk91ZEk1TGhjQm9mNjY2Y3dhVGhNR0k?oc=5",
      "source": "PYMNTS.com",
      "type": "news",
      "published": "2026-12-12T00:32:05+00:00"
+    },
+    {
+     "title": "Goldman Sachs scraps its Bitcoin ETF before launch",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaUdZLUNUQ1FYS2JUWFdEcE9EdW8wUGxQQjJZdWc5NUxEeEo2MDdNTHpjaHB6Z3RocGQzZ0h4RFJOYXlQbG0wbkllTnNJQWJTRkEtblFMT05QY2IxYXdKUERobXR2a1NkR3V5UjdHZ3oycEtmVFg0SHU5cDhuQWk0QVFhNTEtUQ?oc=5",
+     "source": "Yahoo Finance",
+     "type": "news",
+     "published": "2026-12-11T17:52:22+00:00"
     },
     {
      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
@@ -1617,44 +2363,20 @@
      "source": "Cointelegraph",
      "type": "news",
      "published": "2026-12-11T17:05:44+00:00"
-    }
-   ]
-  },
-  {
-   "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
-   "outlets": 3,
-   "topics": [
-    "Bitcoin",
-    "Ledger"
-   ],
-   "items": [
-    {
-     "title": "Ledger Confirms Taproot Flaw, Tells Users To Move Funds",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WcFNqczhQNmdZbGdYbnhpM3RVcXI4YmJ4T0I1RFRIVTFJWW9RTDNxQzkyUkhMby1mQXVkYWlPUEFWWmExUnhXeDc0d1JuZ0ZFZmdBa0hMUDE0NFdVVnN5a0ttNEp6N3RkNEZBaE1xMFJVNy1aMVdIbER3?oc=5",
-     "source": "Bitcoin Magazine",
-     "type": "news",
-     "published": "2026-12-11T14:30:05+00:00"
     },
     {
-     "title": "Ledger Confirms Flaw in Older Bitcoin App Can Expose Taproot Keys, Galaxy Says 1,211 BTC At Risk",
-     "url": "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
-     "source": "Bitcoin Magazine",
+     "title": "Before the bell: Goldman Sachs hits pause on new Bitcoin ETF",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbjZycE1uZW1KRzB5LUhBRE9POUtVZ3UxNE5YT0lYWDBkM25hQlpyTlFPMnNoUTNUQzVsenVUQi1SbEFWV3J3dWRvUVktZElWU2VacExNN05iUlBUZ2pvZEtaVEhXNElzMVpTVnhBdF80TU4yZmJmVVJBZ21mQWx6RXRCaDBab01Na0NBWVk0c0xkOUFYLThqenZ3?oc=5",
+     "source": "Yahoo Finance",
      "type": "news",
-     "published": "2026-12-11T14:26:59+00:00"
+     "published": "2026-12-11T15:58:23+00:00"
     },
     {
-     "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
-     "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
-     "source": "The Block",
+     "title": "Goldman Sachs Cancels Bitcoin Income ETF Before It Launches",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU09iVkh0cEFoUmxFSXdNTmtfUHZIbFUtQllwa29HSFRlbFRTRlJRQnZTc05mb2JoNENiQ3pKLXIwMlhuX2dNVlBoYXFuZnRGbXRRV0FNc1RSRFB0WHBFQjV4ajA1WkNqSEgyVnZSdlNEb0F4WXp5SkFzdXV1OXFVOTMxRmczTzlRYm9sbWJJU3ZiRzR4Vi1HREpMcnRISTktQ2ww?oc=5",
+     "source": "Yahoo Finance",
      "type": "news",
-     "published": "2026-12-11T13:14:57+00:00"
-    },
-    {
-     "title": "Ledger says Bitcoin Taproot flaw was patched in November",
-     "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "type": "news",
-     "published": "2026-12-11T11:52:08+00:00"
+     "published": "2026-12-11T14:12:00+00:00"
     }
    ]
   },
@@ -1671,7 +2393,7 @@
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tYkFfVUR0NmtJSUNZQ0dGeHVudGNOV0JfYjZ5dV9kWUN6Y3lnVHczc1BVWUlSWlMwNVRsSjA5V2hlTjlCSmlkbHRwV2MtVGxqM2tBazJfbXQ?oc=5",
      "source": "Cryptonews.net",
      "type": "news",
-     "published": "2026-12-12T00:51:00+00:00"
+     "published": "2026-12-12T03:39:38+00:00"
     },
     {
      "title": "Fed\u2019s Waller says \u2018DeFi crypto bros\u2019 can\u2019t escape the need for trust",
@@ -1722,59 +2444,44 @@
   }
  ],
  "events": [],
- "headlines_served": 22318,
+ "headlines_served": 22394,
  "trend_candidates": [
-  {
-   "key": "fdic",
-   "term": "FDIC",
-   "count": 10,
-   "sources": [
-    "Banking Dive",
-    "Digital Watch Observatory",
-    "Ledger Insights",
-    "Legal 500",
-    "PYMNTS.com",
-    "PrimeXBT",
-    "The Block",
-    "The Defiant",
-    "Yahoo Finance",
-    "bloomingbit"
-   ],
-   "baseline": 1.45,
-   "ratio": 4.08
-  },
-  {
-   "key": "fdic finalizes",
-   "term": "FDIC Finalizes",
-   "count": 5,
-   "sources": [
-    "Ledger Insights",
-    "Legal 500",
-    "The Defiant",
-    "Yahoo Finance",
-    "bloomingbit"
-   ],
-   "baseline": 0.35,
-   "ratio": 3.72
-  },
   {
    "key": "etf",
    "term": "ETF",
-   "count": 7,
+   "count": 9,
    "sources": [
     "24/7 Wall St.",
     "Bitcoin Magazine",
     "CoinDesk",
     "Cointelegraph",
     "PYMNTS.com",
+    "PrimeXBT",
     "The Block",
+    "TradingView",
     "Yahoo Finance"
    ],
-   "baseline": 1.34,
-   "ratio": 2.99
+   "baseline": 1.07,
+   "ratio": 4.34
+  },
+  {
+   "key": "fdic",
+   "term": "FDIC",
+   "count": 7,
+   "sources": [
+    "Banking Dive",
+    "Ledger Insights",
+    "PYMNTS.com",
+    "PrimeXBT",
+    "Startup Fortune",
+    "The Defiant",
+    "Yahoo Finance"
+   ],
+   "baseline": 1.52,
+   "ratio": 2.78
   }
  ],
- "baseline_days": 8,
+ "baseline_days": 7,
  "sources": {
   "CoinDesk": "error: HTTP Error 429: Too Many Requests",
   "Cointelegraph": "ok",
@@ -1783,11 +2490,6 @@
   "Bitcoin Magazine": "ok",
   "CNBC": "ok",
   "MarketWatch": "ok",
-  "Google News: ETF": "error: The read operation timed out",
-  "Google News: Taproot": "error: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
-  "Google News: Ledger": "error: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
-  "Google News: Act": "error: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
-  "Google News: GENIUS": "error: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
-  "Google News: Fed Raises": "error: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  "Google News: Taproot": "error: The read operation timed out"
  }
 }
